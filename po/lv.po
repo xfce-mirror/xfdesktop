@@ -53,7 +53,7 @@ msgstr "Atlasīt _visu"
 
 #: common/xfdesktop-keyboard-shortcuts.c:96
 msgid "U_nselect All"
-msgstr "_Noņemt visu atlasi"
+msgstr "_Noņemt atlasi"
 
 #: common/xfdesktop-keyboard-shortcuts.c:97
 msgid "A_rrange Icons"
@@ -88,7 +88,7 @@ msgstr "Atvērt ar _citu lietotni"
 
 #: common/xfdesktop-keyboard-shortcuts.c:111
 msgid "Open _Filesystem"
-msgstr "Atvērt _failu sistēmu"
+msgstr "Atvērt _datņu sistēmu"
 
 #: common/xfdesktop-keyboard-shortcuts.c:112
 msgid "Open _Home"
@@ -96,7 +96,7 @@ msgstr "Atvērt _mājas mapi"
 
 #: common/xfdesktop-keyboard-shortcuts.c:113
 msgid "Open _Trash"
-msgstr "Atvērt _miskasti"
+msgstr "Atvērt _atkritni"
 
 #: common/xfdesktop-keyboard-shortcuts.c:114
 msgid "_Rename"
@@ -124,12 +124,12 @@ msgstr "Ielīmēt _mapē"
 #: common/xfdesktop-keyboard-shortcuts.c:122
 #: src/xfdesktop-file-icon-manager.c:1991
 msgid "Mo_ve to Trash"
-msgstr "Pār_vietot uz miskasti"
+msgstr "Pār_vietot uz atkritni"
 
 #: common/xfdesktop-keyboard-shortcuts.c:125
 #: src/xfdesktop-special-file-icon.c:355
 msgid "_Empty Trash"
-msgstr "_Iztukšot miskasti"
+msgstr "_Iztukšot atkritni"
 
 #: common/xfdesktop-keyboard-shortcuts.c:126
 #: src/xfdesktop-file-icon-manager.c:2000
@@ -138,7 +138,7 @@ msgstr "_Dzēst"
 
 #: common/xfdesktop-keyboard-shortcuts.c:129
 msgid "Show _Hidden Files"
-msgstr "Rādīt slēptos _failus"
+msgstr "Rādīt slēptās _datnes"
 
 #: common/xfdesktop-keyboard-shortcuts.c:130
 msgid "_Properties"
@@ -284,7 +284,7 @@ msgstr "Pāri ekrāniem"
 
 #: settings/xfdesktop-background-settings.c:1904
 msgid "Image files"
-msgstr "Attēlu faili"
+msgstr "Attēlu datnes"
 
 #. Change the title of the file chooser dialog
 #: settings/xfdesktop-background-settings.c:1912
@@ -299,12 +299,12 @@ msgstr "Mājas mape"
 #: settings/xfdesktop-file-icon-settings.c:96
 #: src/xfdesktop-special-file-icon.c:238 src/xfdesktop-special-file-icon.c:272
 msgid "File System"
-msgstr "Failu sistēma"
+msgstr "Datņu sistēma"
 
 #: settings/xfdesktop-file-icon-settings.c:98
 #: src/xfdesktop-special-file-icon.c:240
 msgid "Trash"
-msgstr "Miskaste"
+msgstr "Atkritne"
 
 #: settings/xfdesktop-file-icon-settings.c:100
 msgid "Devices"
@@ -334,7 +334,7 @@ msgid ""
 "icons according to the selected orientation?"
 msgstr ""
 "Vai vēlaties visas esošās ikonas\n"
-"sakārtot atbilstoši izvēlētajam novietojumam?"
+"sakārtot atbilstoši izvēlētajai orientācijai?"
 
 #: settings/xfdesktop-icon-settings.c:94
 msgid "Arrange icons"
@@ -386,7 +386,7 @@ msgstr "Logu ikonas"
 
 #: settings/xfdesktop-keyboard-shortcuts-settings.c:71
 msgid "File Icons"
-msgstr "Failu ikonas"
+msgstr "Datņu ikonas"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:19
 msgid "Solid color"
@@ -572,7 +572,7 @@ msgstr "Minimizēto lietotņu ikonas"
 
 #: settings/xfdesktop-settings-ui.glade:123
 msgid "File/launcher icons"
-msgstr "Failu/palaidēju ikonas"
+msgstr "Datni/palaidēju ikonas"
 
 #: settings/xfdesktop-settings-ui.glade:134
 msgid "Top Left Vertical"
@@ -763,12 +763,12 @@ msgid ""
 "File/Launcher icons are not enabled. You can enable them from the \"Desktop "
 "Icons\" tab."
 msgstr ""
-"Failu/palaidēju ikonas nav iespējotas. Tās var iespējot cilnē „Darbvirsmas "
+"Datni/palaidēju ikonas nav iespējotas. Tās var iespējot cilnē „Darbvirsmas "
 "ikonas”."
 
 #: settings/xfdesktop-settings-ui.glade:1250
 msgid "Show hidden files on the desktop"
-msgstr "Rādīt darbvirsmā slēptos failus"
+msgstr "Rādīt darbvirsmā slēptās datnes"
 
 #: settings/xfdesktop-settings-ui.glade:1266
 msgid "Show t_humbnails"
@@ -779,16 +779,16 @@ msgid ""
 "Select this option to display preview-able files on the desktop as "
 "automatically generated thumbnail icons."
 msgstr ""
-"Atzīmējiet šo opciju, lai darbvirsmā priekšskatāmos failus rādītu kā "
+"Atzīmējiet šo opciju, lai darbvirsmā priekšskatāmās datnes rādītu kā "
 "automātiski ģenerētas sīktēlu ikonas."
 
 #: settings/xfdesktop-settings-ui.glade:1283
 msgid "Show \"Delete\" option in file context menu"
-msgstr "Rādīt faila konteksta izvēlnē opciju „Dzēst”"
+msgstr "Rādīt datnes konteksta izvēlnē opciju „Dzēst”"
 
 #: settings/xfdesktop-settings-ui.glade:1300
 msgid "_Arrange folders before files"
-msgstr "_Kārtot mapes pirms failiem"
+msgstr "_Kārtot mapes pirms datnēm"
 
 #: settings/xfdesktop-settings-ui.glade:1321
 msgid "General"
@@ -800,11 +800,11 @@ msgstr "Noklusējuma ikonas"
 
 #: settings/xfdesktop-settings-ui.glade:1395
 msgid "_File/Launcher Icons"
-msgstr "_Failu/palaidēju ikonas"
+msgstr "_Datni/palaidēju ikonas"
 
 #: settings/xfdesktop-settings-ui.glade:1421
 msgid "_Keyboard Shortcuts"
-msgstr "_Īsinājumtaustiņi"
+msgstr "_Saīsnes"
 
 #: src/menu.c:86
 msgid "_Applications"
@@ -887,7 +887,7 @@ msgstr "    Darbvirsmas ikonas:       %s\n"
 #: src/xfdesktop-application.c:1220
 #, c-format
 msgid "    Desktop File Icons:  %s\n"
-msgstr "    Darbvirsmas failu ikonas:  %s\n"
+msgstr "    Darbvirsmas datņu ikonas:  %s\n"
 
 #: src/xfdesktop-file-icon-manager.c:699 src/xfdesktop-file-utils.c:757
 #: src/xfdesktop-file-utils.c:821
@@ -896,7 +896,7 @@ msgstr "Pārdēvēšanas kļūda"
 
 #: src/xfdesktop-file-icon-manager.c:700 src/xfdesktop-file-utils.c:822
 msgid "The files could not be renamed"
-msgstr "Failus neizdevās pārdēvēt"
+msgstr "Datnes neizdevās pārdēvēt"
 
 #: src/xfdesktop-file-icon-manager.c:701
 msgid "None of the icons selected support being renamed."
@@ -956,7 +956,7 @@ msgstr "Nav instalēta neviena veidne"
 
 #: src/xfdesktop-file-icon-manager.c:1805
 msgid "_Empty File"
-msgstr "_Tukšs fails"
+msgstr "_Tukša datne"
 
 #: src/xfdesktop-file-icon-manager.c:1814
 msgid "_Open All"
@@ -1017,7 +1017,7 @@ msgstr "Īpašī_bas..."
 #: src/xfdesktop-file-icon-manager.c:3082
 #, c-format
 msgid "Failed to save dropped file to '%s'"
-msgstr "Neizdevās saglabāt nomesto failu „%s”"
+msgstr "Neizdevās saglabāt nomesto datni „%s”"
 
 #: src/xfdesktop-file-icon-manager.c:3084
 msgid "Drop Failure"
@@ -1056,7 +1056,7 @@ msgstr "Neizdevās ielādēt darbvirsmas mapi"
 
 #: src/xfdesktop-file-icon-manager.c:3630
 msgid "A desktop file icon error occurred"
-msgstr "Radās darbvirsmas failu ikonu kļūda"
+msgstr "Radās darbvirsmas datņu ikonu kļūda"
 
 #: src/xfdesktop-file-icon-manager.c:3634
 msgid "Desktop Folder Error"
@@ -1066,7 +1066,7 @@ msgstr "Darbvirsmas mapes kļūda"
 msgid ""
 "A normal file with the same name already exists. Please delete or rename it."
 msgstr ""
-"Jau eksistē parasts fails ar tādu pašu nosaukumu. Lūdzu, izdzēsiet vai "
+"Jau eksistē parasta datne ar tādu pašu nosaukumu. Lūdzu, izdzēsiet vai "
 "pārdēvējiet to."
 
 #. TRANSLATORS: file was modified less than one day ago
@@ -1117,7 +1117,7 @@ msgstr "Pieprasīto darbību neizdevās pabeigt"
 
 #: src/xfdesktop-file-utils.c:758
 msgid "The file could not be renamed"
-msgstr "Failu neizdevās pārdēvēt"
+msgstr "Datni neizdevās pārdēvēt"
 
 #: src/xfdesktop-file-utils.c:759 src/xfdesktop-file-utils.c:823
 #: src/xfdesktop-file-utils.c:884 src/xfdesktop-file-utils.c:1410
@@ -1127,7 +1127,7 @@ msgid ""
 "This feature requires a file manager service to be present (such as the one "
 "supplied by Thunar)."
 msgstr ""
-"Šai iespējai vajadzīgs failu pārvaldnieka pakalpojums (piemēram, tāds, ko "
+"Šai iespējai vajadzīgs datņu pārvaldnieka pakalpojums (piemēram, tāds, ko "
 "nodrošina Thunar)."
 
 #: src/xfdesktop-file-utils.c:882
@@ -1136,45 +1136,45 @@ msgstr "Dzēšanas kļūda"
 
 #: src/xfdesktop-file-utils.c:883
 msgid "The selected files could not be deleted"
-msgstr "Atlasītos failus neizdevās izdzēst"
+msgstr "Atlasītās datnes neizdevās izdzēst"
 
 #: src/xfdesktop-file-utils.c:943 src/xfdesktop-file-utils.c:991
 msgid "Trash Error"
-msgstr "Miskastes kļūda"
+msgstr "Atkritnes kļūda"
 
 #: src/xfdesktop-file-utils.c:944
 msgid "The selected files could not be moved to the trash"
-msgstr "Atlasītos failus neizdevās pārvietot uz miskasti"
+msgstr "Atlasītās datnes neizdevās pārvietot uz atkritni"
 
 #: src/xfdesktop-file-utils.c:945 src/xfdesktop-file-utils.c:993
 msgid ""
 "This feature requires a trash service to be present (such as the one "
 "supplied by Thunar)."
 msgstr ""
-"Šai iespējai vajadzīgs miskastes pakalpojums (piemēram, tāds, ko nodrošina "
+"Šai iespējai vajadzīgs atkritnes pakalpojums (piemēram, tāds, ko nodrošina "
 "Thunar)."
 
 #: src/xfdesktop-file-utils.c:992
 msgid "Could not empty the trash"
-msgstr "Neizdevās iztukšot miskasti"
+msgstr "Neizdevās iztukšot atkritni"
 
 #: src/xfdesktop-file-utils.c:1002
 #, c-format
 msgid "Unable to create new file \"%1$s\" from template file \"%2$s\": %3$s"
-msgstr "Neizdevās izveidot jaunu failu „%1$s” no veidnes faila „%2$s”: %3$s"
+msgstr "Neizdevās izveidot jaunu datni „%1$s” no veidnes datnes „%2$s”: %3$s"
 
 #: src/xfdesktop-file-utils.c:1008 src/xfdesktop-file-utils.c:1122
 #: src/xfdesktop-file-utils.c:1218
 msgid "Create File Error"
-msgstr "Faila izveides kļūda"
+msgstr "Datnes izveides kļūda"
 
 #: src/xfdesktop-file-utils.c:1010 src/xfdesktop-file-utils.c:1284
 msgid "Could not create a new file"
-msgstr "Neizdevās izveidot jaunu failu"
+msgstr "Neizdevās izveidot jaunu datni"
 
 #: src/xfdesktop-file-utils.c:1023
 msgid "New Empty File"
-msgstr "Jauns tukšs fails"
+msgstr "Jauna tukša datne"
 
 #: src/xfdesktop-file-utils.c:1118
 #, c-format
@@ -1192,7 +1192,7 @@ msgstr "Iz_veidot"
 #: src/xfdesktop-file-utils.c:1216
 #, c-format
 msgid "Cannot convert filename \"%s\" to the local encoding"
-msgstr "Neizdevās pārveidot faila nosaukumu „%s” lokālajā kodējumā"
+msgstr "Neizdevās pārveidot datnes nosaukumu „%s” lokālajā kodējumā"
 
 #: src/xfdesktop-file-utils.c:1278
 #, c-format
@@ -1213,15 +1213,15 @@ msgstr "Izveidot jaunu mapi"
 
 #: src/xfdesktop-file-utils.c:1408
 msgid "File Properties Error"
-msgstr "Faila īpašību kļūda"
+msgstr "Datnes īpašību kļūda"
 
 #: src/xfdesktop-file-utils.c:1409
 msgid "The file properties dialog could not be opened"
-msgstr "Faila īpašību dialoglodziņu neizdevās atvērt"
+msgstr "Datnes īpašību dialoglodziņu neizdevās atvērt"
 
 #: src/xfdesktop-file-utils.c:1470
 msgid "The file could not be opened"
-msgstr "Failu neizdevās atvērt"
+msgstr "Datni neizdevās atvērt"
 
 #: src/xfdesktop-file-utils.c:1491 src/xfdesktop-file-utils.c:1598
 #, c-format
@@ -1238,7 +1238,7 @@ msgstr "Pārsūtīšanas kļūda"
 
 #: src/xfdesktop-file-utils.c:1738 src/xfdesktop-file-utils.c:1807
 msgid "The file transfer could not be performed"
-msgstr "Failu pārsūtīšanu neizdevās veikt"
+msgstr "Datņu pārsūtīšanu neizdevās veikt"
 
 #: src/xfdesktop-icon-view-manager.c:488
 msgid "Arrange Icons"
@@ -1325,16 +1325,16 @@ msgstr ""
 
 #: src/xfdesktop-special-file-icon.c:258
 msgid "Trash is empty"
-msgstr "Miskaste ir tukša"
+msgstr "Atkritne ir tukša"
 
 #: src/xfdesktop-special-file-icon.c:261
 msgid "Trash contains one item"
-msgstr "Miskastē ir viens vienums"
+msgstr "Atkritnē ir viens vienums"
 
 #: src/xfdesktop-special-file-icon.c:262
 #, c-format
 msgid "Trash contains %d items"
-msgstr "Vienumu skaits miskastē: %d"
+msgstr "Vienumu skaits atkritnē: %d"
 
 #: src/xfdesktop-special-file-icon.c:290
 #, c-format
