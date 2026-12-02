@@ -2529,7 +2529,7 @@ xfdesktop_icon_view_drag_data_received(GtkWidget *widget,
             } else {
                 XfdesktopDraggedIcon *first = icon_list->dragged_icons->data;
                 row_offset = icon_view->drag_drop_row - first->item->row;
-                col_offset = icon_view->drag_drop_row - first->item->col;
+                col_offset = icon_view->drag_drop_col - first->item->col;
             }
             DBG("move offset: (%d, %d)", row_offset, col_offset);
 
