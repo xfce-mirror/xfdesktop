@@ -95,6 +95,7 @@
 #define XDND_DIRECT_SAVE0_NAME "XdndDirectSave0"
 #define APPLICATION_OCTET_STREAM_NAME "application/octet-stream"
 #define NETSCAPE_URL_NAME "_NETSCAPE_URL"
+#define MOZ_FILE_PROMISE_URL_NAME "application/x-moz-file-promise-url"
 #define NAMED_DROP_TARGET_KEY "xfdesktop-named-drop-target"
 
 struct _XfdesktopFileIconManager
@@ -387,6 +388,7 @@ static const GtkTargetEntry drop_targets[] = {
     { XDND_DIRECT_SAVE0_NAME, 0, TARGET_XDND_DIRECT_SAVE0 },
     { APPLICATION_OCTET_STREAM_NAME, 0, TARGET_APPLICATION_OCTET_STREAM },
     { NETSCAPE_URL_NAME, 0, TARGET_NETSCAPE_URL, },
+    { MOZ_FILE_PROMISE_URL_NAME, 0, TARGET_TEXT_URI_LIST, },
 };
 
 static XfdesktopClipboardManager *clipboard_manager = NULL;
@@ -3143,7 +3145,8 @@ xfdesktop_file_icon_manager_drag_motion(GtkWidget *icon_view,
         return FALSE;
     } else if (!mdata->fmanager->drag_data_received) {
         if (target == xfdesktop_icon_view_get_icon_drag_target()
-            || target == gdk_atom_intern_static_string(TEXT_URI_LIST_NAME))
+            || target == gdk_atom_intern_static_string(TEXT_URI_LIST_NAME)
+            || target == gdk_atom_intern_static_string(MOZ_FILE_PROMISE_URL_NAME))
         {
             // We need drag data before we know what we can do.
             gtk_drag_get_data(icon_view, context, target, time_);
@@ -3615,6 +3618,8 @@ xfdesktop_file_icon_manager_drag_data_received(GtkWidget *icon_view,
 #endif
 
     if (context == mdata->fmanager->drag_context && mdata->fmanager->icon_on_drop_dest != NULL) {
+        gboolean waiting_for_moz = FALSE;
+
         if (!mdata->fmanager->drag_data_received) {
             if (info == xfdesktop_icon_view_get_icon_drag_info()
                 && mdata->fmanager->icon_on_drop_dest != mdata->fmanager->desktop_icon)
@@ -3622,14 +3627,37 @@ xfdesktop_file_icon_manager_drag_data_received(GtkWidget *icon_view,
                 mdata->fmanager->dragged_files = get_dragged_files_for_icons(mdata, context, data);
                 mdata->fmanager->drag_data_received = TRUE;
             } else if (info == TARGET_TEXT_URI_LIST) {
-                gchar *uri_list = g_strndup((gchar *)gtk_selection_data_get_data(data), gtk_selection_data_get_length(data));
-                mdata->fmanager->dragged_files = xfdesktop_file_utils_file_list_from_string(uri_list);
-                g_free(uri_list);
-                mdata->fmanager->drag_data_received = TRUE;
+                GdkAtom moz = gdk_atom_intern_static_string(MOZ_FILE_PROMISE_URL_NAME);
+                gconstpointer raw = gtk_selection_data_get_data(data);
+                gint length = gtk_selection_data_get_length(data);
+
+                if (raw == NULL || length <= 0) {
+                    mdata->fmanager->drag_data_received = TRUE;
+                } else if (gtk_selection_data_get_target(data) == moz) {
+                    gchar *uri = g_utf16_to_utf8((const gunichar2 *)raw, length / 2, NULL, NULL, NULL);
+                    if (uri != NULL && (g_str_has_prefix(uri, "http://") || g_str_has_prefix(uri, "https://"))) {
+                        g_clear_list(&mdata->fmanager->dragged_files, g_object_unref);
+                        mdata->fmanager->dragged_files = xfdesktop_file_utils_file_list_from_string(uri);
+                    }
+                    g_free(uri);
+                    mdata->fmanager->drag_data_received = TRUE;
+                } else {
+                    gchar *uri_list = g_strndup((const gchar *)raw, length);
+                    g_clear_list(&mdata->fmanager->dragged_files, g_object_unref);
+                    mdata->fmanager->dragged_files = xfdesktop_file_utils_file_list_from_string(uri_list);
+                    g_free(uri_list);
+
+                    waiting_for_moz = g_list_find(gdk_drag_context_list_targets(context), GDK_ATOM_TO_POINTER(moz)) != NULL;
+                    if (waiting_for_moz) {
+                        gtk_drag_get_data(icon_view, context, moz, time_);
+                    } else {
+                        mdata->fmanager->drag_data_received = TRUE;
+                    }
+                }
             }
         }
 
-        if (mdata->fmanager->drag_dropped) {
+        if (mdata->fmanager->drag_dropped && !waiting_for_moz) {
             gboolean success = FALSE;
             gboolean done = TRUE;
 
