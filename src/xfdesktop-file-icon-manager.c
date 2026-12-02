@@ -120,6 +120,7 @@ struct _XfdesktopFileIconManager
     GtkTargetList *drop_targets;
 
     gboolean drag_dropped;
+    GdkDragContext *drag_context;
     gboolean drag_data_received;
     XfdesktopFileIcon *icon_on_drop_dest;
     GList *dragged_files;
@@ -280,6 +281,8 @@ static void xfdesktop_file_icon_manager_drag_leave(GtkWidget *icon_view,
                                                    GdkDragContext *context,
                                                    guint time_,
                                                    MonitorData *mdata);
+static void xfdesktop_file_icon_manager_reset_drop_state(GtkWidget *icon_view,
+                                                         MonitorData *mdata);
 
 static GdkDragAction xfdesktop_file_icon_manager_drag_drop_ask(XfdesktopFileIconManager *fmanager,
                                                                GtkWidget *parent,
@@ -3024,6 +3027,11 @@ xfdesktop_file_icon_manager_drag_motion(GtkWidget *icon_view,
 {
     TRACE("entering");
 
+    if (mdata->fmanager->drag_dropped) {
+        xfdesktop_file_icon_manager_reset_drop_state(icon_view, mdata);
+    }
+
+    mdata->fmanager->drag_context = context;
     mdata->fmanager->icon_on_drop_dest = determine_icon_on_drop_dest(mdata, x, y);
 
     GtkTargetList *targets = xfdesktop_icon_view_get_drag_dest_targets(XFDESKTOP_ICON_VIEW(icon_view));
@@ -3400,7 +3408,7 @@ handle_application_octet_stream_drop_data(MonitorData *mdata,
         // Even though we're not done, we don't need this data anymore, as
         // we've saved what we need in 'xddata'.
         XfdesktopIconView *icon_view = xfdesktop_icon_view_holder_get_icon_view(mdata->holder);
-        xfdesktop_file_icon_manager_drag_leave(GTK_WIDGET(icon_view), context, 0, mdata);
+        xfdesktop_file_icon_manager_reset_drop_state(GTK_WIDGET(icon_view), mdata);
     }
 
     return success;
@@ -3507,7 +3515,7 @@ xfdesktop_file_icon_manager_drag_data_received(GtkWidget *icon_view,
     g_free(target_name);
 #endif
 
-    if (mdata->fmanager->icon_on_drop_dest != NULL) {
+    if (context == mdata->fmanager->drag_context && mdata->fmanager->icon_on_drop_dest != NULL) {
         if (!mdata->fmanager->drag_data_received) {
             if (info == xfdesktop_icon_view_get_icon_drag_info()
                 && mdata->fmanager->icon_on_drop_dest != mdata->fmanager->desktop_icon)
@@ -3542,7 +3550,7 @@ xfdesktop_file_icon_manager_drag_data_received(GtkWidget *icon_view,
 
             if (done) {
                 gtk_drag_finish(context, success, FALSE, time_);
-                xfdesktop_file_icon_manager_drag_leave(icon_view, context, time_, mdata);
+                xfdesktop_file_icon_manager_reset_drop_state(icon_view, mdata);
             }
         }
     }
@@ -3608,6 +3616,7 @@ xfdesktop_file_icon_manager_drag_drop(GtkWidget *icon_view,
                                       MonitorData *mdata)
 {
     // Re-check; drag-leave will have cleared this out.
+    mdata->fmanager->drag_context = context;
     mdata->fmanager->icon_on_drop_dest = determine_icon_on_drop_dest(mdata, x, y);
 
     GtkTargetList *targets = xfdesktop_icon_view_get_drag_dest_targets(XFDESKTOP_ICON_VIEW(icon_view));
@@ -3636,17 +3645,30 @@ xfdesktop_file_icon_manager_drag_drop(GtkWidget *icon_view,
         return FALSE;
     } else  {
         DBG("dropped, getting data for target %s", gdk_atom_name(target));
-        mdata->fmanager->drag_dropped = TRUE;
 
         if (target == gdk_atom_intern_static_string(XDND_DIRECT_SAVE0_NAME)
             && !handle_xdnd_direct_save_drop(mdata, context, x, y))
         {
             return FALSE;
         } else {
+            mdata->fmanager->drag_dropped = TRUE;
             gtk_drag_get_data(icon_view, context, target, time_);
             return TRUE;
         }
     }
+}
+
+static void
+xfdesktop_file_icon_manager_reset_drop_state(GtkWidget *icon_view, MonitorData *mdata) {
+    mdata->fmanager->drag_dropped = FALSE;
+    mdata->fmanager->drag_context = NULL;
+    mdata->fmanager->drag_data_received = FALSE;
+    mdata->fmanager->icon_on_drop_dest = NULL;
+
+    g_clear_list(&mdata->fmanager->dragged_files, g_object_unref);
+    g_clear_object(&mdata->fmanager->xdnd_direct_save_destination);
+
+    xfdesktop_icon_view_unset_highlight(XFDESKTOP_ICON_VIEW(icon_view));
 }
 
 static void
@@ -3655,14 +3677,9 @@ xfdesktop_file_icon_manager_drag_leave(GtkWidget *icon_view,
                                        guint time_,
                                        MonitorData *mdata)
 {
-    mdata->fmanager->drag_dropped = FALSE;
-    mdata->fmanager->drag_data_received = FALSE;
-    mdata->fmanager->icon_on_drop_dest = NULL;
-
-    g_clear_list(&mdata->fmanager->dragged_files, g_object_unref);
-    g_clear_object(&mdata->fmanager->xdnd_direct_save_destination);
-
-    xfdesktop_icon_view_unset_highlight(XFDESKTOP_ICON_VIEW(icon_view));
+    if (!mdata->fmanager->drag_dropped) {
+        xfdesktop_file_icon_manager_reset_drop_state(icon_view, mdata);
+    }
 }
 
 static void
