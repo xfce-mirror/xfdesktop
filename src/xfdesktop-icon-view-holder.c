@@ -168,6 +168,10 @@ forward_enter_leave_to_desktop(GtkWidget *widget, GdkEventCrossing *event, Xfdes
 static void
 init_for_wayland(XfdesktopIconViewHolder *holder, GtkAccelGroup *accel_group) {
     holder->container = gtk_window_new(GTK_WINDOW_TOPLEVEL);
+    // Keep the icon grid empty until the compositor configures the layer surface.
+    // GTK's default 200x200 allocation can fit an icon and overwrite its saved position.
+    gtk_window_set_default_size(GTK_WINDOW(holder->container), 1, 1);
+
     gtk_window_add_accel_group(GTK_WINDOW(holder->container), accel_group);
     gtk_widget_set_app_paintable(holder->container, TRUE);
     gtk_widget_add_events(holder->container, GDK_BUTTON_PRESS_MASK | GDK_BUTTON_RELEASE_MASK);
