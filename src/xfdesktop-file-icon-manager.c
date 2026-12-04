@@ -95,6 +95,7 @@
 #define XDND_DIRECT_SAVE0_NAME "XdndDirectSave0"
 #define APPLICATION_OCTET_STREAM_NAME "application/octet-stream"
 #define NETSCAPE_URL_NAME "_NETSCAPE_URL"
+#define MOZ_FILE_PROMISE_URL_NAME "application/x-moz-file-promise-url"
 #define NAMED_DROP_TARGET_KEY "xfdesktop-named-drop-target"
 
 struct _XfdesktopFileIconManager
@@ -121,6 +122,7 @@ struct _XfdesktopFileIconManager
     GtkTargetList *drop_targets;
 
     gboolean drag_dropped;
+    GdkDragContext *drag_context;
     gboolean drag_data_received;
     XfdesktopFileIcon *icon_on_drop_dest;
     GList *dragged_files;
@@ -281,6 +283,8 @@ static void xfdesktop_file_icon_manager_drag_leave(GtkWidget *icon_view,
                                                    GdkDragContext *context,
                                                    guint time_,
                                                    MonitorData *mdata);
+static void xfdesktop_file_icon_manager_reset_drop_state(GtkWidget *icon_view,
+                                                         MonitorData *mdata);
 
 static GdkDragAction xfdesktop_file_icon_manager_drag_drop_ask(XfdesktopFileIconManager *fmanager,
                                                                GtkWidget *parent,
@@ -380,6 +384,7 @@ static const GtkTargetEntry drop_targets[] = {
     { XDND_DIRECT_SAVE0_NAME, 0, TARGET_XDND_DIRECT_SAVE0 },
     { APPLICATION_OCTET_STREAM_NAME, 0, TARGET_APPLICATION_OCTET_STREAM },
     { NETSCAPE_URL_NAME, 0, TARGET_NETSCAPE_URL, },
+    { MOZ_FILE_PROMISE_URL_NAME, 0, TARGET_TEXT_URI_LIST, },
 };
 
 static XfdesktopClipboardManager *clipboard_manager = NULL;
@@ -3081,6 +3086,11 @@ xfdesktop_file_icon_manager_drag_motion(GtkWidget *icon_view,
 {
     TRACE("entering");
 
+    if (mdata->fmanager->drag_dropped) {
+        xfdesktop_file_icon_manager_reset_drop_state(icon_view, mdata);
+    }
+
+    mdata->fmanager->drag_context = context;
     mdata->fmanager->icon_on_drop_dest = determine_icon_on_drop_dest(mdata, x, y);
 
     GtkTargetList *targets = xfdesktop_icon_view_get_drag_dest_targets(XFDESKTOP_ICON_VIEW(icon_view));
@@ -3461,7 +3471,7 @@ handle_application_octet_stream_drop_data(MonitorData *mdata,
         // Even though we're not done, we don't need this data anymore, as
         // we've saved what we need in 'xddata'.
         XfdesktopIconView *icon_view = xfdesktop_icon_view_holder_get_icon_view(mdata->holder);
-        xfdesktop_file_icon_manager_drag_leave(GTK_WIDGET(icon_view), context, 0, mdata);
+        xfdesktop_file_icon_manager_reset_drop_state(GTK_WIDGET(icon_view), mdata);
     }
 
     return success;
@@ -3568,7 +3578,9 @@ xfdesktop_file_icon_manager_drag_data_received(GtkWidget *icon_view,
     g_free(target_name);
 #endif
 
-    if (mdata->fmanager->icon_on_drop_dest != NULL) {
+    if (context == mdata->fmanager->drag_context && mdata->fmanager->icon_on_drop_dest != NULL) {
+        gboolean waiting_for_moz = FALSE;
+
         if (!mdata->fmanager->drag_data_received) {
             if (info == xfdesktop_icon_view_get_icon_drag_info()
                 && mdata->fmanager->icon_on_drop_dest != mdata->fmanager->desktop_icon)
@@ -3576,14 +3588,35 @@ xfdesktop_file_icon_manager_drag_data_received(GtkWidget *icon_view,
                 mdata->fmanager->dragged_files = get_dragged_files_for_icons(mdata, context, data);
                 mdata->fmanager->drag_data_received = TRUE;
             } else if (info == TARGET_TEXT_URI_LIST) {
-                gchar *uri_list = g_strndup((gchar *)gtk_selection_data_get_data(data), gtk_selection_data_get_length(data));
-                mdata->fmanager->dragged_files = xfdesktop_file_utils_file_list_from_string(uri_list);
-                g_free(uri_list);
-                mdata->fmanager->drag_data_received = TRUE;
+                GdkAtom moz = gdk_atom_intern_static_string(MOZ_FILE_PROMISE_URL_NAME);
+                gconstpointer raw = gtk_selection_data_get_data(data);
+                gint length = gtk_selection_data_get_length(data);
+
+                if (gtk_selection_data_get_target(data) == moz) {
+                    gchar *uri = length > 0 ? g_utf16_to_utf8((const gunichar2 *)raw, length / 2, NULL, NULL, NULL) : NULL;
+                    if (uri != NULL && (g_str_has_prefix(uri, "http://") || g_str_has_prefix(uri, "https://"))) {
+                        g_clear_list(&mdata->fmanager->dragged_files, g_object_unref);
+                        mdata->fmanager->dragged_files = xfdesktop_file_utils_file_list_from_string(uri);
+                    }
+                    g_free(uri);
+                    mdata->fmanager->drag_data_received = TRUE;
+                } else {
+                    gchar *uri_list = g_strndup((const gchar *)raw, length);
+                    g_clear_list(&mdata->fmanager->dragged_files, g_object_unref);
+                    mdata->fmanager->dragged_files = xfdesktop_file_utils_file_list_from_string(uri_list);
+                    g_free(uri_list);
+
+                    waiting_for_moz = g_list_find(gdk_drag_context_list_targets(context), GDK_ATOM_TO_POINTER(moz)) != NULL;
+                    if (waiting_for_moz) {
+                        gtk_drag_get_data(icon_view, context, moz, time_);
+                    } else {
+                        mdata->fmanager->drag_data_received = TRUE;
+                    }
+                }
             }
         }
 
-        if (mdata->fmanager->drag_dropped) {
+        if (mdata->fmanager->drag_dropped && !waiting_for_moz) {
             gboolean success = FALSE;
             gboolean done = TRUE;
 
@@ -3603,7 +3636,7 @@ xfdesktop_file_icon_manager_drag_data_received(GtkWidget *icon_view,
 
             if (done) {
                 gtk_drag_finish(context, success, FALSE, time_);
-                xfdesktop_file_icon_manager_drag_leave(icon_view, context, time_, mdata);
+                xfdesktop_file_icon_manager_reset_drop_state(icon_view, mdata);
             }
         }
     }
@@ -3691,6 +3724,7 @@ xfdesktop_file_icon_manager_drag_drop(GtkWidget *icon_view,
                                       MonitorData *mdata)
 {
     // Re-check; drag-leave will have cleared this out.
+    mdata->fmanager->drag_context = context;
     mdata->fmanager->icon_on_drop_dest = determine_icon_on_drop_dest(mdata, x, y);
 
     GtkTargetList *targets = xfdesktop_icon_view_get_drag_dest_targets(XFDESKTOP_ICON_VIEW(icon_view));
@@ -3719,7 +3753,6 @@ xfdesktop_file_icon_manager_drag_drop(GtkWidget *icon_view,
         return FALSE;
     } else  {
         DBG("dropped, getting data for target %s", gdk_atom_name(target));
-        mdata->fmanager->drag_dropped = TRUE;
 
         if (target == gdk_atom_intern_static_string(XDND_DIRECT_SAVE0_NAME)
             && !handle_xdnd_direct_save_drop(mdata, context, x, y))
@@ -3730,10 +3763,24 @@ xfdesktop_file_icon_manager_drag_drop(GtkWidget *icon_view,
         {
             return FALSE;
         } else {
+            mdata->fmanager->drag_dropped = TRUE;
             gtk_drag_get_data(icon_view, context, target, time_);
             return TRUE;
         }
     }
+}
+
+static void
+xfdesktop_file_icon_manager_reset_drop_state(GtkWidget *icon_view, MonitorData *mdata) {
+    mdata->fmanager->drag_dropped = FALSE;
+    mdata->fmanager->drag_context = NULL;
+    mdata->fmanager->drag_data_received = FALSE;
+    mdata->fmanager->icon_on_drop_dest = NULL;
+
+    g_clear_list(&mdata->fmanager->dragged_files, g_object_unref);
+    g_clear_object(&mdata->fmanager->xdnd_direct_save_destination);
+
+    xfdesktop_icon_view_unset_highlight(XFDESKTOP_ICON_VIEW(icon_view));
 }
 
 static void
@@ -3742,14 +3789,9 @@ xfdesktop_file_icon_manager_drag_leave(GtkWidget *icon_view,
                                        guint time_,
                                        MonitorData *mdata)
 {
-    mdata->fmanager->drag_dropped = FALSE;
-    mdata->fmanager->drag_data_received = FALSE;
-    mdata->fmanager->icon_on_drop_dest = NULL;
-
-    g_clear_list(&mdata->fmanager->dragged_files, g_object_unref);
-    g_clear_object(&mdata->fmanager->xdnd_direct_save_destination);
-
-    xfdesktop_icon_view_unset_highlight(XFDESKTOP_ICON_VIEW(icon_view));
+    if (!mdata->fmanager->drag_dropped) {
+        xfdesktop_file_icon_manager_reset_drop_state(icon_view, mdata);
+    }
 }
 
 static void
