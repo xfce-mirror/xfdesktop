@@ -3084,7 +3084,7 @@ xfdesktop_file_icon_manager_drag_motion(GtkWidget *icon_view,
 {
     TRACE("entering");
 
-    if (mdata->fmanager->drag_dropped) {
+    if (context != mdata->fmanager->drag_context) {
         xfdesktop_file_icon_manager_reset_drop_state(icon_view, mdata);
     }
 
@@ -3698,6 +3698,10 @@ xfdesktop_file_icon_manager_drag_drop(GtkWidget *icon_view,
                                       guint time_,
                                       MonitorData *mdata)
 {
+    if (context != mdata->fmanager->drag_context) {
+        xfdesktop_file_icon_manager_reset_drop_state(icon_view, mdata);
+    }
+
     // Re-check; drag-leave will have cleared this out.
     mdata->fmanager->drag_context = context;
     mdata->fmanager->icon_on_drop_dest = determine_icon_on_drop_dest(mdata, x, y);
@@ -3764,7 +3768,7 @@ xfdesktop_file_icon_manager_drag_leave(GtkWidget *icon_view,
                                        guint time_,
                                        MonitorData *mdata)
 {
-    if (!mdata->fmanager->drag_dropped) {
+    if (!mdata->fmanager->drag_dropped && context == mdata->fmanager->drag_context) {
         xfdesktop_file_icon_manager_reset_drop_state(icon_view, mdata);
     }
 }
