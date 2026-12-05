@@ -111,6 +111,7 @@ struct _XfdesktopFileIconManager
     XfdesktopIconPositionConfigs *position_configs;
 
     GList *monitor_config_datas;
+    GList *pending_icon_view_desktops;
 
     GdkScreen *gscreen;
 
@@ -187,11 +188,13 @@ typedef struct {
     GtkWidget *monitor_list_view;
     GtkListStore *monitor_list;
     XfdesktopIconPositionConfig *fallback;
+    gchar *monitor_id;
 } MonitorConfigurationResponseData;
 
 static void maybe_complete_monitor_update(XfdesktopFileIconManager *fmanager);
 static void xfdesktop_file_icon_manager_freeze(XfdesktopIconViewManager *manager);
 static void xfdesktop_file_icon_manager_thaw(XfdesktopIconViewManager *manager);
+static void begin_create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop);
 
 static void
 monitor_configuration_response_data_free(MonitorConfigurationResponseData *mcrdata) {
@@ -201,6 +204,7 @@ monitor_configuration_response_data_free(MonitorConfigurationResponseData *mcrda
     // Keep fmanager alive through completion; mcrdata owns a reference here.
     xfdesktop_icon_view_manager_thaw(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
 
+    g_free(mcrdata->monitor_id);
     g_object_unref(mcrdata->desktop);
     g_object_unref(mcrdata->fmanager);
     g_free(mcrdata);
@@ -657,6 +661,7 @@ xfdesktop_file_icon_manager_dispose(GObject *obj)
         g_cancellable_cancel(cdfwpdata->cancellable);
     }
     g_clear_pointer(&fmanager->pending_created_desktop_files, g_list_free);
+    g_clear_list(&fmanager->pending_icon_view_desktops, g_object_unref);
 
     g_clear_pointer(&fmanager->monitor_data, g_hash_table_destroy);
     g_clear_object(&fmanager->model);
@@ -1480,6 +1485,20 @@ xfdesktop_file_icon_manager_thaw(XfdesktopIconViewManager *manager) {
 
     --fmanager->freeze_count;
     maybe_complete_monitor_update(fmanager);
+
+    if (fmanager->freeze_count == 0 && fmanager->monitor_config_datas == NULL) {
+        while (fmanager->pending_icon_view_desktops != NULL) {
+            XfceDesktop *desktop = fmanager->pending_icon_view_desktops->data;
+            fmanager->pending_icon_view_desktops = g_list_delete_link(fmanager->pending_icon_view_desktops,
+                                                                      fmanager->pending_icon_view_desktops);
+            begin_create_icon_view(fmanager, desktop);
+            g_object_unref(desktop);
+
+            if (fmanager->monitor_config_datas != NULL) {
+                break;
+            }
+        }
+    }
 }
 
 static void
@@ -1578,9 +1597,12 @@ config_chooser_dialog_response(GtkWidget *dialog, GtkResponseType response, Moni
     }
 
     XfwMonitor *monitor = xfce_desktop_get_monitor(mcrdata->desktop);
-    xfdesktop_icon_position_configs_assign_monitor(mcrdata->fmanager->position_configs, position_config, monitor);
+    XfwScreen *screen = xfdesktop_icon_view_manager_get_screen(XFDESKTOP_ICON_VIEW_MANAGER(mcrdata->fmanager));
+    if (g_list_find(xfw_screen_get_monitors(screen), monitor) != NULL && g_strcmp0(xfw_monitor_get_identifier(monitor), mcrdata->monitor_id) == 0) {
+        xfdesktop_icon_position_configs_assign_monitor(mcrdata->fmanager->position_configs, position_config, monitor);
 
-    finish_create_icon_view(mcrdata->fmanager, mcrdata->desktop, position_config);
+        finish_create_icon_view(mcrdata->fmanager, mcrdata->desktop, position_config);
+    }
 
     gtk_widget_destroy(dialog);
 }
@@ -1622,6 +1644,9 @@ begin_create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop)
             }
             xfdesktop_icon_position_configs_assign_monitor(fmanager->position_configs, position_config, monitor);
             finish_create_icon_view(fmanager, desktop, position_config);
+        } else if (fmanager->freeze_count > 0 || fmanager->monitor_config_datas != NULL) {
+            fmanager->pending_icon_view_desktops = g_list_append(fmanager->pending_icon_view_desktops,
+                                                                 g_object_ref(desktop));
         } else {
             GtkBuilder *builder = gtk_builder_new_from_resource("/org/xfce/xfdesktop/settings/xfdesktop-monitor-chooser-ui.glade");
             g_assert(builder != NULL);
@@ -1676,6 +1701,7 @@ begin_create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop)
             mcrdata->monitor_list_view = monitor_list_view;
             mcrdata->monitor_list = monitor_list;
             mcrdata->fallback = candidates->data;
+            mcrdata->monitor_id = g_strdup(xfw_monitor_get_identifier(monitor));
             fmanager->monitor_config_datas = g_list_append(fmanager->monitor_config_datas, mcrdata);
 
             g_signal_connect_data(dialog,
@@ -1697,10 +1723,21 @@ begin_create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop)
 }
 
 static void
+dismiss_pending_chooser_dialogs(XfdesktopFileIconManager *fmanager) {
+    while (fmanager->monitor_config_datas != NULL) {
+        MonitorConfigurationResponseData *mcrdata = fmanager->monitor_config_datas->data;
+        fmanager->pending_icon_view_desktops = g_list_append(fmanager->pending_icon_view_desktops,
+                                                             g_object_ref(mcrdata->desktop));
+        gtk_widget_destroy(mcrdata->dialog);
+    }
+}
+
+static void
 xfdesktop_file_icon_manager_desktop_added(XfdesktopIconViewManager *manager, XfceDesktop *desktop) {
     TRACE("entering");
 
     XfdesktopFileIconManager *fmanager = XFDESKTOP_FILE_ICON_MANAGER(manager);
+    dismiss_pending_chooser_dialogs(fmanager);
     begin_create_icon_view(fmanager, desktop);
 }
 
@@ -1713,6 +1750,8 @@ xfdesktop_file_icon_manager_desktop_removed(XfdesktopIconViewManager *manager, X
 
     xfdesktop_icon_position_configs_unassign_monitor(fmanager->position_configs, monitor);
     request_monitor_update(fmanager);
+
+    dismiss_pending_chooser_dialogs(fmanager);
 
     MonitorData *mdata = g_hash_table_lookup(fmanager->monitor_data, monitor);
     if (mdata != NULL) {
@@ -1730,12 +1769,11 @@ xfdesktop_file_icon_manager_desktop_removed(XfdesktopIconViewManager *manager, X
 
         g_hash_table_remove(fmanager->monitor_data, monitor);
     } else {
-        for (GList *l = fmanager->monitor_config_datas; l != NULL; l = l->next) {
-            MonitorConfigurationResponseData *mcrdata = l->data;
-            if (mcrdata->desktop == desktop) {
-                gtk_widget_destroy(mcrdata->dialog);
-                break;
-            }
+        GList *pending = g_list_find(fmanager->pending_icon_view_desktops, desktop);
+        if (pending != NULL) {
+            g_object_unref(desktop);
+            fmanager->pending_icon_view_desktops = g_list_delete_link(fmanager->pending_icon_view_desktops,
+                                                                      pending);
         }
     }
 }
