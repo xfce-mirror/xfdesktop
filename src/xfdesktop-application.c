@@ -185,6 +185,8 @@ struct _XfdesktopApplication
 
     GList *desktops;  // XfceDesktop
     GHashTable *monitors;  // XfwMonitor -> XfceDesktop
+    gboolean updating_monitors;
+    gboolean monitor_update_pending;
     GHashTable *changed_monitors;  // XfceDesktop -> XfwMonitor
     guint changed_monitors_idle_id;
 
@@ -882,14 +884,14 @@ remove_monitor_desktop(XfdesktopApplication *app, XfwMonitor *monitor) {
 // the rest are hidden.
 static void
 handle_new_mirror_sets(XfdesktopApplication *app, GList *mirror_sets) {
-    for (GList *lms = mirror_sets; lms != NULL; lms = lms->next) {
+    for (GList *lms = mirror_sets; lms != NULL && !app->monitor_update_pending; lms = lms->next) {
         GList *mirror_set = lms->data;
 
         XfwMonitor *preferred_monitor = g_list_nth_data(mirror_set, 0);
         g_assert(preferred_monitor != NULL);
         add_monitor_desktop(app, preferred_monitor);
 
-        for (GList *lm = mirror_set->next; lm != NULL; lm = lm->next) {
+        for (GList *lm = mirror_set->next; lm != NULL && !app->monitor_update_pending; lm = lm->next) {
             XfwMonitor *hidden_monitor = XFW_MONITOR(lm->data);
             remove_monitor_desktop(app, hidden_monitor);
         }
@@ -930,7 +932,7 @@ build_monitor_mirror_sets(XfdesktopApplication *app) {
     GList *monitors = g_list_copy(xfw_screen_get_monitors(app->screen));
     for (GList *lm = monitors; lm != NULL;) {
         XfwMonitor *monitor = XFW_MONITOR(lm->data);
-        GList *cur_mirror_set = g_list_append(NULL, monitor);
+        GList *cur_mirror_set = g_list_append(NULL, g_object_ref(monitor));
 
         GdkRectangle geom;
         xfw_monitor_get_logical_geometry(monitor, &geom);
@@ -956,7 +958,7 @@ build_monitor_mirror_sets(XfdesktopApplication *app) {
             // which case things will just be broken, and that's life.
             if (a_geom.x == geom.x && a_geom.y == geom.y) {
                 remaining = g_list_delete_link(remaining, cur);
-                cur_mirror_set = g_list_append(cur_mirror_set, a_monitor);
+                cur_mirror_set = g_list_append(cur_mirror_set, g_object_ref(a_monitor));
             }
         }
 
@@ -978,36 +980,59 @@ build_monitor_mirror_sets(XfdesktopApplication *app) {
 }
 
 static void
-handle_monitors_changed(XfdesktopApplication *app) {
-#ifdef ENABLE_DESKTOP_ICONS
-    XfdesktopIconViewManager *manager = app->icon_view_manager;
+free_monitor_mirror_set(gpointer mirror_set) {
+    g_list_free_full(mirror_set, g_object_unref);
+}
 
-    if (manager != NULL) {
-        xfdesktop_icon_view_manager_freeze(manager);
-    }
-#endif
-
+static void
+reconcile_monitor_desktops(XfdesktopApplication *app) {
     // Release obsolete assignments before selecting replacement layouts, but
     // defer redistribution and new-view attachment until assignments settle.
-    GList *current_monitors = xfw_screen_get_monitors(app->screen);
     GList *desktop_monitors = g_hash_table_get_keys(app->monitors);
-    for (GList *l = desktop_monitors; l != NULL; l = l->next) {
+    for (GList *l = desktop_monitors; l != NULL && !app->monitor_update_pending; l = l->next) {
         XfwMonitor *monitor = XFW_MONITOR(l->data);
-        if (g_list_find(current_monitors, monitor) == NULL) {
+        if (g_list_find(xfw_screen_get_monitors(app->screen), monitor) == NULL) {
             remove_monitor_desktop(app, monitor);
         }
     }
     g_list_free(desktop_monitors);
 
-    GList *mirror_sets = build_monitor_mirror_sets(app);
-    handle_new_mirror_sets(app, mirror_sets);
-    g_list_free_full(mirror_sets, (GDestroyNotify)g_list_free);
+    if (!app->monitor_update_pending) {
+        GList *mirror_sets = build_monitor_mirror_sets(app);
+        handle_new_mirror_sets(app, mirror_sets);
+        g_list_free_full(mirror_sets, free_monitor_mirror_set);
+    }
+}
+
+static void
+handle_monitors_changed(XfdesktopApplication *app) {
+    // Showing a desktop window can dispatch monitor changes. Finish the current
+    // operation before reconciling again against a fresh monitor list.
+    app->monitor_update_pending = TRUE;
+    if (app->updating_monitors) {
+        return;
+    }
+
+    app->updating_monitors = TRUE;
+    do {
+#ifdef ENABLE_DESKTOP_ICONS
+        XfdesktopIconViewManager *manager = app->icon_view_manager;
+        if (manager != NULL) {
+            xfdesktop_icon_view_manager_freeze(manager);
+        }
+#endif
+        do {
+            app->monitor_update_pending = FALSE;
+            reconcile_monitor_desktops(app);
+        } while (app->monitor_update_pending);
 
 #ifdef ENABLE_DESKTOP_ICONS
-    if (manager != NULL) {
-        xfdesktop_icon_view_manager_thaw(manager);
-    }
+        if (manager != NULL) {
+            xfdesktop_icon_view_manager_thaw(manager);
+        }
 #endif
+    } while (app->monitor_update_pending);
+    app->updating_monitors = FALSE;
 }
 
 static void
@@ -1051,9 +1076,7 @@ monitor_changed(XfwMonitor *monitor, GParamSpec *pspec, XfdesktopApplication *ap
 }
 
 static void
-screen_monitor_added(XfwScreen *screen, XfwMonitor *monitor, XfdesktopApplication *app) {
-    TRACE("entering, %s", xfw_monitor_get_description(monitor));
-
+watch_monitor(XfwMonitor *monitor, XfdesktopApplication *app) {
     g_signal_connect(monitor, "notify::logical-geometry",
                      G_CALLBACK(monitor_changed), app);
     g_signal_connect(monitor, "notify::physical-geometry",
@@ -1062,16 +1085,18 @@ screen_monitor_added(XfwScreen *screen, XfwMonitor *monitor, XfdesktopApplicatio
                      G_CALLBACK(monitor_changed), app);
     g_signal_connect(monitor, "notify::is-primary",
                      G_CALLBACK(monitor_changed), app);
+}
 
-    handle_monitors_changed(app);
+static void
+screen_monitor_added(XfwScreen *screen, XfwMonitor *monitor, XfdesktopApplication *app) {
+    TRACE("entering, %s", xfw_monitor_get_description(monitor));
+    watch_monitor(monitor, app);
 }
 
 static void
 screen_monitor_removed(XfwScreen *screen, XfwMonitor *monitor, XfdesktopApplication *app) {
     TRACE("entering, %s", xfw_monitor_get_description(monitor));
     g_signal_handlers_disconnect_by_data(monitor, app);
-    // Reconciliation owns removal so redistribution cannot precede its scope.
-    handle_monitors_changed(app);
 }
 
 static void
@@ -1138,16 +1163,16 @@ xfdesktop_application_start(XfdesktopApplication *app)
     menu_init(app->channel);
     windowlist_init(app->channel);
 
-    GList *monitors = xfw_screen_get_monitors(app->screen);
-    for (GList *l = monitors; l != NULL; l = l->next) {
-        XfwMonitor *monitor = XFW_MONITOR(l->data);
-        screen_monitor_added(app->screen, monitor, app);
-    }
-
     g_signal_connect(app->screen, "monitor-added",
                      G_CALLBACK(screen_monitor_added), app);
     g_signal_connect(app->screen, "monitor-removed",
                      G_CALLBACK(screen_monitor_removed), app);
+    g_signal_connect_swapped(app->screen, "monitors-changed",
+                             G_CALLBACK(handle_monitors_changed), app);
+    for (GList *l = xfw_screen_get_monitors(app->screen); l != NULL; l = l->next) {
+        watch_monitor(XFW_MONITOR(l->data), app);
+    }
+    handle_monitors_changed(app);
 
     if (g_list_length(app->desktops) == 1) {
         xfce_desktop_set_is_active(XFCE_DESKTOP(g_list_nth_data(app->desktops, 0)), TRUE);
