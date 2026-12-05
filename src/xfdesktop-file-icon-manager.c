@@ -106,6 +106,9 @@ struct _XfdesktopFileIconManager
 
     gboolean ready;
 
+    GtkWidget *active_chooser_dialog;
+    gboolean chooser_dialog_dismissed;
+
     XfdesktopFileIconModel *model;
     GHashTable *monitor_data;  // XfwMonitor (owner) -> MonitorData (owner)
     XfdesktopIconPositionConfigs *position_configs;
@@ -1328,12 +1331,141 @@ xfdesktop_settings_launch(GtkWidget *w, MonitorData *mdata) {
 }
 
 static void
-create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
-    MonitorData *mdata = g_new0(MonitorData, 1);
-    mdata->fmanager = fmanager;
+dismiss_active_chooser_dialog(XfdesktopFileIconManager *fmanager) {
+    if (fmanager->active_chooser_dialog != NULL) {
+        fmanager->chooser_dialog_dismissed = TRUE;
+        gtk_widget_destroy(fmanager->active_chooser_dialog);
+        fmanager->active_chooser_dialog = NULL;
+    }
+}
 
+static void
+create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
     XfwScreen *screen = xfdesktop_icon_view_manager_get_screen(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
     XfconfChannel *channel = xfdesktop_icon_view_manager_get_channel(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
+    XfwMonitor *monitor = xfce_desktop_get_monitor(desktop);
+    XfdesktopIconPositionLevel level;
+    if (xfw_monitor_is_primary(monitor)) {
+        level = XFDESKTOP_ICON_POSITION_LEVEL_PRIMARY;
+    } else if (g_list_length(xfw_screen_get_monitors(screen)) == 2
+               || g_list_nth_data(xfw_screen_get_monitors(screen), 0) == monitor
+               || g_list_nth_data(xfw_screen_get_monitors(screen), 1) == monitor)
+    {
+        level = XFDESKTOP_ICON_POSITION_LEVEL_SECONDARY;
+    } else {
+        level = XFDESKTOP_ICON_POSITION_LEVEL_OTHER;
+    }
+
+    GList *candidates = NULL;
+    XfdesktopIconPositionConfig *position_config = xfdesktop_icon_position_configs_add_monitor(fmanager->position_configs,
+                                                                                               monitor,
+                                                                                               level,
+                                                                                               &candidates);
+
+    while (position_config == NULL && candidates != NULL) {
+        if (fmanager->active_chooser_dialog != NULL) {
+            position_config = candidates->data;
+            g_list_free(candidates);
+            break;
+        }
+
+        GtkBuilder *builder = gtk_builder_new_from_resource("/org/xfce/xfdesktop/settings/xfdesktop-monitor-chooser-ui.glade");
+        g_assert(builder != NULL);
+
+        GtkWidget *dialog = GTK_WIDGET(gtk_builder_get_object(builder, "monitor_candidates_chooser"));
+
+        gchar *monitor_question_text = g_strdup_printf( _("Would you like to assign an existing desktop icon layout to monitor <b>%s</b>?"),
+                                                       xfw_monitor_get_description(monitor));
+        GtkWidget *monitor_question_label = GTK_WIDGET(gtk_builder_get_object(builder, "monitor_question_label"));
+        gtk_label_set_text(GTK_LABEL(monitor_question_label), monitor_question_text);
+        g_free(monitor_question_text);
+
+        GtkWidget *monitor_list_view = GTK_WIDGET(gtk_builder_get_object(builder, "monitor_list_view"));
+        GtkCellRenderer *name_renderer = gtk_cell_renderer_text_new();
+        GtkTreeViewColumn *col = gtk_tree_view_column_new_with_attributes(N_("Monitors"),
+                                                                          name_renderer,
+                                                                          "text", 0,
+                                                                          NULL);
+        gtk_tree_view_append_column(GTK_TREE_VIEW(monitor_list_view), col);
+
+        GtkListStore *monitor_list = GTK_LIST_STORE(gtk_builder_get_object(builder, "monitor_list"));
+        for (GList *lc = candidates; lc != NULL; lc = lc->next) {
+            XfdesktopIconPositionConfig *candidate = lc->data;
+
+            GList *names = xfdesktop_icon_position_config_get_monitor_display_names(candidate);
+            for (GList *ln = names; ln != NULL; ln = ln->next) {
+                const gchar *name = ln->data;
+                GtkTreeIter iter;
+                gtk_list_store_append(monitor_list, &iter);
+                gtk_list_store_set(monitor_list, &iter,
+                                   0, name,
+                                   1, candidate,
+                                   -1);
+            }
+            g_list_free(names);
+        }
+
+        GtkWidget *radio_auto_assign = GTK_WIDGET(gtk_builder_get_object(builder, "radio_auto_assign"));
+        GtkWidget *chk_always_auto_assign = GTK_WIDGET(gtk_builder_get_object(builder, "chk_always_auto_assign"));
+        g_object_bind_property(radio_auto_assign, "active", chk_always_auto_assign, "sensitive", G_BINDING_SYNC_CREATE);
+        GtkWidget *radio_select_monitor = GTK_WIDGET(gtk_builder_get_object(builder, "radio_select_monitor"));
+
+        fmanager->active_chooser_dialog = dialog;
+        gchar *monitor_id = g_strdup(xfw_monitor_get_identifier(monitor));
+
+        gtk_widget_show_all(dialog);
+        GtkResponseType response = gtk_dialog_run(GTK_DIALOG(dialog));
+        fmanager->active_chooser_dialog = NULL;
+
+        if (response == GTK_RESPONSE_ACCEPT) {
+            if (gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(radio_select_monitor))) {
+                GtkTreeSelection *selection = gtk_tree_view_get_selection(GTK_TREE_VIEW(monitor_list_view));
+                GtkTreeIter iter;
+                if (gtk_tree_selection_get_selected(selection, NULL, &iter)) {
+                    gtk_tree_model_get(GTK_TREE_MODEL(monitor_list), &iter, 1, &position_config, -1);
+                }
+            }
+        }
+
+        if (position_config == NULL) {
+            // Either they selected auto-assign, didn't select anything, or
+            // canceled the dialog, so we auto-assign for them.
+            position_config = candidates->data;
+        }
+
+        gboolean dismissed = fmanager->chooser_dialog_dismissed;
+        fmanager->chooser_dialog_dismissed = FALSE;
+        gboolean monitor_valid = g_list_find(xfw_screen_get_monitors(screen), monitor) != NULL
+                                 && g_strcmp0(xfw_monitor_get_identifier(monitor), monitor_id) == 0;
+        g_free(monitor_id);
+        g_object_unref(builder);
+        g_list_free(candidates);
+        candidates = NULL;
+
+        if (!monitor_valid) {
+            return;
+        }
+
+        if (dismissed) {
+            position_config = xfdesktop_icon_position_configs_add_monitor(fmanager->position_configs,
+                                                                          monitor,
+                                                                          level,
+                                                                          &candidates);
+        }
+    }
+
+    if (position_config == NULL) {
+        position_config = xfdesktop_icon_positions_try_migrate(channel, screen, monitor, level);
+        if (position_config == NULL) {
+            position_config = xfdesktop_icon_position_config_new(level);
+        }
+    }
+    xfdesktop_icon_position_configs_assign_monitor(fmanager->position_configs, position_config, monitor);
+
+    MonitorData *mdata = g_new0(MonitorData, 1);
+    mdata->fmanager = fmanager;
+    mdata->position_config = position_config;
+
     XfdesktopIconView *icon_view = g_object_new(XFDESKTOP_TYPE_ICON_VIEW,
                                                 "screen", screen,
                                                 "channel", channel,
@@ -1384,101 +1516,6 @@ create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
     GtkAccelGroup *accel_group = xfdesktop_icon_view_manager_get_accel_group(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
     mdata->holder = xfdesktop_icon_view_holder_new(screen, desktop, icon_view, accel_group);
 
-    XfwMonitor *monitor = xfce_desktop_get_monitor(desktop);
-    XfdesktopIconPositionLevel level;
-    if (xfw_monitor_is_primary(monitor)) {
-        level = XFDESKTOP_ICON_POSITION_LEVEL_PRIMARY;
-    } else if (g_list_length(xfw_screen_get_monitors(screen)) == 2
-               || g_list_nth_data(xfw_screen_get_monitors(screen), 0) == monitor
-               || g_list_nth_data(xfw_screen_get_monitors(screen), 1) == monitor)
-    {
-        level = XFDESKTOP_ICON_POSITION_LEVEL_SECONDARY;
-    } else {
-        level = XFDESKTOP_ICON_POSITION_LEVEL_OTHER;
-    }
-
-    GList *candidates = NULL;
-    mdata->position_config = xfdesktop_icon_position_configs_add_monitor(fmanager->position_configs,
-                                                                         monitor,
-                                                                         level,
-                                                                         &candidates);
-
-    if (mdata->position_config == NULL && candidates == NULL) {
-        mdata->position_config = xfdesktop_icon_positions_try_migrate(channel, screen, monitor, level);
-        if (mdata->position_config == NULL) {
-            mdata->position_config = xfdesktop_icon_position_config_new(level);
-        }
-        xfdesktop_icon_position_configs_assign_monitor(fmanager->position_configs, mdata->position_config, monitor);
-    }
-
-    if (mdata->position_config == NULL) {
-        g_assert(candidates != NULL);
-
-        GtkBuilder *builder = gtk_builder_new_from_resource("/org/xfce/xfdesktop/settings/xfdesktop-monitor-chooser-ui.glade");
-        g_assert(builder != NULL);
-
-        GtkWidget *dialog = GTK_WIDGET(gtk_builder_get_object(builder, "monitor_candidates_chooser"));
-
-        gchar *monitor_question_text = g_strdup_printf( _("Would you like to assign an existing desktop icon layout to monitor <b>%s</b>?"),
-                                                       xfw_monitor_get_description(monitor));
-        GtkWidget *monitor_question_label = GTK_WIDGET(gtk_builder_get_object(builder, "monitor_question_label"));
-        gtk_label_set_text(GTK_LABEL(monitor_question_label), monitor_question_text);
-        g_free(monitor_question_text);
-
-        GtkWidget *monitor_list_view = GTK_WIDGET(gtk_builder_get_object(builder, "monitor_list_view"));
-        GtkCellRenderer *name_renderer = gtk_cell_renderer_text_new();
-        GtkTreeViewColumn *col = gtk_tree_view_column_new_with_attributes(N_("Monitors"),
-                                                                          name_renderer,
-                                                                          "text", 0,
-                                                                          NULL);
-        gtk_tree_view_append_column(GTK_TREE_VIEW(monitor_list_view), col);
-
-        GtkListStore *monitor_list = GTK_LIST_STORE(gtk_builder_get_object(builder, "monitor_list"));
-        for (GList *lc = candidates; lc != NULL; lc = lc->next) {
-            XfdesktopIconPositionConfig *candidate = lc->data;
-
-            GList *names = xfdesktop_icon_position_config_get_monitor_display_names(candidate);
-            for (GList *ln = names; ln != NULL; ln = ln->next) {
-                const gchar *name = ln->data;
-                GtkTreeIter iter;
-                gtk_list_store_append(monitor_list, &iter);
-                gtk_list_store_set(monitor_list, &iter,
-                                   0, name,
-                                   1, candidate,
-                                   -1);
-            }
-            g_list_free(names);
-        }
-
-        GtkWidget *radio_auto_assign = GTK_WIDGET(gtk_builder_get_object(builder, "radio_auto_assign"));
-        GtkWidget *chk_always_auto_assign = GTK_WIDGET(gtk_builder_get_object(builder, "chk_always_auto_assign"));
-        g_object_bind_property(radio_auto_assign, "active", chk_always_auto_assign, "sensitive", G_BINDING_SYNC_CREATE);
-        GtkWidget *radio_select_monitor = GTK_WIDGET(gtk_builder_get_object(builder, "radio_select_monitor"));
-
-        gtk_widget_show_all(dialog);
-        GtkResponseType response = gtk_dialog_run(GTK_DIALOG(dialog));
-        if (response == GTK_RESPONSE_ACCEPT) {
-            if (gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(radio_select_monitor))) {
-                GtkTreeSelection *selection = gtk_tree_view_get_selection(GTK_TREE_VIEW(monitor_list_view));
-                GtkTreeIter iter;
-                if (gtk_tree_selection_get_selected(selection, NULL, &iter)) {
-                    gtk_tree_model_get(GTK_TREE_MODEL(monitor_list), &iter, 1, &mdata->position_config, -1);
-                }
-            }
-        }
-
-        if (mdata->position_config == NULL) {
-            // Either they selected auto-assign, didn't select anything, or
-            // canceled the dialog, so we auto-assign for them.
-            mdata->position_config = candidates->data;
-        }
-
-        xfdesktop_icon_position_configs_assign_monitor(fmanager->position_configs, mdata->position_config, monitor);
-
-        g_list_free(candidates);
-        g_object_unref(builder);
-    }
-
     mdata->filter = xfdesktop_file_icon_model_filter_new(channel, fmanager->position_configs, monitor, fmanager->model);
     if (fmanager->ready) {
         xfdesktop_icon_view_set_model(icon_view, GTK_TREE_MODEL(mdata->filter));
@@ -1523,6 +1560,7 @@ xfdesktop_file_icon_manager_desktop_added(XfdesktopIconViewManager *manager, Xfc
     TRACE("entering");
 
     XfdesktopFileIconManager *fmanager = XFDESKTOP_FILE_ICON_MANAGER(manager);
+    dismiss_active_chooser_dialog(fmanager);
     create_icon_view(fmanager, desktop);
     update_icon_monitors(fmanager);
 }
@@ -1531,6 +1569,8 @@ static void
 xfdesktop_file_icon_manager_desktop_removed(XfdesktopIconViewManager *manager, XfceDesktop *desktop) {
     TRACE("entering");
     XfdesktopFileIconManager *fmanager = XFDESKTOP_FILE_ICON_MANAGER(manager);
+
+    dismiss_active_chooser_dialog(fmanager);
 
     XfwMonitor *monitor = xfce_desktop_get_monitor(desktop);
 
