@@ -1342,6 +1342,21 @@ xfdesktop_icon_position_configs_assign_monitor(XfdesktopIconPositionConfigs *con
     g_return_if_fail(XFW_IS_MONITOR(monitor));
 
     const gchar *monitor_id = xfw_monitor_get_identifier(monitor);
+
+    for (GList *l = configs->configs; l != NULL; l = l->next) {
+        XfdesktopIconPositionConfig *a_config = l->data;
+        if (a_config == config) {
+            continue;
+        }
+
+        g_hash_table_remove(a_config->monitors, monitor_id);
+
+        XfwMonitor *a_monitor = g_hash_table_lookup(configs->config_to_monitor, a_config);
+        if (a_monitor != NULL && g_strcmp0(xfw_monitor_get_identifier(a_monitor), monitor_id) == 0) {
+            g_hash_table_remove(configs->config_to_monitor, a_config);
+        }
+    }
+
     if (!g_hash_table_contains(config->monitors, monitor_id)) {
         XfdesktopIconPositionMonitor *pos_monitor = g_new0(XfdesktopIconPositionMonitor, 1);
         pos_monitor->display_name = g_strdup(xfw_monitor_get_description(monitor));
