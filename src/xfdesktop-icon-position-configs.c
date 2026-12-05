@@ -1366,12 +1366,15 @@ xfdesktop_icon_position_configs_assign_monitor(XfdesktopIconPositionConfigs *con
         }
     }
 
-    if (!g_hash_table_contains(config->monitors, monitor_id)) {
-        XfdesktopIconPositionMonitor *pos_monitor = g_new0(XfdesktopIconPositionMonitor, 1);
-        pos_monitor->display_name = g_strdup(xfw_monitor_get_description(monitor));
-        xfw_monitor_get_logical_geometry(monitor, &pos_monitor->geometry);
+    XfdesktopIconPositionMonitor *pos_monitor = g_hash_table_lookup(config->monitors, monitor_id);
+    if (pos_monitor == NULL) {
+        pos_monitor = g_new0(XfdesktopIconPositionMonitor, 1);
         g_hash_table_insert(config->monitors, g_strdup(monitor_id), pos_monitor);
     }
+
+    g_free(pos_monitor->display_name);
+    pos_monitor->display_name = g_strdup(xfw_monitor_get_description(monitor));
+    xfw_monitor_get_logical_geometry(monitor, &pos_monitor->geometry);
 
     if (g_list_find(configs->configs, config) == NULL) {
         configs->configs = g_list_insert_sorted(configs->configs, config, compare_configs_by_level);
