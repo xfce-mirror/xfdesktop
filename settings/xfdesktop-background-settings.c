@@ -1540,7 +1540,19 @@ G_GNUC_END_IGNORE_DEPRECATIONS
     gint workspace_num = xfdesktop_settings_get_active_workspace(background_settings, xfw_window);
     GdkWindow *window = gtk_widget_get_window(background_settings->image_iconview);
     GdkDisplay *display = gdk_window_get_display(window);
-    GdkMonitor *monitor = gdk_display_get_monitor_at_window(display, window);
+    GdkMonitor *monitor = NULL;
+#ifdef ENABLE_WAYLAND
+    if (xfw_windowing_get() == XFW_WINDOWING_WAYLAND) {
+        GList *monitors = xfw_window_get_monitors(xfw_window);
+        if (monitors != NULL && monitors->next == NULL) {
+            // The toplevel's monitor change can arrive before GTK's surface enter/leave events.
+            monitor = xfw_monitor_get_gdk_monitor(monitors->data);
+        }
+    }
+#endif
+    if (monitor == NULL) {
+        monitor = gdk_display_get_monitor_at_window(display, window);
+    }
     gint monitor_num = xfdesktop_get_monitor_num(display, monitor);
     gchar *monitor_name = get_monitor_name_from_gtk_widget(background_settings->xfw_screen,
                                                            background_settings->image_iconview,
@@ -1586,6 +1598,13 @@ G_GNUC_END_IGNORE_DEPRECATIONS
     xfdesktop_settings_update_iconview_frame_name(background_settings, workspace);
     xfdesktop_settings_update_iconview_folder(background_settings);
 }
+
+#ifdef ENABLE_WAYLAND
+static void
+cb_window_monitors_changed(XfwWindow *window, GParamSpec *pspec, XfdesktopBackgroundSettings *background_settings) {
+    cb_update_background_tab(window, background_settings);
+}
+#endif
 
 static void
 cb_workspace_changed(XfwWorkspaceGroup *group,
@@ -1693,6 +1712,12 @@ cb_window_opened(XfwScreen *screen, XfwWindow *window, XfdesktopBackgroundSettin
                      G_CALLBACK(cb_update_background_tab), background_settings);
     g_signal_connect(background_settings->xfw_window, "workspace-changed",
                      G_CALLBACK(cb_update_background_tab), background_settings);
+#ifdef ENABLE_WAYLAND
+    if (xfw_windowing_get() == XFW_WINDOWING_WAYLAND) {
+        g_signal_connect(window, "notify::monitors",
+                         G_CALLBACK(cb_window_monitors_changed), background_settings);
+    }
+#endif
 
     XfwWorkspaceGroup *group = NULL;
     XfwWorkspace *workspace = xfw_window_get_workspace(window);
