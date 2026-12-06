@@ -53,7 +53,8 @@ struct _XfdesktopBackgroundSettings {
     gint screen;
     gint monitor;
     gint workspace;
-    gchar *monitor_name;
+    gchar *monitor_connector;
+    gchar *monitor_description;
 
     XfwWindow *xfw_window;
     /* We keep track of the current workspace number because
@@ -725,13 +726,7 @@ xfdesktop_settings_update_iconview_frame_name(XfdesktopBackgroundSettings *backg
     if (gdk_display_get_n_monitors(gtk_widget_get_display(background_settings->chk_apply_to_all)) > 1) {
         if (gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(background_settings->chk_apply_to_all))) {
             /* Multi-monitor single workspace */
-            if (background_settings->monitor_name != NULL) {
-                label_text = g_strdup_printf(_("Wallpaper for Monitor %d (%s)"),
-                                             background_settings->monitor,
-                                             background_settings->monitor_name);
-            } else {
-                label_text = g_strdup_printf(_("Wallpaper for Monitor %d"), background_settings->monitor);
-            }
+            label_text = g_strdup_printf(_("Wallpaper for %s"), background_settings->monitor_description);
 
             /* This is for the infobar letting the user know how to configure
              * multiple monitor setups */
@@ -740,16 +735,9 @@ xfdesktop_settings_update_iconview_frame_name(XfdesktopBackgroundSettings *backg
                                  "want to edit the settings for."));
         } else {
             /* Multi-monitor per workspace wallpaper */
-            if (background_settings->monitor_name != NULL) {
-                label_text = g_strdup_printf(_("Wallpaper for %s on Monitor %d (%s)"),
-                                             workspace_name,
-                                             background_settings->monitor,
-                                             background_settings->monitor_name);
-            } else {
-                label_text = g_strdup_printf(_("Wallpaper for %s on Monitor %d"),
-                                             workspace_name,
-                                             background_settings->monitor);
-            }
+            label_text = g_strdup_printf(_("Wallpaper for %s on %s"),
+                                         workspace_name,
+                                         background_settings->monitor_description);
 
             /* This is for the infobar letting the user know how to configure
              * multiple monitor/workspace setups */
@@ -793,7 +781,7 @@ xfdesktop_settings_generate_per_workspace_binding_string(XfdesktopBackgroundSett
                                                          const gchar *property)
 {
     gchar *buf;
-    if (background_settings->monitor_name == NULL) {
+    if (background_settings->monitor_connector == NULL) {
         buf = g_strdup_printf("/backdrop/screen%d/monitor%d/workspace%d/%s",
                               background_settings->screen,
                               background_settings->monitor,
@@ -802,7 +790,7 @@ xfdesktop_settings_generate_per_workspace_binding_string(XfdesktopBackgroundSett
     } else {
         buf = xfdesktop_remove_whitspaces(g_strdup_printf("/backdrop/screen%d/monitor%s/workspace%d/%s",
                               background_settings->screen,
-                              background_settings->monitor_name,
+                              background_settings->monitor_connector,
                               background_settings->workspace,
                               property));
     }
@@ -884,12 +872,12 @@ cb_image_selection_changed(GtkIconView *icon_view, XfdesktopBackgroundSettings *
 
     /* check to see if the selection actually did change */
     if (g_strcmp0(current_filename, filename) != 0) {
-        if (background_settings->monitor_name == NULL) {
+        if (background_settings->monitor_connector == NULL) {
             XF_DEBUG("got %s, applying to screen %d monitor %d workspace %d", filename,
                      background_settings->screen, background_settings->monitor, background_settings->workspace);
         } else {
             XF_DEBUG("got %s, applying to screen %d monitor %s workspace %d", filename,
-                     background_settings->screen, background_settings->monitor_name, background_settings->workspace);
+                     background_settings->screen, background_settings->monitor_connector, background_settings->workspace);
         }
 
         /* Get the property location to save our changes, always save to new
@@ -1511,17 +1499,19 @@ show_only_supported_settings(XfdesktopBackgroundSettings *background_settings) {
 #endif /* ENABLE_VIDEO_BACKDROP*/
 }
 
-static gchar *
-get_monitor_name_from_gtk_widget(XfwScreen *screen, GtkWidget *widget, gint monitor_num) {
+static void
+get_monitor_info_from_gtk_widget(XfwScreen *screen, GtkWidget *widget, gint monitor_num, gchar **out_connector, gchar **out_description) {
     GdkWindow *window = gtk_widget_get_window(widget);
     GdkDisplay *display = gdk_window_get_display(window);
     GdkMonitor *gdkmonitor = gdk_display_get_monitor(display, monitor_num);
     XfwMonitor *xfwmonitor = xfw_screen_get_monitor_from_gdk_monitor(screen, gdkmonitor);
 
     if (xfwmonitor != NULL) {
-        return g_strdup(xfw_monitor_get_connector(xfwmonitor));
+        *out_connector = g_strdup(xfw_monitor_get_connector(xfwmonitor));
+        *out_description = g_strdup(xfw_monitor_get_description(xfwmonitor));
     } else {
-        return g_strdup("default");
+        *out_connector = g_strdup("default");
+        *out_description = g_strdup_printf(_("Monitor %d"), monitor_num);
     }
 }
 
@@ -1549,19 +1539,22 @@ G_GNUC_END_IGNORE_DEPRECATIONS
         monitor = gdk_display_get_monitor_at_window(display, window);
     }
     gint monitor_num = xfdesktop_get_monitor_num(display, monitor);
-    gchar *monitor_name = get_monitor_name_from_gtk_widget(background_settings->xfw_screen,
-                                                           background_settings->image_iconview,
-                                                           monitor_num);
+    gchar *monitor_connector = NULL;
+    gchar *monitor_description = NULL;
+    get_monitor_info_from_gtk_widget(background_settings->xfw_screen,
+                                     background_settings->image_iconview,
+                                     monitor_num,
+                                     &monitor_connector,
+                                     &monitor_description);
 
     /* Most of the time we won't change monitor, screen, or workspace so try
      * to bail out now if we can */
     /* Check to see if we haven't changed workspace or screen */
     if (background_settings->workspace == workspace_num && background_settings->screen == screen_num) {
-        /* do we support monitor names? */
-        if(background_settings->monitor_name != NULL || monitor_name != NULL) {
-            /* Check if we haven't changed monitors (by name) */
-            if(g_strcmp0(background_settings->monitor_name, monitor_name) == 0) {
-                g_free(monitor_name);
+        if (background_settings->monitor_connector != NULL || monitor_connector != NULL) {
+            if (g_strcmp0(background_settings->monitor_connector, monitor_connector) == 0) {
+                g_free(monitor_connector);
+                g_free(monitor_description);
                 return;
             }
         }
@@ -1575,15 +1568,14 @@ G_GNUC_END_IGNORE_DEPRECATIONS
         xfdesktop_settings_background_tab_change_bindings(background_settings, TRUE);
     }
 
-    g_free(monitor_name);
+    g_free(background_settings->monitor_connector);
+    g_free(background_settings->monitor_description);
 
     background_settings->workspace = workspace_num;
     background_settings->screen = screen_num;
     background_settings->monitor = monitor_num;
-    g_free(background_settings->monitor_name);
-    background_settings->monitor_name = get_monitor_name_from_gtk_widget(background_settings->xfw_screen,
-                                                                         background_settings->image_iconview,
-                                                                         monitor_num);
+    background_settings->monitor_connector = monitor_connector;
+    background_settings->monitor_description = monitor_description;
 
     show_only_supported_settings(background_settings);
 
@@ -2100,7 +2092,8 @@ xfdesktop_background_settings_destroy(XfdesktopBackgroundSettings *background_se
                                     background_settings->last_image_signal_id);
     }
     stop_image_loading(background_settings);
-    g_free(background_settings->monitor_name);
+    g_free(background_settings->monitor_connector);
+    g_free(background_settings->monitor_description);
     g_object_unref(background_settings->xfw_screen);
     g_free(background_settings);
 }
