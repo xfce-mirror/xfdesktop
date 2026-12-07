@@ -106,6 +106,9 @@ struct _XfdesktopFileIconManager
 
     gboolean ready;
 
+    GtkWidget *active_chooser_dialog;
+    gboolean chooser_dialog_dismissed;
+
     XfdesktopFileIconModel *model;
     GHashTable *monitor_data;  // XfwMonitor (owner) -> MonitorData (owner)
     XfdesktopIconPositionConfigs *position_configs;
@@ -307,6 +310,9 @@ static void model_ready(XfdesktopFileIconModel *fmodel,
 static void model_error(XfdesktopFileIconModel *fmodel,
                         GError *error,
                         XfdesktopFileIconManager *fmanager);
+static void model_icon_removed(XfdesktopFileIconModel *fmodel,
+                               XfdesktopFileIcon *icon,
+                               XfdesktopFileIconManager *fmanager);
 
 static gboolean update_icon_position(MonitorData *mdata,
                                      XfdesktopFileIcon *icon,
@@ -518,6 +524,8 @@ G_GNUC_END_IGNORE_DEPRECATIONS
                      G_CALLBACK(model_error), fmanager);
     g_signal_connect_swapped(fmanager->model, "icon-position-request",
                              G_CALLBACK(xfdesktop_file_icon_manager_get_cached_icon_position), fmanager);
+    g_signal_connect(fmanager->model, "icon-removed",
+                     G_CALLBACK(model_icon_removed), fmanager);
 
     GList *desktops = xfdesktop_icon_view_manager_get_desktops(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
     for (GList *l = desktops; l != NULL; l = l->next) {
@@ -1328,62 +1336,28 @@ xfdesktop_settings_launch(GtkWidget *w, MonitorData *mdata) {
 }
 
 static void
+dismiss_active_chooser_dialog(XfdesktopFileIconManager *fmanager) {
+    if (fmanager->active_chooser_dialog != NULL) {
+        fmanager->chooser_dialog_dismissed = TRUE;
+        gtk_widget_destroy(fmanager->active_chooser_dialog);
+        fmanager->active_chooser_dialog = NULL;
+    }
+}
+
+static void
+config_chooser_radio_toggled(GtkToggleButton *radio_select_monitor, GtkWidget *chk_always_auto_assign) {
+    if (gtk_toggle_button_get_active(radio_select_monitor)) {
+        gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(chk_always_auto_assign), FALSE);
+    }
+}
+
+static void
 create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
-    MonitorData *mdata = g_new0(MonitorData, 1);
-    mdata->fmanager = fmanager;
+    g_object_ref(fmanager);
+    g_object_ref(desktop);
 
     XfwScreen *screen = xfdesktop_icon_view_manager_get_screen(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
     XfconfChannel *channel = xfdesktop_icon_view_manager_get_channel(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
-    XfdesktopIconView *icon_view = g_object_new(XFDESKTOP_TYPE_ICON_VIEW,
-                                                "screen", screen,
-                                                "channel", channel,
-                                                "pixbuf-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_IMAGE,
-                                                "icon-opacity-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_IMAGE_OPACITY,
-                                                "text-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_LABEL,
-                                                "search-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_LABEL,
-                                                "sort-priority-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_SORT_PRIORITY,
-                                                "tooltip-icon-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_TOOLTIP_IMAGE,
-                                                "tooltip-text-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_TOOLTIP_TEXT,
-                                                "row-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_ROW,
-                                                "col-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_COL,
-                                                NULL);
-    xfdesktop_icon_view_set_selection_mode(icon_view, GTK_SELECTION_MULTIPLE);
-    xfdesktop_icon_view_enable_drag_source(icon_view,
-                                           GDK_SHIFT_MASK | GDK_CONTROL_MASK | GDK_BUTTON1_MASK,
-                                           drag_targets, G_N_ELEMENTS(drag_targets),
-                                           GDK_ACTION_LINK | GDK_ACTION_COPY | GDK_ACTION_MOVE);
-    xfdesktop_icon_view_enable_drag_dest(icon_view,
-                                         drop_targets, G_N_ELEMENTS(drop_targets),
-                                         GDK_ACTION_LINK | GDK_ACTION_COPY | GDK_ACTION_MOVE);
-
-    g_signal_connect(icon_view, "icon-moved",
-                     G_CALLBACK(xfdesktop_file_icon_manager_icon_moved), mdata);
-    g_signal_connect_swapped(icon_view, "icon-activated",
-                             G_CALLBACK(xfdesktop_file_icon_manager_activate_selected), mdata);
-
-    // DnD src signals
-    g_signal_connect(icon_view, "drag-data-get",
-                     G_CALLBACK(xfdesktop_file_icon_manager_drag_data_get), mdata);
-
-    // DnD dest signals
-    g_signal_connect(icon_view, "drag-motion",
-                     G_CALLBACK(xfdesktop_file_icon_manager_drag_motion), mdata);
-    g_signal_connect(icon_view, "drag-data-received",
-                     G_CALLBACK(xfdesktop_file_icon_manager_drag_data_received), mdata);
-    g_signal_connect(icon_view, "drag-drop",
-                     G_CALLBACK(xfdesktop_file_icon_manager_drag_drop), mdata);
-    g_signal_connect(icon_view, "drag-leave",
-                     G_CALLBACK(xfdesktop_file_icon_manager_drag_leave), mdata);
-
-    // Below signals allow us to sort icons and replace them where they belong in the newly-sized view
-    g_signal_connect(G_OBJECT(icon_view), "start-grid-resize",
-                     G_CALLBACK(xfdesktop_file_icon_manager_start_grid_resize), mdata);
-    g_signal_connect(G_OBJECT(icon_view), "end-grid-resize",
-                     G_CALLBACK(xfdesktop_file_icon_manager_end_grid_resize), mdata);
-
-    GtkAccelGroup *accel_group = xfdesktop_icon_view_manager_get_accel_group(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
-    mdata->holder = xfdesktop_icon_view_holder_new(screen, desktop, icon_view, accel_group);
-
     XfwMonitor *monitor = xfce_desktop_get_monitor(desktop);
     XfdesktopIconPositionLevel level;
     if (xfw_monitor_is_primary(monitor)) {
@@ -1398,21 +1372,23 @@ create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
     }
 
     GList *candidates = NULL;
-    mdata->position_config = xfdesktop_icon_position_configs_add_monitor(fmanager->position_configs,
-                                                                         monitor,
-                                                                         level,
-                                                                         &candidates);
+    XfdesktopIconPositionConfig *position_config = xfdesktop_icon_position_configs_add_monitor(fmanager->position_configs,
+                                                                                               monitor,
+                                                                                               level,
+                                                                                               &candidates);
 
-    if (mdata->position_config == NULL && candidates == NULL) {
-        mdata->position_config = xfdesktop_icon_positions_try_migrate(channel, screen, monitor, level);
-        if (mdata->position_config == NULL) {
-            mdata->position_config = xfdesktop_icon_position_config_new(level);
+    while (position_config == NULL && candidates != NULL) {
+        if (fmanager->active_chooser_dialog != NULL) {
+            position_config = candidates->data;
+            g_list_free(candidates);
+            break;
         }
-        xfdesktop_icon_position_configs_assign_monitor(fmanager->position_configs, mdata->position_config, monitor);
-    }
 
-    if (mdata->position_config == NULL) {
-        g_assert(candidates != NULL);
+        if (xfconf_channel_get_bool(channel, DESKTOP_ICONS_ALWAYS_AUTO_ASSIGN_LAYOUTS_PROP, FALSE)) {
+            position_config = candidates->data;
+            g_list_free(candidates);
+            break;
+        }
 
         GtkBuilder *builder = gtk_builder_new_from_resource("/org/xfce/xfdesktop/settings/xfdesktop-monitor-chooser-ui.glade");
         g_assert(builder != NULL);
@@ -1454,30 +1430,117 @@ create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
         GtkWidget *chk_always_auto_assign = GTK_WIDGET(gtk_builder_get_object(builder, "chk_always_auto_assign"));
         g_object_bind_property(radio_auto_assign, "active", chk_always_auto_assign, "sensitive", G_BINDING_SYNC_CREATE);
         GtkWidget *radio_select_monitor = GTK_WIDGET(gtk_builder_get_object(builder, "radio_select_monitor"));
+        g_signal_connect(radio_select_monitor,
+                         "toggled",
+                         G_CALLBACK(config_chooser_radio_toggled),
+                         chk_always_auto_assign);
+
+        fmanager->active_chooser_dialog = dialog;
+        gchar *monitor_id = g_strdup(xfw_monitor_get_identifier(monitor));
 
         gtk_widget_show_all(dialog);
+        gtk_window_present_with_time(GTK_WINDOW(dialog), gtk_get_current_event_time());
         GtkResponseType response = gtk_dialog_run(GTK_DIALOG(dialog));
+        fmanager->active_chooser_dialog = NULL;
+
         if (response == GTK_RESPONSE_ACCEPT) {
+            if (gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(chk_always_auto_assign))) {
+                xfconf_channel_set_bool(channel, DESKTOP_ICONS_ALWAYS_AUTO_ASSIGN_LAYOUTS_PROP, TRUE);
+            }
+
             if (gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(radio_select_monitor))) {
                 GtkTreeSelection *selection = gtk_tree_view_get_selection(GTK_TREE_VIEW(monitor_list_view));
                 GtkTreeIter iter;
                 if (gtk_tree_selection_get_selected(selection, NULL, &iter)) {
-                    gtk_tree_model_get(GTK_TREE_MODEL(monitor_list), &iter, 1, &mdata->position_config, -1);
+                    gtk_tree_model_get(GTK_TREE_MODEL(monitor_list), &iter, 1, &position_config, -1);
                 }
             }
         }
 
-        if (mdata->position_config == NULL) {
+        if (position_config == NULL) {
             // Either they selected auto-assign, didn't select anything, or
             // canceled the dialog, so we auto-assign for them.
-            mdata->position_config = candidates->data;
+            position_config = candidates->data;
         }
 
-        xfdesktop_icon_position_configs_assign_monitor(fmanager->position_configs, mdata->position_config, monitor);
-
-        g_list_free(candidates);
+        gboolean dismissed = fmanager->chooser_dialog_dismissed;
+        fmanager->chooser_dialog_dismissed = FALSE;
+        gboolean monitor_valid = g_list_find(xfw_screen_get_monitors(screen), monitor) != NULL
+                                 && g_strcmp0(xfw_monitor_get_identifier(monitor), monitor_id) == 0;
+        g_free(monitor_id);
         g_object_unref(builder);
+        g_list_free(candidates);
+        candidates = NULL;
+
+        if (!monitor_valid) {
+            g_object_unref(desktop);
+            g_object_unref(fmanager);
+            return;
+        }
+
+        if (dismissed) {
+            position_config = xfdesktop_icon_position_configs_add_monitor(fmanager->position_configs,
+                                                                          monitor,
+                                                                          level,
+                                                                          &candidates);
+        }
     }
+
+    if (position_config == NULL) {
+        position_config = xfdesktop_icon_positions_try_migrate(channel, screen, monitor, level);
+        if (position_config == NULL) {
+            position_config = xfdesktop_icon_position_config_new(level);
+        }
+    }
+    xfdesktop_icon_position_configs_assign_monitor(fmanager->position_configs, position_config, monitor);
+
+    MonitorData *mdata = g_new0(MonitorData, 1);
+    mdata->fmanager = fmanager;
+    mdata->position_config = position_config;
+
+    XfdesktopIconView *icon_view = g_object_new(XFDESKTOP_TYPE_ICON_VIEW,
+                                                "screen", screen,
+                                                "channel", channel,
+                                                "pixbuf-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_IMAGE,
+                                                "icon-opacity-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_IMAGE_OPACITY,
+                                                "text-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_LABEL,
+                                                "search-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_LABEL,
+                                                "sort-priority-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_SORT_PRIORITY,
+                                                "tooltip-icon-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_TOOLTIP_IMAGE,
+                                                "tooltip-text-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_TOOLTIP_TEXT,
+                                                "row-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_ROW,
+                                                "col-column", XFDESKTOP_ICON_VIEW_MODEL_COLUMN_COL,
+                                                NULL);
+    xfdesktop_icon_view_set_selection_mode(icon_view, GTK_SELECTION_MULTIPLE);
+    xfdesktop_icon_view_enable_drag_source(icon_view,
+                                           GDK_SHIFT_MASK | GDK_CONTROL_MASK | GDK_BUTTON1_MASK,
+                                           drag_targets, G_N_ELEMENTS(drag_targets),
+                                           GDK_ACTION_LINK | GDK_ACTION_COPY | GDK_ACTION_MOVE);
+    xfdesktop_icon_view_enable_drag_dest(icon_view,
+                                         drop_targets, G_N_ELEMENTS(drop_targets),
+                                         GDK_ACTION_LINK | GDK_ACTION_COPY | GDK_ACTION_MOVE);
+
+    g_signal_connect(icon_view, "icon-moved",
+                     G_CALLBACK(xfdesktop_file_icon_manager_icon_moved), mdata);
+    g_signal_connect_swapped(icon_view, "icon-activated",
+                             G_CALLBACK(xfdesktop_file_icon_manager_activate_selected), mdata);
+
+    // DnD src signals
+    g_signal_connect(icon_view, "drag-data-get",
+                     G_CALLBACK(xfdesktop_file_icon_manager_drag_data_get), mdata);
+
+    // DnD dest signals
+    g_signal_connect(icon_view, "drag-motion",
+                     G_CALLBACK(xfdesktop_file_icon_manager_drag_motion), mdata);
+    g_signal_connect(icon_view, "drag-data-received",
+                     G_CALLBACK(xfdesktop_file_icon_manager_drag_data_received), mdata);
+    g_signal_connect(icon_view, "drag-drop",
+                     G_CALLBACK(xfdesktop_file_icon_manager_drag_drop), mdata);
+    g_signal_connect(icon_view, "drag-leave",
+                     G_CALLBACK(xfdesktop_file_icon_manager_drag_leave), mdata);
+
+    GtkAccelGroup *accel_group = xfdesktop_icon_view_manager_get_accel_group(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
+    mdata->holder = xfdesktop_icon_view_holder_new(screen, desktop, icon_view, accel_group);
 
     mdata->filter = xfdesktop_file_icon_model_filter_new(channel, fmanager->position_configs, monitor, fmanager->model);
     if (fmanager->ready) {
@@ -1485,6 +1548,15 @@ create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
     }
 
     g_hash_table_insert(fmanager->monitor_data, g_object_ref(monitor), mdata);
+
+    // Below signals allow us to sort icons and replace them where they belong in the newly-sized view
+    g_signal_connect(G_OBJECT(icon_view), "start-grid-resize",
+                     G_CALLBACK(xfdesktop_file_icon_manager_start_grid_resize), mdata);
+    g_signal_connect(G_OBJECT(icon_view), "end-grid-resize",
+                     G_CALLBACK(xfdesktop_file_icon_manager_end_grid_resize), mdata);
+
+    g_object_unref(desktop);
+    g_object_unref(fmanager);
 }
 
 static void
@@ -1523,6 +1595,7 @@ xfdesktop_file_icon_manager_desktop_added(XfdesktopIconViewManager *manager, Xfc
     TRACE("entering");
 
     XfdesktopFileIconManager *fmanager = XFDESKTOP_FILE_ICON_MANAGER(manager);
+    dismiss_active_chooser_dialog(fmanager);
     create_icon_view(fmanager, desktop);
     update_icon_monitors(fmanager);
 }
@@ -1531,6 +1604,8 @@ static void
 xfdesktop_file_icon_manager_desktop_removed(XfdesktopIconViewManager *manager, XfceDesktop *desktop) {
     TRACE("entering");
     XfdesktopFileIconManager *fmanager = XFDESKTOP_FILE_ICON_MANAGER(manager);
+
+    dismiss_active_chooser_dialog(fmanager);
 
     XfwMonitor *monitor = xfce_desktop_get_monitor(desktop);
 
@@ -3651,6 +3726,14 @@ model_error(XfdesktopFileIconModel *fmodel, GError *error, XfdesktopFileIconMana
                         NULL);
 
     g_free(primary);
+}
+
+static void
+model_icon_removed(XfdesktopFileIconModel *fmodel, XfdesktopFileIcon *icon, XfdesktopFileIconManager *fmanager) {
+    if (!XFDESKTOP_IS_VOLUME_ICON(icon)) {
+        const gchar *identifier = xfdesktop_icon_peek_identifier(XFDESKTOP_ICON(icon));
+        xfdesktop_icon_position_configs_remove_icon_from_all(fmanager->position_configs, identifier);
+    }
 }
 
 static void

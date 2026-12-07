@@ -1199,8 +1199,21 @@ xfdesktop_icon_position_configs_remove_icon(XfdesktopIconPositionConfigs *config
     g_return_if_fail(config != NULL);
     g_return_if_fail(icon_id != NULL);
 
-    g_hash_table_remove(config->icon_positions, icon_id);
-    schedule_save(configs);
+    if (g_hash_table_remove(config->icon_positions, icon_id)) {
+        schedule_save(configs);
+    }
+}
+
+void
+xfdesktop_icon_position_configs_remove_icon_from_all(XfdesktopIconPositionConfigs *configs,
+                                                     const gchar *icon_id)
+{
+    g_return_if_fail(configs != NULL);
+    g_return_if_fail(icon_id != NULL);
+
+    for (GList *l = configs->configs; l != NULL; l = l->next) {
+        xfdesktop_icon_position_configs_remove_icon(configs, l->data, icon_id);
+    }
 }
 
 void
@@ -1342,12 +1355,30 @@ xfdesktop_icon_position_configs_assign_monitor(XfdesktopIconPositionConfigs *con
     g_return_if_fail(XFW_IS_MONITOR(monitor));
 
     const gchar *monitor_id = xfw_monitor_get_identifier(monitor);
-    if (!g_hash_table_contains(config->monitors, monitor_id)) {
-        XfdesktopIconPositionMonitor *pos_monitor = g_new0(XfdesktopIconPositionMonitor, 1);
-        pos_monitor->display_name = g_strdup(xfw_monitor_get_description(monitor));
-        xfw_monitor_get_logical_geometry(monitor, &pos_monitor->geometry);
+
+    for (GList *l = configs->configs; l != NULL; l = l->next) {
+        XfdesktopIconPositionConfig *a_config = l->data;
+        if (a_config == config) {
+            continue;
+        }
+
+        g_hash_table_remove(a_config->monitors, monitor_id);
+
+        XfwMonitor *a_monitor = g_hash_table_lookup(configs->config_to_monitor, a_config);
+        if (a_monitor != NULL && g_strcmp0(xfw_monitor_get_identifier(a_monitor), monitor_id) == 0) {
+            g_hash_table_remove(configs->config_to_monitor, a_config);
+        }
+    }
+
+    XfdesktopIconPositionMonitor *pos_monitor = g_hash_table_lookup(config->monitors, monitor_id);
+    if (pos_monitor == NULL) {
+        pos_monitor = g_new0(XfdesktopIconPositionMonitor, 1);
         g_hash_table_insert(config->monitors, g_strdup(monitor_id), pos_monitor);
     }
+
+    g_free(pos_monitor->display_name);
+    pos_monitor->display_name = g_strdup(xfw_monitor_get_description(monitor));
+    xfw_monitor_get_logical_geometry(monitor, &pos_monitor->geometry);
 
     if (g_list_find(configs->configs, config) == NULL) {
         configs->configs = g_list_insert_sorted(configs->configs, config, compare_configs_by_level);
