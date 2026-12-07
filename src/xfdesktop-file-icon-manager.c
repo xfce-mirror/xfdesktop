@@ -1353,6 +1353,9 @@ config_chooser_radio_toggled(GtkToggleButton *radio_select_monitor, GtkWidget *c
 
 static void
 create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
+    g_object_ref(fmanager);
+    g_object_ref(desktop);
+
     XfwScreen *screen = xfdesktop_icon_view_manager_get_screen(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
     XfconfChannel *channel = xfdesktop_icon_view_manager_get_channel(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
     XfwMonitor *monitor = xfce_desktop_get_monitor(desktop);
@@ -1470,6 +1473,8 @@ create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
         candidates = NULL;
 
         if (!monitor_valid) {
+            g_object_unref(desktop);
+            g_object_unref(fmanager);
             return;
         }
 
@@ -1549,6 +1554,9 @@ create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
                      G_CALLBACK(xfdesktop_file_icon_manager_start_grid_resize), mdata);
     g_signal_connect(G_OBJECT(icon_view), "end-grid-resize",
                      G_CALLBACK(xfdesktop_file_icon_manager_end_grid_resize), mdata);
+
+    g_object_unref(desktop);
+    g_object_unref(fmanager);
 }
 
 static void
