@@ -1,0 +1,46 @@
+---
+Language: Cpp
+BasedOnStyle: LLVM
+
+AlignEscapedNewlines: DontAlign
+AlignTrailingComments: Never
+AllowAllParametersOfDeclarationOnNextLine: false
+AlwaysBreakAfterDefinitionReturnType: All
+BreakBeforeBraces: Custom
+BraceWrapping:
+  # It doesn't force line break unfortunately, because of an incompatibility with
+  # ColumnLimit == 0 (and ColumnLimit != 0 is too restrictive in my opinion), but
+  # at least it preserves it.
+  # See https://github.com/llvm/llvm-project/issues/44857#issuecomment-2088310102
+  AfterControlStatement: MultiLine
+  SplitEmptyFunction: false
+  SplitEmptyRecord: false
+  SplitEmptyNamespace: false
+ColumnLimit: 0
+Cpp11BracedListStyle: false
+IndentCaseLabels: true
+IndentWidth: 4
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '<.*>'
+    Priority: -2
+    CaseSensitive: true
+  - Regex: '".*/.*"'
+    Priority: -1
+    CaseSensitive: true
+  - Regex: '"[^/]*"'
+    Priority: 0
+    SortPriority: 1
+    CaseSensitive: true
+IncludeIsMainRegex: '$^'
+InsertBraces: true
+InsertNewlineAtEOF: true
+MaxEmptyLinesToKeep: 2
+SpacesBeforeTrailingComments: 2
+WhitespaceSensitiveMacros:
+  - G_DEFINE_TYPE_WITH_CODE
+  - G_DEFINE_ABSTRACT_TYPE_WITH_CODE
+  - G_DEFINE_TYPE_EXTENDED
+  - G_DEFINE_ABSTRACT_TYPE_WITH_PRIVATE
+  - G_DEFINE_FINAL_TYPE
+  - G_DEFINE_QUARK
