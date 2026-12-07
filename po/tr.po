@@ -1,66 +1,212 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfdesktop.master package.
 # 
 # Translators:
-# Demiray Muhterem <mdemiray@msn.com>, 2018-2019
+# A. Cem Hanoğlu <cem.hanoglu@yahoo.com>, 2025
+# A. Cem Hanoğlu <cem.hanoglu@yahoo.com>, 2025
+# Butterfly <gokhanlnx@gmail.com>, 2021
+# Cenk Yıldızlı <luzumsuz@riseup.net>, 2026
+# Demiray Muhterem <mdemiray@msn.com>, 2018-2019,2021,2023,2026
 # Demiray Muhterem <mdemiray@msn.com>, 2018
+# Emin Tufan Çetin <etcetin@gmail.com>, 2021-2022
+# Emin Tufan Çetin <etcetin@gmail.com>, 2020
 # Erçin EKER <erc.caldera@gmx.net>, 2003
 # erenturkay <turkay.eren@gmail.com>, 2007
 # Fatih ERDEM <93.fatiherdem@gmail.com>, 2013
 # Gökmen Görgen <gkmngrgn@gmail.com>, 2008-2009
+# Mustafa Tınmaz, 2025
 # Natavan Mirzayeva <mirzayevanatavan@gmail.com>, 2015
 # Necdet Yücel <necdetyucel@gmail.com>, 2013-2014,2016-2017
 # Özgür Kuru <ozgur@ozgurkuru.net>, 2008
 # Recep, 2014
+# b83946de5835331df42b9ffcc43e6a33_05e65cd <73a30e0a984b2291d4915f37112ad292_814039>, 2021-2023
 # Serdar Sağlam <teknomobil@msn.com>, 2019
+# Ufuk Furkan Öztürk <ufukfurkanozturk@gmail.com>, 2024
 # Volkan Gezer <volkangezer@gmail.com>, 2013-2014
+# 3909d6133b383976bde86621da215840_711025d, 2025
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfdesktop\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-10-13 00:48+0200\n"
-"PO-Revision-Date: 2020-10-12 22:48+0000\n"
-"Last-Translator: Xfce Bot <transifex@xfce.org>\n"
-"Language-Team: Turkish (http://www.transifex.com/xfce/xfdesktop/language/tr/)\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-07 01:02+0100\n"
+"PO-Revision-Date: 2013-07-02 20:50+0000\n"
+"Last-Translator: Cenk Yıldızlı <luzumsuz@riseup.net>, 2026\n"
+"Language-Team: Turkish (http://app.transifex.com/xfce/xfdesktop/language/tr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tr\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../settings/main.c:419 ../src/xfdesktop-special-file-icon.c:292
-#: ../src/xfdesktop-special-file-icon.c:478
-msgid "Home"
-msgstr "Ev"
+#: common/xfdesktop-keyboard-shortcuts.c:71
+msgid "_Reload"
+msgstr "_Yeniden Yükle"
 
-#: ../settings/main.c:421 ../src/xfdesktop-special-file-icon.c:294
-#: ../src/xfdesktop-special-file-icon.c:476
-msgid "File System"
-msgstr "Dosya Sistemi"
+#: common/xfdesktop-keyboard-shortcuts.c:74
+msgid "Activate _Primary Menu"
+msgstr "Ana Menüyü _Etkinleştir"
 
-#: ../settings/main.c:423 ../src/xfdesktop-special-file-icon.c:296
-msgid "Trash"
-msgstr "Çöp"
+#: common/xfdesktop-keyboard-shortcuts.c:76
+msgid "Activate _Secondary Menu"
+msgstr "İkincil Menüyü _Etkinleştir"
 
-#: ../settings/main.c:425
-msgid "Removable Devices"
-msgstr "Çıkartılabilir Aygıtlar"
+#: common/xfdesktop-keyboard-shortcuts.c:78
+msgid "Cycle Next Background"
+msgstr "Sonraki Arka Plana Geçiş Yap"
 
-#: ../settings/main.c:427
-msgid "Network Shares"
-msgstr "Ağ Paylaşımları"
+#: common/xfdesktop-keyboard-shortcuts.c:84
+msgid "_Activate Icon"
+msgstr "_Simgeyi Etkinleştir"
 
-#: ../settings/main.c:429
-msgid "Disks and Drives"
-msgstr "Diskler ve Sürücüler"
+#: common/xfdesktop-keyboard-shortcuts.c:89
+msgid "_Toggle Cursor Icon"
+msgstr "_İmleç Simgesini Değiştir"
 
-#: ../settings/main.c:431
-msgid "Other Devices"
-msgstr "Diğer Aygıtlar"
+#: common/xfdesktop-keyboard-shortcuts.c:91
+msgid "Select _All"
+msgstr "_Hepsini Seç"
 
-#. Display the file name, file type, and file size in the tooltip.
-#: ../settings/main.c:545
+#: common/xfdesktop-keyboard-shortcuts.c:92
+msgid "U_nselect All"
+msgstr "Tü_m Seçimi Kaldır"
+
+#: common/xfdesktop-keyboard-shortcuts.c:93
+msgid "A_rrange Icons"
+msgstr "_Simgeleri Düzenle"
+
+#: common/xfdesktop-keyboard-shortcuts.c:97
+msgid "Un_minimize Window"
+msgstr "_Pencereyi Küçültmeyi Geri Al"
+
+#: common/xfdesktop-keyboard-shortcuts.c:98
+msgid "_Close Window"
+msgstr "Pen_cereyi Kapat"
+
+#: common/xfdesktop-keyboard-shortcuts.c:103
+msgid "Create _Folder"
+msgstr "K_lasör Oluştur"
+
+#: common/xfdesktop-keyboard-shortcuts.c:104
+#: src/xfdesktop-file-icon-manager.c:1980
+msgid "Create _Document"
+msgstr "_Belge Oluştur"
+
+#: common/xfdesktop-keyboard-shortcuts.c:105
+#: src/xfdesktop-file-icon-manager.c:2038
+#: src/xfdesktop-special-file-icon.c:372 src/xfdesktop-volume-icon.c:746
+msgid "_Open"
+msgstr "_Aç"
+
+#: common/xfdesktop-keyboard-shortcuts.c:106
+msgid "Ope_n With Other Application"
+msgstr "Diğe_r Uygulama İle Aç"
+
+#: common/xfdesktop-keyboard-shortcuts.c:107
+msgid "Open _Filesystem"
+msgstr "_Dosya sistemini Aç"
+
+#: common/xfdesktop-keyboard-shortcuts.c:108
+msgid "Open _Home"
+msgstr "_Evi Aç"
+
+#: common/xfdesktop-keyboard-shortcuts.c:109
+msgid "Open _Trash"
+msgstr "_Çöpü Aç"
+
+#: common/xfdesktop-keyboard-shortcuts.c:110
+msgid "_Rename"
+msgstr "Yeniden isimlendi_r"
+
+#: common/xfdesktop-keyboard-shortcuts.c:111
+#: src/xfdesktop-file-icon-manager.c:2184
+msgid "Cu_t"
+msgstr "Ke_s"
+
+#: common/xfdesktop-keyboard-shortcuts.c:113
+#: src/xfdesktop-file-icon-manager.c:2192
+msgid "_Copy"
+msgstr "_Kopyala"
+
+#: common/xfdesktop-keyboard-shortcuts.c:115
+#: src/xfdesktop-file-icon-manager.c:2171
+msgid "_Paste"
+msgstr "_Yapıştır"
+
+#: common/xfdesktop-keyboard-shortcuts.c:117
+msgid "Paste _Into Folder"
+msgstr "_Klasöre Yapıştır"
+
+#: common/xfdesktop-keyboard-shortcuts.c:118
+#: src/xfdesktop-file-icon-manager.c:2215
+msgid "Mo_ve to Trash"
+msgstr "Çöp K_utusuna Taşı"
+
+#: common/xfdesktop-keyboard-shortcuts.c:121
+#: src/xfdesktop-special-file-icon.c:388
+msgid "_Empty Trash"
+msgstr "Çöpü _Boşalt"
+
+#: common/xfdesktop-keyboard-shortcuts.c:122
+#: src/xfdesktop-file-icon-manager.c:2224
+msgid "_Delete"
+msgstr "_Sil"
+
+#: common/xfdesktop-keyboard-shortcuts.c:125
+msgid "Show _Hidden Files"
+msgstr "_Gizli Dosyaları Göster"
+
+#: common/xfdesktop-keyboard-shortcuts.c:126
+msgid "_Properties"
+msgstr "_Özellikler"
+
+#: settings/main.c:95
+msgid "Settings manager socket"
+msgstr "Ayarlar yöneticisi yuvası"
+
+#: settings/main.c:95
+msgid "SOCKET ID"
+msgstr "YUVA KİMLİĞİ"
+
+#: settings/main.c:97
+msgid "Version information"
+msgstr "Sürüm bilgisi"
+
+#: settings/main.c:98 src/xfdesktop-application.c:286
+msgid "Enable debug messages"
+msgstr "Hata ayıklama iletilerini etkinleştir"
+
+#: settings/main.c:110
+#, c-format
+msgid "Type '%s --help' for usage."
+msgstr "Kullanım için '%s --help' yazın."
+
+#: settings/main.c:122 src/xfdesktop-application.c:1270
+msgid "The Xfce development team. All rights reserved."
+msgstr "Xfce geliştirici takımı. Tüm hakları saklıdır."
+
+#: settings/main.c:123 src/xfdesktop-application.c:1271
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr "Lütfen hataları bize bildirin: <%s>."
+
+#: settings/main.c:129
+msgid "Desktop Settings"
+msgstr "Masaüstü Ayarları"
+
+#: settings/main.c:131
+msgid "Unable to contact settings server"
+msgstr "Ayar sunucusuyla bağlantı kurulamıyor"
+
+#: settings/main.c:133
+msgid "Quit"
+msgstr "Çıkış"
+
+#: settings/xfdesktop-background-settings.c:246
+msgid "Choose the folder to select wallpapers from."
+msgstr "Duvar kağıtlarının seçileceği klasörü seçin."
+
+#: settings/xfdesktop-background-settings.c:463
 #, c-format
 msgid ""
 "<b>%s</b>\n"
@@ -68,1039 +214,1181 @@ msgid ""
 "Size: %s"
 msgstr "<b>%s</b>\nTür: %s\nBoyut: %s"
 
-#: ../settings/main.c:732
+#: settings/xfdesktop-background-settings.c:547
+#: settings/xfdesktop-background-settings.c:627
 #, c-format
-msgid "Wallpaper for Monitor %d (%s)"
-msgstr "%d (%s) Monitörü için Arkaplan"
+msgid "Unable to load images from folder \"%s\""
+msgstr "\"%s\" dizininden resimler yüklenemedi"
 
-#: ../settings/main.c:735
+#. Multi-monitor single workspace
+#. Single monitor and per workspace wallpaper
+#: settings/xfdesktop-background-settings.c:729
+#: settings/xfdesktop-background-settings.c:760
 #, c-format
-msgid "Wallpaper for Monitor %d"
-msgstr "%d Monitörü için Arkaplan"
+msgid "Wallpaper for %s"
+msgstr "%s için arka plan"
 
-#: ../settings/main.c:741
+#: settings/xfdesktop-background-settings.c:734
 msgid "Move this dialog to the display you want to edit the settings for."
 msgstr "Bu iletişim penceresini ayarlarını değiştirmek istediğiniz ekrana taşıyın."
 
-#: ../settings/main.c:748
+#. Multi-monitor per workspace wallpaper
+#: settings/xfdesktop-background-settings.c:738
 #, c-format
-msgid "Wallpaper for %s on Monitor %d (%s)"
-msgstr "%s için %d (%s) Ekranında Arkaplan"
+msgid "Wallpaper for %s on %s"
+msgstr ""
 
-#: ../settings/main.c:752
-#, c-format
-msgid "Wallpaper for %s on Monitor %d"
-msgstr "%s için %d Ekranında Arkaplan"
-
-#: ../settings/main.c:759
+#: settings/xfdesktop-background-settings.c:745
 msgid ""
 "Move this dialog to the display and workspace you want to edit the settings "
 "for."
 msgstr "Bu iletişim penceresini ayarlarını değiştirmek istediğiniz ekrana ve çalışma alanına taşıyın."
 
 #. Single monitor and single workspace
-#: ../settings/main.c:767
-#, c-format
+#: settings/xfdesktop-background-settings.c:754
 msgid "Wallpaper for my desktop"
-msgstr "Masaüstüm için arkaplan"
+msgstr "Masaüstüm için arka plan"
 
-#. Single monitor and per workspace wallpaper
-#: ../settings/main.c:773
-#, c-format
-msgid "Wallpaper for %s"
-msgstr "%s için arkaplan"
-
-#: ../settings/main.c:778
+#: settings/xfdesktop-background-settings.c:765
 msgid "Move this dialog to the workspace you want to edit the settings for."
 msgstr "Bu iletişim penceresini ayarlarını değiştirmek istediğiniz çalışma alanına taşıyın."
 
-#: ../settings/main.c:1198
+#: settings/xfdesktop-background-settings.c:1069
 msgid "Image selection is unavailable while the image style is set to None."
 msgstr "Resim biçemi Hiçbiri olarak ayarlanırken resim seçimi kullanılamıyor."
 
-#: ../settings/main.c:1575
-msgid "Spanning screens"
-msgstr "Ekran kaplama"
-
-#. TRANSLATORS: Please split the message in half with '\n' so the dialog will
-#. not be too wide.
-#: ../settings/main.c:1743
-msgid ""
-"Would you like to arrange all existing\n"
-"icons according to the selected orientation?"
-msgstr "Mevcut olanları düzenlemek ister misiniz?\nseçili uyuma göre simgeler?"
-
-#: ../settings/main.c:1749
-msgid "Arrange icons"
-msgstr "Simgeleri düzenle"
-
-#. printf is to be translator-friendly
-#: ../settings/main.c:1757 ../src/xfdesktop-file-icon-manager.c:798
-#: ../src/xfdesktop-file-icon-manager.c:1353
+#: settings/xfdesktop-background-settings.c:1514
 #, c-format
-msgid "Unable to launch \"%s\":"
-msgstr "\"%s\" çalıştırılamıyor:"
+msgid "Monitor %d"
+msgstr "Monitör %d"
 
-#: ../settings/main.c:1758 ../src/xfdesktop-file-icon-manager.c:800
-#: ../src/xfdesktop-file-icon-manager.c:1102
-#: ../src/xfdesktop-file-icon-manager.c:1354 ../src/xfdesktop-file-utils.c:683
-#: ../src/xfdesktop-file-utils.c:1217 ../src/xfdesktop-file-utils.c:1295
-#: ../src/xfdesktop-file-utils.c:1319 ../src/xfdesktop-file-utils.c:1381
-msgid "Launch Error"
-msgstr "Çalıştırma Hatası"
-
-#: ../settings/main.c:1760 ../settings/xfdesktop-settings-ui.glade.h:21
-#: ../src/xfdesktop-file-icon-manager.c:562
-#: ../src/xfdesktop-file-icon-manager.c:581
-#: ../src/xfdesktop-file-icon-manager.c:666
-#: ../src/xfdesktop-file-icon-manager.c:802
-#: ../src/xfdesktop-file-icon-manager.c:1106
-#: ../src/xfdesktop-file-icon-manager.c:1356
-#: ../src/xfdesktop-file-icon-manager.c:2961 ../src/xfdesktop-file-utils.c:686
-#: ../src/xfdesktop-file-utils.c:706 ../src/xfdesktop-file-utils.c:761
-#: ../src/xfdesktop-file-utils.c:825 ../src/xfdesktop-file-utils.c:886
-#: ../src/xfdesktop-file-utils.c:947 ../src/xfdesktop-file-utils.c:995
-#: ../src/xfdesktop-file-utils.c:1050 ../src/xfdesktop-file-utils.c:1108
-#: ../src/xfdesktop-file-utils.c:1160 ../src/xfdesktop-file-utils.c:1221
-#: ../src/xfdesktop-file-utils.c:1297 ../src/xfdesktop-file-utils.c:1323
-#: ../src/xfdesktop-file-utils.c:1385 ../src/xfdesktop-file-utils.c:1444
-#: ../src/xfdesktop-file-utils.c:1460 ../src/xfdesktop-file-utils.c:1522
-#: ../src/xfdesktop-file-utils.c:1540 ../src/xfdesktop-volume-icon.c:523
-#: ../src/xfdesktop-volume-icon.c:569 ../src/xfdesktop-volume-icon.c:605
-msgid "_Close"
-msgstr "_Kapat"
-
-#: ../settings/main.c:1915
+#: settings/xfdesktop-background-settings.c:2005
 msgid "Image files"
 msgstr "Resim dosyaları"
 
 #. Change the title of the file chooser dialog
-#: ../settings/main.c:1923
+#: settings/xfdesktop-background-settings.c:2013
 msgid "Select a Directory"
-msgstr "Bir Dizin Seç"
+msgstr "Dizin Seç"
 
-#: ../settings/main.c:2128
-msgid "Settings manager socket"
-msgstr "Ayarlar yöneticisi yuvası"
+#: settings/xfdesktop-file-icon-settings.c:90
+#: src/xfdesktop-special-file-icon.c:269 src/xfdesktop-special-file-icon.c:307
+msgid "Home"
+msgstr "Ev"
 
-#: ../settings/main.c:2128
-msgid "SOCKET ID"
-msgstr "YUVA ID'Sİ"
+#: settings/xfdesktop-file-icon-settings.c:92
+#: src/xfdesktop-special-file-icon.c:271 src/xfdesktop-special-file-icon.c:305
+msgid "File System"
+msgstr "Dosya Sistemi"
 
-#: ../settings/main.c:2129
-msgid "Version information"
-msgstr "Sürüm bilgisi"
+#: settings/xfdesktop-file-icon-settings.c:94
+#: src/xfdesktop-special-file-icon.c:273
+msgid "Trash"
+msgstr "Çöp"
 
-#: ../settings/main.c:2130 ../src/xfdesktop-application.c:842
-msgid "Enable debug messages"
-msgstr "Hata ayıklama iletilerini etkinleştir"
+#: settings/xfdesktop-file-icon-settings.c:96
+msgid "Devices"
+msgstr "Aygıtlar"
 
-#: ../settings/main.c:2158
+#: settings/xfdesktop-file-icon-settings.c:98
+msgid "Network Shares"
+msgstr "Ağ Paylaşımları"
+
+#: settings/xfdesktop-file-icon-settings.c:100
+msgid "Removable Disks and Drives"
+msgstr "Kaldırılabilir Diskler ve Sürücüler"
+
+#: settings/xfdesktop-file-icon-settings.c:102
+msgid "Fixed Disks and Drives"
+msgstr "Sabit Diskler ve Sürücüler"
+
+#: settings/xfdesktop-file-icon-settings.c:104
+msgid "Other Devices"
+msgstr "Diğer Aygıtlar"
+
+#. TRANSLATORS: Please split the message in half with '\n' so the dialog will
+#. not be too wide.
+#: settings/xfdesktop-icon-settings.c:84
+msgid ""
+"Would you like to arrange all existing\n"
+"icons according to the selected orientation?"
+msgstr "Var olan tüm simgeleri, seçili yönelime\ngöre dizmek ister misiniz?"
+
+#: settings/xfdesktop-icon-settings.c:88
+msgid "Arrange icons"
+msgstr "Simgeleri diz"
+
+#. printf is to be translator-friendly
+#: settings/xfdesktop-icon-settings.c:92 src/xfdesktop-file-icon-manager.c:822
+#: src/xfdesktop-file-icon-manager.c:1382
 #, c-format
-msgid "Type '%s --help' for usage."
-msgstr "Kullanım için '%s --help' yazın."
+msgid "Unable to launch \"%s\":"
+msgstr "\"%s\" çalıştırılamıyor:"
 
-#: ../settings/main.c:2170
-msgid "The Xfce development team. All rights reserved."
-msgstr "Xfce geliştirici takımı. Tüm hakları saklıdır."
+#: settings/xfdesktop-icon-settings.c:93 src/xfdesktop-file-icon-manager.c:824
+#: src/xfdesktop-file-icon-manager.c:1067
+#: src/xfdesktop-file-icon-manager.c:1115
+#: src/xfdesktop-file-icon-manager.c:1384 src/xfdesktop-file-utils.c:578
+#: src/xfdesktop-file-utils.c:1461 src/xfdesktop-file-utils.c:1486
+#: src/xfdesktop-file-utils.c:1596 src/xfdesktop-file-utils.c:1660
+msgid "Launch Error"
+msgstr "Çalıştırma Hatası"
 
-#: ../settings/main.c:2171
-#, c-format
-msgid "Please report bugs to <%s>."
-msgstr "Lütfen hataları bize bildirin: <%s>."
+#: settings/xfdesktop-icon-settings.c:95
+#: settings/xfdesktop-settings-ui.glade:198
+#: src/xfdesktop-file-icon-manager.c:760 src/xfdesktop-file-icon-manager.c:826
+#: src/xfdesktop-file-icon-manager.c:1071
+#: src/xfdesktop-file-icon-manager.c:1119
+#: src/xfdesktop-file-icon-manager.c:1386
+#: src/xfdesktop-file-icon-manager.c:3986 src/xfdesktop-file-utils.c:581
+#: src/xfdesktop-file-utils.c:698 src/xfdesktop-file-utils.c:753
+#: src/xfdesktop-file-utils.c:817 src/xfdesktop-file-utils.c:878
+#: src/xfdesktop-file-utils.c:939 src/xfdesktop-file-utils.c:987
+#: src/xfdesktop-file-utils.c:1006 src/xfdesktop-file-utils.c:1120
+#: src/xfdesktop-file-utils.c:1216 src/xfdesktop-file-utils.c:1404
+#: src/xfdesktop-file-utils.c:1465 src/xfdesktop-file-utils.c:1488
+#: src/xfdesktop-file-utils.c:1600 src/xfdesktop-file-utils.c:1664
+#: src/xfdesktop-file-utils.c:1735 src/xfdesktop-file-utils.c:1805
+#: src/xfdesktop-volume-icon.c:385 src/xfdesktop-volume-icon.c:433
+#: src/xfdesktop-volume-icon.c:515
+msgid "_Close"
+msgstr "_Kapat"
 
-#: ../settings/main.c:2178
-msgid "Desktop Settings"
-msgstr "Masaüstü Ayarları"
-
-#: ../settings/main.c:2180
-msgid "Unable to contact settings server"
-msgstr "Xfce ayar sunucusu ile bağlantı kurulamıyor"
-
-#: ../settings/main.c:2182
-msgid "Quit"
-msgstr "Çıkış"
-
-#: ../settings/xfce-backdrop-settings.desktop.in.h:1
-#: ../settings/xfdesktop-settings-ui.glade.h:18 ../src/xfce-desktop.c:1174
+#: settings/xfdesktop-keyboard-shortcuts-settings.c:38
+#: settings/xfdesktop-settings-ui.glade:162
+#: settings/xfdesktop-settings.desktop.in:4 src/xfce-desktop.c:640
 msgid "Desktop"
 msgstr "Masaüstü"
 
-#: ../settings/xfce-backdrop-settings.desktop.in.h:2
-#: ../settings/xfdesktop-settings-ui.glade.h:19
-msgid "Set desktop background and menu and icon behavior"
-msgstr "Masaüstü arkaplan ve simge seti davranışını ayarla"
+#: settings/xfdesktop-keyboard-shortcuts-settings.c:48
+msgid "Icons"
+msgstr "Simgeler"
 
-#: ../settings/xfce-backdrop-settings.desktop.in.h:3
-msgid ""
-"desktop;settings;background;wallpaper;color;gradient;menu;applications;right"
-" click;window list;middle "
-"click;workspace;icon;size;orientation;arrangement;font;thumbnails;single "
-"click;default;"
-msgstr ""
+#: settings/xfdesktop-keyboard-shortcuts-settings.c:57
+msgid "Window Icons"
+msgstr "Pencere Simgeleri"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:1
+#: settings/xfdesktop-keyboard-shortcuts-settings.c:67
+msgid "File Icons"
+msgstr "Dosya Simgeleri"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:19
 msgid "Solid color"
 msgstr "Düz renk"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:2
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:22
 msgid "Horizontal gradient"
 msgstr "Yatay eğim"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:3
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:25
 msgid "Vertical gradient"
 msgstr "Dikey eğim"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:4
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:28
 msgid "Transparent"
 msgstr "Saydam"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:5
-msgid "Choose the folder to select wallpapers from."
-msgstr "Duvar kağıtlarının seçileceği dizini seçin."
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:6
-msgid "St_yle:"
-msgstr "_Düzen:"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:7
-msgid "Specify how the image will be resized to fit the screen."
-msgstr "Ekrana uydurmak için resmin nasıl boyutlandırılacağını belirtin."
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:8
-#: ../settings/xfdesktop-settings-ui.glade.h:4
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:41
+#: settings/xfdesktop-settings-ui.glade:60
+#: settings/xfdesktop-settings-ui.glade:97
+#: settings/xfdesktop-settings-ui.glade:117
 msgid "None"
 msgstr "Hiçbiri"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:9
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:45
 msgid "Centered"
 msgstr "Ortalanmış"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:10
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:49
 msgid "Tiled"
 msgstr "Bölünmüş"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:11
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:53
 msgid "Stretched"
 msgstr "Gerilmiş"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:12
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:57
 msgid "Scaled"
 msgstr "Ölçeklenmiş"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:13
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:61
 msgid "Zoomed"
 msgstr "Yakınlaştırılmış"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:14
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:65
 msgid "Spanning Screens"
 msgstr "Ekran Kaplamış"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:15
-msgid "Specify the style of the color drawn behind the backdrop image."
-msgstr "Arkaplan resminin gerisinden süzülen rengin biçemini belirleyin."
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:172
+#: src/xfdesktop-monitor-chooser-ui.glade:34
+msgid "Apply"
+msgstr "Uygula"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:16
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:187
+msgid "St_yle:"
+msgstr "_Düzen:"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:202
+msgid "Specify how the image will be resized to fit the screen."
+msgstr "Ekrana uydurmak için resmin nasıl boyutlandırılacağını belirtin."
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:223
+msgid "Specify the style of the color drawn behind the backdrop image."
+msgstr "Arka plan resminin gerisinden süzülen rengin biçemini belirleyin."
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:245
 msgid "Specifies the solid color, or the \"left\" or \"top\" color of the gradient."
 msgstr "Eğimin üst, sol veya yoğun rengini ayarlayın."
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:17
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:246
 msgid "Select First Color"
 msgstr "Birincil Rengi Seç"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:18
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:259
 msgid "Specifies the \"right\" or \"bottom\" color of the gradient."
 msgstr "Eğimin \"sağ\" veya \"alt\" rengini belirtin."
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:19
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:260
 msgid "Select Second Color"
 msgstr "İkinci Rengi Seç"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:20
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:269
 msgid "Apply to all _workspaces"
 msgstr "Tüm _çalışma alanlarına uygula"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:21
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:287
 msgid "_Folder:"
-msgstr "_Dizin:"
+msgstr "_Klasör:"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:22
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:301
 msgid "C_olor:"
 msgstr "_Renk:"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:23
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:370
 msgid "Change the _background "
 msgstr "Arka_planı değiştir"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:24
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:375
 msgid ""
 "Automatically select a different background from the current directory."
-msgstr "Güncel dizinden otomatik olarak başka bir duvar kağıdı seç."
+msgstr "Geçerli dizinden başka duvar kağıdını kendiliğinden seç."
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:25
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:391
 msgid "Specify how often the background will change."
-msgstr "Arkaplanın ne sıklıkla değişeceğini belirtin."
+msgstr "Arka planın ne sıklıkla değişeceğini belirt."
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:26
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:393
 msgid "in seconds:"
 msgstr "saniye:"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:27
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:394
 msgid "in minutes:"
 msgstr "dakika:"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:28
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:395
 msgid "in hours:"
 msgstr "saat:"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:29
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:396
 msgid "at start up"
 msgstr "başlangıçta"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:30
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:397
 msgid "every hour"
 msgstr "her saat"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:31
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:398
 msgid "every day"
 msgstr "her gün"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:32
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:399
 msgid "chronologically"
 msgstr "kronolojik olarak"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:33
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:414
 msgid "Amount of time before a different background is selected."
-msgstr "Başka bir arkaplan seçilmeden önceki süre."
+msgstr "Başka arka plan seçilmeden önceki süre."
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:34
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:425
 msgid "_Random Order"
 msgstr "_Rastgele Sırada"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:35
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:431
 msgid ""
 "Randomly selects another image from the same directory when the wallpaper is"
 " to cycle."
-msgstr "Duvar kağıdı döngüdeyken aynı dizindeki rastgele başka bir resimi seçer."
+msgstr "Duvar kağıdı döngüdeyken aynı dizindeki başka resmi rastgele seçer."
 
-#: ../settings/xfdesktop-settings-ui.glade.h:1
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:450
+msgid "_Pause video if window overlaps desktop"
+msgstr "Pencere masaüstü ile çakışırsa videoyu _durdur"
+
+#: settings/xfdesktop-settings-ui.glade:43
+#: settings/xfdesktop-settings-ui.glade:80
 msgid "Left"
 msgstr "Sol"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:2
+#: settings/xfdesktop-settings-ui.glade:46
+#: settings/xfdesktop-settings-ui.glade:83
 msgid "Middle"
 msgstr "Orta"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:3
+#: settings/xfdesktop-settings-ui.glade:49
+#: settings/xfdesktop-settings-ui.glade:86
 msgid "Right"
 msgstr "Sağ"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:5
+#: settings/xfdesktop-settings-ui.glade:63
+#: settings/xfdesktop-settings-ui.glade:100
 msgid "Shift"
 msgstr "Shift"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:6
+#: settings/xfdesktop-settings-ui.glade:66
+#: settings/xfdesktop-settings-ui.glade:103
 msgid "Alt"
 msgstr "Alt"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:7
+#: settings/xfdesktop-settings-ui.glade:69
+#: settings/xfdesktop-settings-ui.glade:106
 msgid "Control"
 msgstr "Control"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:8
+#: settings/xfdesktop-settings-ui.glade:120
 msgid "Minimized application icons"
 msgstr "Küçültülen uygulama simgeleri"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:9
+#: settings/xfdesktop-settings-ui.glade:123
 msgid "File/launcher icons"
 msgstr "Dosya/başlatıcı simgeleri"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:10
+#: settings/xfdesktop-settings-ui.glade:134
 msgid "Top Left Vertical"
 msgstr "Sol Üst Dikey"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:11
+#: settings/xfdesktop-settings-ui.glade:137
 msgid "Top Left Horizontal"
 msgstr "Sol Üst Yatay"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:12
+#: settings/xfdesktop-settings-ui.glade:140
 msgid "Top Right Vertical"
 msgstr "Sağ Üst Dikey"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:13
+#: settings/xfdesktop-settings-ui.glade:143
 msgid "Top Right Horizontal"
 msgstr "Sağ Üst Yatay"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:14
+#: settings/xfdesktop-settings-ui.glade:146
 msgid "Bottom Left Vertical"
 msgstr "Sol Alt Dikey"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:15
+#: settings/xfdesktop-settings-ui.glade:149
 msgid "Bottom Left Horizontal"
 msgstr "Sol Alt Yatay"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:16
+#: settings/xfdesktop-settings-ui.glade:152
 msgid "Bottom Right Vertical"
 msgstr "Sağ Alt Dikey"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:17
+#: settings/xfdesktop-settings-ui.glade:155
 msgid "Bottom Right Horizontal"
 msgstr "Sağ Alt Yatay"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:20
+#: settings/xfdesktop-settings-ui.glade:182
 msgid "_Help"
 msgstr "_Yardım"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:22
+#: settings/xfdesktop-settings-ui.glade:238
 msgid "_Background"
-msgstr "_Arkaplan"
+msgstr "_Arka Plan"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:23
+#: settings/xfdesktop-settings-ui.glade:271
 msgid "Include applications menu on _desktop right click"
 msgstr "Masaüstü sağ tık menüsüne uygulamalar menüsünü ekle"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:24
+#: settings/xfdesktop-settings-ui.glade:304
 msgid "_Button:"
 msgstr "_Düğme:"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:25
+#: settings/xfdesktop-settings-ui.glade:338
 msgid "Mo_difier:"
 msgstr "_Değiştirici:"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:26
+#: settings/xfdesktop-settings-ui.glade:376
 msgid "Show _application icons in menu"
 msgstr "_Uygulama simgelerini menüde göster"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:27
+#: settings/xfdesktop-settings-ui.glade:398
 msgid "_Edit desktop menu"
 msgstr "Masaüstü menüsünü _düzenle"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:28
+#: settings/xfdesktop-settings-ui.glade:432
 msgid "<b>Desktop Menu</b>"
 msgstr "<b>Masaüstü Menüsü</b> "
 
-#: ../settings/xfdesktop-settings-ui.glade.h:29
+#: settings/xfdesktop-settings-ui.glade:461
 msgid "Show _window list menu on desktop middle click"
 msgstr "Masaüstünde orta tıklamada pencere listesi menüsünü göster"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:30
+#: settings/xfdesktop-settings-ui.glade:494
 msgid "B_utton:"
 msgstr "_Düğme:"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:31
+#: settings/xfdesktop-settings-ui.glade:528
 msgid "Modi_fier:"
 msgstr "_Değiştirici:"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:32
+#: settings/xfdesktop-settings-ui.glade:566
 msgid "Sh_ow application icons in menu"
 msgstr "_Uygulama simgelerini menüde göster"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:33
+#: settings/xfdesktop-settings-ui.glade:583
+msgid "List windows on a_ll workspaces"
+msgstr "_Tüm çalışma alanlarından pencereleri listele"
+
+#: settings/xfdesktop-settings-ui.glade:600
 msgid "Show workspace _names in list"
 msgstr "Çalışma alanı _adlarını listede göster"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:34
+#: settings/xfdesktop-settings-ui.glade:623
 msgid "Use _submenus for the windows in each workspace"
 msgstr "Her çalışma alanındaki pencereler için _alt menüler kullan"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:35
+#: settings/xfdesktop-settings-ui.glade:646
 msgid "Show s_ticky windows only in active workspace"
-msgstr "Gölgeli pencereleri sadece _aktif çalışma alanında göster"
+msgstr "Gölgeli pencereleri yalnızca _aktif çalışma alanında göster"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:36
+#: settings/xfdesktop-settings-ui.glade:662
+msgid "Show a section listing all _urgent windows on other workspaces"
+msgstr "Diğer çalışma alanlarındaki tüm _Acil pencerelerini listeleyen bir bölüm göster"
+
+#: settings/xfdesktop-settings-ui.glade:678
 msgid "Show a_dd and remove workspace options in list"
 msgstr "Listede çalışma alanı e_kle ve kaldır'ı göster"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:37
+#: settings/xfdesktop-settings-ui.glade:707
 msgid "<b>Window List Menu</b>"
 msgstr "Pencere Listesi Menüsü"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:38
+#: settings/xfdesktop-settings-ui.glade:728
 msgid "_Menus"
 msgstr "Menüler"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:39
+#: settings/xfdesktop-settings-ui.glade:753
 msgid "Icon _type:"
-msgstr "_Simge tipi:"
+msgstr "Simge _türü:"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:40
+#: settings/xfdesktop-settings-ui.glade:813
 msgid "Icon _size:"
 msgstr "_Simge boyutu:"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:41
+#: settings/xfdesktop-settings-ui.glade:829
 msgid "48"
 msgstr "48"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:42
-msgid "Icons _orientation:"
-msgstr "Simge _uyumluluğu:"
+#: settings/xfdesktop-settings-ui.glade:840
+msgid "Fo_nt size:"
+msgstr "Fo_nt boyutu:"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:43
-msgid "Show icons on primary display"
-msgstr "Birincil ekranda simgeleri göster"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:44
-msgid "Use custom _font size:"
-msgstr "Özel _yazı tipi boyutu:"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:45
+#: settings/xfdesktop-settings-ui.glade:860
 msgid "12"
 msgstr "12"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:46
-msgid "Show icon tooltips. Size:"
-msgstr "Simge araç ipuçlarını göster. Boyut:"
+#: settings/xfdesktop-settings-ui.glade:871
+msgid "Show icon toolt_ips. Size:"
+msgstr "Simge araç ipuç_larını göster. Boyut:"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:47
+#: settings/xfdesktop-settings-ui.glade:890
 msgid "Size of the tooltip preview image."
-msgstr "Araç ipucu önizleme simgelerini göster."
+msgstr "Araç ipucu ön izleme simgelerini göster."
 
-#: ../settings/xfdesktop-settings-ui.glade.h:48
-msgid "128"
-msgstr "128"
+#: settings/xfdesktop-settings-ui.glade:892
+msgid "64"
+msgstr "64"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:49
-msgid "Show t_humbnails"
-msgstr "Küçük _resimleri göster"
+#: settings/xfdesktop-settings-ui.glade:903
+msgid "Font co_lor:"
+msgstr "Font ren_gi:"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:50
-msgid ""
-"Select this option to display preview-able files on the desktop as "
-"automatically generated thumbnail icons."
-msgstr "Masaüstünde önizlenebilir dosyaları görüntülemek için bu seçeneği seçin."
+#: settings/xfdesktop-settings-ui.glade:941
+msgid "Label bac_kground color:"
+msgstr "Etiket arka_plan rengi:"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:51
-msgid "Show hidden files on the desktop"
-msgstr "Gizli dosyaları masaüstünde göster"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:52
-msgid "Single _click to activate items"
-msgstr "Ögeleri etkinleştirmek için tek _tıklama"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:53
+#: settings/xfdesktop-settings-ui.glade:984
 msgid "<b>Appearance</b>"
 msgstr "<b>Görünüm</b>"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:54
-msgid "<b>Default Icons</b>"
-msgstr "<b>Öntanımlı Simgeler</b>"
+#: settings/xfdesktop-settings-ui.glade:1019
+msgid "Placement _direction:"
+msgstr "Yerleştirme _yönü:"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:55
-msgid "_Icons"
-msgstr "S_imgeler"
+#: settings/xfdesktop-settings-ui.glade:1059
+msgid "Show icons only on _primary display"
+msgstr "Simgeleri sadece _birincil ekranda göster"
 
-#: ../src/menu.c:93
+#: settings/xfdesktop-settings-ui.glade:1074
+msgid "Single click to _activate items"
+msgstr "Öğeleri _etkinleştirmek için tek tıklayın"
+
+#: settings/xfdesktop-settings-ui.glade:1090
+msgid "_Underline text on hover"
+msgstr "Fareyle üzerine gelindiğinde metnin _altını çiz"
+
+#: settings/xfdesktop-settings-ui.glade:1106
+msgid "Show confirmation dialog before arran_ging icons"
+msgstr "Simgeleri düzenle_meden önce onay iletişim kutusunu göster"
+
+#: settings/xfdesktop-settings-ui.glade:1127
+msgid "Behavior"
+msgstr "Davranış"
+
+#: settings/xfdesktop-settings-ui.glade:1150
+msgid "Desktop _Icons"
+msgstr "Masaüstü _Simgeleri"
+
+#: settings/xfdesktop-settings-ui.glade:1204
+msgid ""
+"File/Launcher icons are not enabled. You can enable them from the \"Desktop "
+"Icons\" tab."
+msgstr "Dosya/Başlatıcı simgeleri etkin değil. Bunları \"Masaüstü Simgeleri\" sekmesinden etkinleştirebilirsiniz."
+
+#: settings/xfdesktop-settings-ui.glade:1250
+msgid "Show hidden files on the desktop"
+msgstr "Gizli dosyaları masaüstünde göster"
+
+#: settings/xfdesktop-settings-ui.glade:1266
+msgid "Show t_humbnails"
+msgstr "Küçük _resimleri göster"
+
+#: settings/xfdesktop-settings-ui.glade:1271
+msgid ""
+"Select this option to display preview-able files on the desktop as "
+"automatically generated thumbnail icons."
+msgstr "Masaüstünde ön izlenebilir dosyaları görüntülemek için bunu seçin."
+
+#: settings/xfdesktop-settings-ui.glade:1283
+msgid "Show \"Delete\" option in file context menu"
+msgstr "Dosya bağlam menüsünde \"Sil\" seçeneğini göster"
+
+#: settings/xfdesktop-settings-ui.glade:1300
+msgid "_Arrange folders before files"
+msgstr "Klasörleri dosyalardan önce _düzenleyin"
+
+#: settings/xfdesktop-settings-ui.glade:1321
+msgid "General"
+msgstr "Genel"
+
+#: settings/xfdesktop-settings-ui.glade:1350
+msgid "Show _emblems on file icons"
+msgstr "Dosya simgeleri üzerine amblemleri_ göster"
+
+#: settings/xfdesktop-settings-ui.glade:1355
+msgid ""
+"Unchecking this hides all of the emblems below, without changing their "
+"individual settings."
+msgstr ""
+
+#: settings/xfdesktop-settings-ui.glade:1368
+msgid "Show user-assi_gned emblems"
+msgstr ""
+
+#: settings/xfdesktop-settings-ui.glade:1373
+msgid ""
+"Select this option to show emblems that were manually assigned to a file, "
+"e.g. via Thunar's Properties dialog."
+msgstr ""
+
+#: settings/xfdesktop-settings-ui.glade:1387
+msgid "Show _symlink emblem"
+msgstr ""
+
+#: settings/xfdesktop-settings-ui.glade:1392
+msgid ""
+"Select this option to overlay an emblem on desktop icons that are symbolic "
+"links."
+msgstr ""
+
+#: settings/xfdesktop-settings-ui.glade:1406
+msgid "Show _read-only emblem"
+msgstr "Yalnızca okunabilen_ amblemleri göster"
+
+#: settings/xfdesktop-settings-ui.glade:1411
+msgid ""
+"Select this option to overlay an emblem on desktop icons for files you don't"
+" have permission to write to."
+msgstr ""
+
+#: settings/xfdesktop-settings-ui.glade:1425
+msgid "Show _unreadable emblem"
+msgstr "Okunamayan_ amblemleri göster"
+
+#: settings/xfdesktop-settings-ui.glade:1430
+msgid ""
+"Select this option to overlay an emblem on desktop icons for files you don't"
+" have permission to read."
+msgstr ""
+
+#: settings/xfdesktop-settings-ui.glade:1448
+msgid "Emblems"
+msgstr "Semboller"
+
+#: settings/xfdesktop-settings-ui.glade:1492
+msgid "Default Icons"
+msgstr "Varsayılan Simgeler"
+
+#: settings/xfdesktop-settings-ui.glade:1522
+msgid "_File/Launcher Icons"
+msgstr "_Dosya/Başlatıcı Simgeleri"
+
+#: settings/xfdesktop-settings-ui.glade:1548
+msgid "_Keyboard Shortcuts"
+msgstr "_Klavye Kısayolları"
+
+#: settings/xfdesktop-settings.desktop.in:5
+msgid "Set desktop background and menu and icon behavior"
+msgstr "Masaüstü arka plan ve simge takımı davranışını ayarla"
+
+#: settings/xfdesktop-settings.desktop.in:17
+msgid "desktop;background;wallpaper;settings;xfce;"
+msgstr "desktop;background;wallpaper;settings;xfce;"
+
+#: src/menu.c:82
 msgid "_Applications"
 msgstr "_Uygulamalar"
 
-#: ../src/windowlist.c:73
-#, c-format
-msgid "Remove Workspace %d"
-msgstr "%d Çalışma Alanını Kaldır"
-
-#: ../src/windowlist.c:74
-#, c-format
-msgid ""
-"Do you really want to remove workspace %d?\n"
-"Note: You are currently on workspace %d."
-msgstr "Çalışma alanı %d kaldırılsın mı?\nNot: %d çalışma alanı üzerindesiniz."
-
-#: ../src/windowlist.c:78
-#, c-format
-msgid "Remove Workspace '%s'"
-msgstr "'%s' Çalışma Alanını Kaldır"
-
-#: ../src/windowlist.c:79
-#, c-format
-msgid ""
-"Do you really want to remove workspace '%s'?\n"
-"Note: You are currently on workspace '%s'."
-msgstr "Çalışma alanı '%s' kaldırılsın mı?\nNot: '%s' üzerindesiniz."
-
-#. Popup a dialog box confirming that the user wants to remove a
-#. * workspace
-#: ../src/windowlist.c:86
-msgid "Remove"
-msgstr "Kaldır"
-
-#: ../src/windowlist.c:272
+#: src/windowlist.c:78
 msgid "Window List"
 msgstr "Pencere Listesi"
 
-#: ../src/windowlist.c:297
-#, c-format
-msgid "<b>Workspace %d</b>"
-msgstr "<b>Çalışma alanı %d</b>"
+#: src/xfce-desktop.c:1276
+msgid "The \"gtk\" plugin for gstreamer required for video playback was not found"
+msgstr "Video oynatma için gereken gstreamer \"gtk\" eklentisi bulunamadı"
 
-#: ../src/windowlist.c:393 ../src/windowlist.c:395
-msgid "_Add Workspace"
-msgstr "Çalışma Alanı _Ekle"
+#: src/xfce-desktop.c:1340
+msgid "Unable to create gstreamer video player"
+msgstr "Gstreamer video oynatıcı oluşturulamıyor"
 
-#: ../src/windowlist.c:403
-#, c-format
-msgid "_Remove Workspace %d"
-msgstr "%d Çalışma Alanını  _Kaldır"
-
-#: ../src/windowlist.c:406
-#, c-format
-msgid "_Remove Workspace '%s'"
-msgstr "'%s' Çalışma Alanını _Kaldır"
-
-#: ../src/xfdesktop-application.c:834
+#: src/xfdesktop-application.c:278
 msgid "Display version information"
 msgstr "Sürüm bilgisini görüntüle"
 
-#: ../src/xfdesktop-application.c:835
+#: src/xfdesktop-application.c:279
 msgid "Reload all settings"
 msgstr "Tüm ayarları yeniden yükle"
 
-#: ../src/xfdesktop-application.c:836
+#: src/xfdesktop-application.c:280
 msgid "Advance to the next wallpaper on the current workspace"
 msgstr "Geçerli çalışma alanında sonraki duvar kağıdına ilerle"
 
-#: ../src/xfdesktop-application.c:837
+#: src/xfdesktop-application.c:281
 msgid "Pop up the menu (at the current mouse position)"
-msgstr "Açılır pencere menüsü (güncel fare konumunda)"
+msgstr "Menüyü aç (geçerli fare konumunda)"
 
-#: ../src/xfdesktop-application.c:838
+#: src/xfdesktop-application.c:282
 msgid "Pop up the window list (at the current mouse position)"
-msgstr "Açılır pencere listesi (güncel fare konumunda)"
+msgstr "Pencere listesini aç (geçerli fare konumunda)"
 
-#: ../src/xfdesktop-application.c:840
+#: src/xfdesktop-application.c:284
 msgid "Automatically arrange all the icons on the desktop"
-msgstr "Masaüstündeki tüm simgeleri otomatik olarak düzenle"
+msgstr "Masaüstündeki tüm simgeleri kendiliğinden diz"
 
-#: ../src/xfdesktop-application.c:843
+#: src/xfdesktop-application.c:287
 msgid "Disable debug messages"
 msgstr "Hata ayıklama iletilerini kapat"
 
-#: ../src/xfdesktop-application.c:844
+#: src/xfdesktop-application.c:289
 msgid "Do not wait for a window manager on startup"
 msgstr "Başlangıçta bir pencere yöneticisini bekleme"
 
-#: ../src/xfdesktop-application.c:845
+#: src/xfdesktop-application.c:291
 msgid "Cause xfdesktop to quit"
 msgstr "Xfdesktop kapatılacaktır"
 
-#: ../src/xfdesktop-application.c:860
-#, c-format
-msgid "Failed to parse arguments: %s\n"
-msgstr "Ayrıştırılamayan argümanlar: %s\n"
-
-#: ../src/xfdesktop-application.c:871
+#: src/xfdesktop-application.c:1263
 #, c-format
 msgid "This is %s version %s, running on Xfce %s.\n"
-msgstr "Xfce %s üzerinde koşan bu %s sürüm %s.\n"
+msgstr "%s sürüm %s, Xfce %s üstünde çalışıyor.\n"
 
-#: ../src/xfdesktop-application.c:873
+#: src/xfdesktop-application.c:1265
 #, c-format
 msgid "Built with GTK+ %d.%d.%d, linked with GTK+ %d.%d.%d."
-msgstr "GTK+ %d.%d.%d lie derlenmiş, GTK+ %d.%d.%d ile bağlantılıdır."
+msgstr "GTK+ %d.%d.%d ile derlenmiş, GTK+ %d.%d.%d ile bağlantılıdır."
 
-#: ../src/xfdesktop-application.c:877
-#, c-format
+#: src/xfdesktop-application.c:1273
 msgid "Build options:\n"
-msgstr "Oluşturma seçenekleri:\n"
+msgstr "İnşa seçenekleri:\n"
 
-#: ../src/xfdesktop-application.c:878
+#: src/xfdesktop-application.c:1274
 #, c-format
 msgid "    Desktop Menu:        %s\n"
 msgstr "    Masaüstü Menüsü:        %s\n"
 
-#: ../src/xfdesktop-application.c:880 ../src/xfdesktop-application.c:887
-#: ../src/xfdesktop-application.c:894
+#: src/xfdesktop-application.c:1276 src/xfdesktop-application.c:1283
+#: src/xfdesktop-application.c:1290
 msgid "enabled"
 msgstr "etkin"
 
-#: ../src/xfdesktop-application.c:882 ../src/xfdesktop-application.c:889
-#: ../src/xfdesktop-application.c:896
+#: src/xfdesktop-application.c:1278 src/xfdesktop-application.c:1285
+#: src/xfdesktop-application.c:1292
 msgid "disabled"
 msgstr "devre dışı"
 
-#: ../src/xfdesktop-application.c:885
+#: src/xfdesktop-application.c:1281
 #, c-format
 msgid "    Desktop Icons:       %s\n"
 msgstr "    Masaüstü Simgeleri:       %s\n"
 
-#: ../src/xfdesktop-application.c:892
+#: src/xfdesktop-application.c:1288
 #, c-format
 msgid "    Desktop File Icons:  %s\n"
 msgstr "    Masaüstü Dosya Simgeleri:  %s\n"
 
-#: ../src/xfdesktop-file-icon-manager.c:554
-#: ../src/xfdesktop-file-icon-manager.c:572
+#: src/xfdesktop-application.c:1355
 #, c-format
-msgid "Could not create the desktop folder \"%s\""
-msgstr "Masaüstü dizini oluşturulamadı: \"%s\""
+msgid "%s is already running"
+msgstr "%s zaten çalışıyor"
 
-#: ../src/xfdesktop-file-icon-manager.c:559
-#: ../src/xfdesktop-file-icon-manager.c:577
-msgid "Desktop Folder Error"
-msgstr "Masaüstü Dizini Hatası"
-
-#: ../src/xfdesktop-file-icon-manager.c:579
-msgid ""
-"A normal file with the same name already exists. Please delete or rename it."
-msgstr "Aynı isimde bir dosya zaten var. Lütfen silin veya yeniden adlandırın."
-
-#: ../src/xfdesktop-file-icon-manager.c:663 ../src/xfdesktop-file-utils.c:757
-#: ../src/xfdesktop-file-utils.c:821
+#: src/xfdesktop-file-icon-manager.c:757 src/xfdesktop-file-utils.c:749
+#: src/xfdesktop-file-utils.c:813
 msgid "Rename Error"
 msgstr "Yeniden Adlandırma Hatası"
 
-#: ../src/xfdesktop-file-icon-manager.c:664 ../src/xfdesktop-file-utils.c:822
+#: src/xfdesktop-file-icon-manager.c:758 src/xfdesktop-file-utils.c:814
 msgid "The files could not be renamed"
 msgstr "Dosya yeniden adlandırılamadı"
 
-#: ../src/xfdesktop-file-icon-manager.c:665
+#: src/xfdesktop-file-icon-manager.c:759
 msgid "None of the icons selected support being renamed."
 msgstr "Seçilen simgeler yeniden adlandırma desteklemiyor."
 
-#: ../src/xfdesktop-file-icon-manager.c:1027
+#: src/xfdesktop-file-icon-manager.c:1017
 #, c-format
 msgid "_Open With \"%s\""
-msgstr "\"%s\" ile _Aç"
+msgstr "\"%s\" İle _Aç"
 
-#: ../src/xfdesktop-file-icon-manager.c:1030
+#: src/xfdesktop-file-icon-manager.c:1020
 #, c-format
 msgid "Open With \"%s\""
-msgstr "\"%s\" ile Aç"
+msgstr "\"%s\" İle Aç"
 
-#: ../src/xfdesktop-file-icon-manager.c:1104
+#: src/xfdesktop-file-icon-manager.c:1069
+#: src/xfdesktop-file-icon-manager.c:1117
 msgid ""
-"Unable to launch \"exo-desktop-item-edit\", which is required to create and "
-"edit launchers and links on the desktop."
-msgstr "Masaüstü üzerinde çalıştırıcıları düzenlemek/oluştumak için gerekli olan \"exo-desktop-item-edit\" çalıştırılamadı."
+"Unable to launch \"xfce-desktop-item-edit\", which is required to create and"
+" edit launchers and links on the desktop."
+msgstr "Masaüstünde başlatıcılar ve bağlantılar oluşturmak ve düzenlemek için gerekli olan “xfce-desktop-item-edit” başlatılamıyor."
 
-#: ../src/xfdesktop-file-icon-manager.c:1423
+#: src/xfdesktop-file-icon-manager.c:1655
+msgid "Choose Monitor Configuration"
+msgstr "Monitör Yapılandırmasını Seç"
+
+#: src/xfdesktop-file-icon-manager.c:1658
+#, c-format
+msgid ""
+"Would you like to assign an existing desktop icon layout to monitor "
+"<b>%s</b>?"
+msgstr "İzlemek için mevcut bir masaüstü simge düzenini atamak ister misiniz <b>%s</b>?"
+
+#: src/xfdesktop-file-icon-manager.c:1666
+msgid "Monitors"
+msgstr "Monitörler"
+
+#: src/xfdesktop-file-icon-manager.c:1940
 msgid "_Open all"
 msgstr "Tümünü _aç"
 
-#: ../src/xfdesktop-file-icon-manager.c:1443
+#: src/xfdesktop-file-icon-manager.c:1952
 msgid "Create _Launcher..."
 msgstr "Başlatıcı _Oluştur..."
 
-#: ../src/xfdesktop-file-icon-manager.c:1457
+#: src/xfdesktop-file-icon-manager.c:1962
 msgid "Create _URL Link..."
 msgstr "_URL Bağlantısı Oluştur..."
 
-#: ../src/xfdesktop-file-icon-manager.c:1471
+#: src/xfdesktop-file-icon-manager.c:1972
 msgid "Create _Folder..."
-msgstr "_Dizin Oluştur..."
+msgstr "_Klasör Oluştur..."
 
-#: ../src/xfdesktop-file-icon-manager.c:1483
-msgid "Create _Document"
-msgstr "_Belge Oluştur"
-
-#: ../src/xfdesktop-file-icon-manager.c:1508
+#: src/xfdesktop-file-icon-manager.c:2011
 msgid "No templates installed"
 msgstr "Yüklü şablon yok"
 
-#: ../src/xfdesktop-file-icon-manager.c:1524
+#: src/xfdesktop-file-icon-manager.c:2029
 msgid "_Empty File"
 msgstr "_Boş Dosya"
 
-#: ../src/xfdesktop-file-icon-manager.c:1534
-#: ../src/xfdesktop-special-file-icon.c:545 ../src/xfdesktop-volume-icon.c:811
-msgid "_Open"
-msgstr "_Aç"
+#: src/xfdesktop-file-icon-manager.c:2038
+msgid "_Open All"
+msgstr "_Tümünü Aç"
 
-#: ../src/xfdesktop-file-icon-manager.c:1550
+#: src/xfdesktop-file-icon-manager.c:2051
 msgid "_Execute"
 msgstr "_Çalıştır"
 
-#: ../src/xfdesktop-file-icon-manager.c:1568
-msgid "_Edit Launcher"
-msgstr "Başlatıcıyı _Düzenle"
+#: src/xfdesktop-file-icon-manager.c:2064
+msgid "Edit _Launcher"
+msgstr "_Başlatıcıyı Düzenle"
 
-#: ../src/xfdesktop-file-icon-manager.c:1627
-msgid "Open With"
-msgstr "Birlikte Aç"
+#: src/xfdesktop-file-icon-manager.c:2112
+msgid "Ope_n With"
+msgstr "_Birlikte Aç"
 
-#: ../src/xfdesktop-file-icon-manager.c:1654
-#: ../src/xfdesktop-file-icon-manager.c:1668
-msgid "Open With Other _Application..."
-msgstr "_Başka Uygulama İle Aç..."
+#: src/xfdesktop-file-icon-manager.c:2140
+#: src/xfdesktop-file-icon-manager.c:2157
+msgid "Ope_n With Other Application..."
+msgstr "Baş_ka Uygulamayla Aç..."
 
-#: ../src/xfdesktop-file-icon-manager.c:1686
-msgid "_Paste"
-msgstr "_Yapıştır"
+#: src/xfdesktop-file-icon-manager.c:2148
+msgid "Set Defa_ult Application..."
+msgstr "Öntan_ımlı Uygulama Belirle"
 
-#: ../src/xfdesktop-file-icon-manager.c:1704
-msgid "Cu_t"
-msgstr "Ke_s"
-
-#: ../src/xfdesktop-file-icon-manager.c:1716
-msgid "_Copy"
-msgstr "_Kopyala"
-
-#: ../src/xfdesktop-file-icon-manager.c:1728
+#: src/xfdesktop-file-icon-manager.c:2204
 msgid "Paste Into Folder"
-msgstr "Dizin  İçine Yapıştır"
+msgstr "Klasör İçine Yapıştır"
 
-#: ../src/xfdesktop-file-icon-manager.c:1747
-msgid "Mo_ve to Trash"
-msgstr "Çöp K_utusuna Taşı"
-
-#: ../src/xfdesktop-file-icon-manager.c:1759
-msgid "_Delete"
-msgstr "_Sil"
-
-#: ../src/xfdesktop-file-icon-manager.c:1776
+#: src/xfdesktop-file-icon-manager.c:2235
 msgid "_Rename..."
 msgstr "_Yeniden Adlandır..."
 
-#: ../src/xfdesktop-file-icon-manager.c:1842
+#: src/xfdesktop-file-icon-manager.c:2286
 msgid "_Open in New Window"
 msgstr "Yeni Pencerede _Aç"
 
-#: ../src/xfdesktop-file-icon-manager.c:1851
+#: src/xfdesktop-file-icon-manager.c:2293
+#: src/xfdesktop-window-icon-manager.c:305
 msgid "Arrange Desktop _Icons"
-msgstr "Masaüstü _Simgelerini Sırala"
+msgstr "Masaüstü _Simgelerini Diz"
 
-#: ../src/xfdesktop-file-icon-manager.c:1861
+#: src/xfdesktop-file-icon-manager.c:2308
+#: src/xfdesktop-window-icon-manager.c:319
 msgid "_Next Background"
-msgstr "_Sonraki Arkaplan"
+msgstr "_Sonraki Arka Plan"
 
-#: ../src/xfdesktop-file-icon-manager.c:1871
+#: src/xfdesktop-file-icon-manager.c:2318
+#: src/xfdesktop-window-icon-manager.c:332
 msgid "Desktop _Settings..."
 msgstr "Masaüstü _Ayarları..."
 
-#: ../src/xfdesktop-file-icon-manager.c:1879
-#: ../src/xfdesktop-volume-icon.c:852
-msgid "P_roperties..."
-msgstr "_Seçenekler..."
+#: src/xfdesktop-file-icon-manager.c:2325 src/xfdesktop-volume-icon.c:808
+msgid "_Properties..."
+msgstr "_Özellikler..."
 
-#: ../src/xfdesktop-file-icon-manager.c:2958
-msgid "Load Error"
-msgstr "Yükleme Hatası"
+#: src/xfdesktop-file-icon-manager.c:3387
+#, c-format
+msgid "Failed to save dropped file to '%s'"
+msgstr "Bırakılan dosya ''%s\" konumuna kaydedilemedi"
 
-#: ../src/xfdesktop-file-icon-manager.c:2960
-msgid "Failed to load the desktop folder"
-msgstr "Masaüstü dizini yüklenemedi"
+#: src/xfdesktop-file-icon-manager.c:3389
+msgid "Drop Failure"
+msgstr "Düşme Hatası"
 
-#: ../src/xfdesktop-file-icon-manager.c:3530
+#: src/xfdesktop-file-icon-manager.c:3393
+#: src/xfdesktop-icon-view-manager.c:489
+msgid "_OK"
+msgstr "_Tamam"
+
+#: src/xfdesktop-file-icon-manager.c:3835
 msgid "Copy _Here"
 msgstr "_Buraya Kopyala"
 
-#: ../src/xfdesktop-file-icon-manager.c:3530
+#: src/xfdesktop-file-icon-manager.c:3836
 msgid "_Move Here"
 msgstr "_Buraya Taşı"
 
-#: ../src/xfdesktop-file-icon-manager.c:3530
+#: src/xfdesktop-file-icon-manager.c:3837
 msgid "_Link Here"
 msgstr "_Buraya Bağlantı"
 
-#: ../src/xfdesktop-file-icon-manager.c:3565
+#: src/xfdesktop-file-icon-manager.c:3862 src/xfdesktop-file-utils.c:1148
+#: src/xfdesktop-icon-view-manager.c:488
 msgid "_Cancel"
-msgstr "_İptal"
+msgstr "İ_ptal"
 
-#: ../src/xfdesktop-file-icon-manager.c:3694
-msgid "Untitled document"
-msgstr "Başlıksız belge"
+#: src/xfdesktop-file-icon-manager.c:3959
+#, c-format
+msgid "Could not create the desktop folder \"%s\""
+msgstr "Masaüstü klasörü \"%s\" oluşturulamadı"
+
+#: src/xfdesktop-file-icon-manager.c:3967
+msgid "Failed to load the desktop folder"
+msgstr "Masaüstü klasörü yüklenemedi"
+
+#: src/xfdesktop-file-icon-manager.c:3976
+msgid "A desktop file icon error occurred"
+msgstr "Bir masaüstü dosya simgesi hatası oluştu"
+
+#: src/xfdesktop-file-icon-manager.c:3980
+msgid "Desktop Folder Error"
+msgstr "Masaüstü Klasörü Hatası"
+
+#: src/xfdesktop-file-icon-model.c:605
+msgid ""
+"A normal file with the same name already exists. Please delete or rename it."
+msgstr "Aynı adda dosya zaten var. Lütfen silin veya yeniden adlandırın."
 
 #. TRANSLATORS: file was modified less than one day ago
-#: ../src/xfdesktop-file-utils.c:159
+#: src/xfdesktop-file-utils.c:178
 #, c-format
 msgid "Today at %X"
 msgstr "Bugün %X'de"
 
 #. TRANSLATORS: file was modified less than two days ago
-#: ../src/xfdesktop-file-utils.c:163
+#: src/xfdesktop-file-utils.c:182
 #, c-format
 msgid "Yesterday at %X"
 msgstr "Dün %X'de"
 
 #. Days from last week
-#: ../src/xfdesktop-file-utils.c:168
+#: src/xfdesktop-file-utils.c:187
 #, c-format
 msgid "%A at %X"
 msgstr "%A %X'de"
 
 #. Any other date
-#: ../src/xfdesktop-file-utils.c:171
+#: src/xfdesktop-file-utils.c:190
 #, c-format
 msgid "%x at %X"
 msgstr "%x %X'de"
 
 #. the file_time is invalid
-#: ../src/xfdesktop-file-utils.c:181
+#: src/xfdesktop-file-utils.c:200 src/xfdesktop-file-utils.c:1730
 msgid "Unknown"
 msgstr "Bilinmeyen"
 
-#: ../src/xfdesktop-file-utils.c:684
-msgid "The folder could not be opened"
-msgstr "Dizin açılamadı."
+#: src/xfdesktop-file-utils.c:329
+#, c-format
+msgid "%.*s %u%s"
+msgstr "%.*s %u%s"
 
-#: ../src/xfdesktop-file-utils.c:703
+#: src/xfdesktop-file-utils.c:579
+msgid "The folder could not be opened"
+msgstr "Klasör açılamadı."
+
+#: src/xfdesktop-file-utils.c:695
 msgid "Error"
 msgstr "Hata"
 
-#: ../src/xfdesktop-file-utils.c:704
+#: src/xfdesktop-file-utils.c:696
 msgid "The requested operation could not be completed"
 msgstr "İstenen işlem tamamlanamadı"
 
-#: ../src/xfdesktop-file-utils.c:758
+#: src/xfdesktop-file-utils.c:750
 msgid "The file could not be renamed"
 msgstr "Dosya yeniden adlandırılamadı"
 
-#: ../src/xfdesktop-file-utils.c:759 ../src/xfdesktop-file-utils.c:823
-#: ../src/xfdesktop-file-utils.c:884 ../src/xfdesktop-file-utils.c:1048
-#: ../src/xfdesktop-file-utils.c:1106 ../src/xfdesktop-file-utils.c:1158
-#: ../src/xfdesktop-file-utils.c:1219 ../src/xfdesktop-file-utils.c:1321
-#: ../src/xfdesktop-file-utils.c:1383 ../src/xfdesktop-file-utils.c:1458
-#: ../src/xfdesktop-file-utils.c:1538
+#: src/xfdesktop-file-utils.c:751 src/xfdesktop-file-utils.c:815
+#: src/xfdesktop-file-utils.c:876 src/xfdesktop-file-utils.c:1402
+#: src/xfdesktop-file-utils.c:1463 src/xfdesktop-file-utils.c:1598
+#: src/xfdesktop-file-utils.c:1662 src/xfdesktop-file-utils.c:1803
 msgid ""
 "This feature requires a file manager service to be present (such as the one "
 "supplied by Thunar)."
-msgstr "Bu özellik dosya yöneticisi servisi gerektirir (Thunar gibi)"
+msgstr "Bu özellik (Thunar'ın sağladığına benzer) dosya yönetim servisine gereksinir."
 
-#: ../src/xfdesktop-file-utils.c:882
+#: src/xfdesktop-file-utils.c:874
 msgid "Delete Error"
 msgstr "Silme Hatası"
 
-#: ../src/xfdesktop-file-utils.c:883
+#: src/xfdesktop-file-utils.c:875
 msgid "The selected files could not be deleted"
 msgstr "Seçili dosyalar silinemedi"
 
-#: ../src/xfdesktop-file-utils.c:943 ../src/xfdesktop-file-utils.c:991
+#: src/xfdesktop-file-utils.c:935 src/xfdesktop-file-utils.c:983
 msgid "Trash Error"
 msgstr "Çöp Hatası"
 
-#: ../src/xfdesktop-file-utils.c:944
+#: src/xfdesktop-file-utils.c:936
 msgid "The selected files could not be moved to the trash"
 msgstr "Seçili dosyalar çöpe taşınamadı"
 
-#: ../src/xfdesktop-file-utils.c:945 ../src/xfdesktop-file-utils.c:993
+#: src/xfdesktop-file-utils.c:937 src/xfdesktop-file-utils.c:985
 msgid ""
 "This feature requires a trash service to be present (such as the one "
 "supplied by Thunar)."
-msgstr "Bu özellik (Thunar'ın sağladığına benzer) bir geri dönüşüm servisine ihtiyaç duyar."
+msgstr "Bu özellik (Thunar'ın sağladığına benzer) geri dönüşüm servisine gereksinir."
 
-#: ../src/xfdesktop-file-utils.c:992
+#: src/xfdesktop-file-utils.c:984
 msgid "Could not empty the trash"
 msgstr "Çöp Kutusu boşaltılamadı"
 
-#: ../src/xfdesktop-file-utils.c:1046
+#: src/xfdesktop-file-utils.c:994
+#, c-format
+msgid "Unable to create new file \"%1$s\" from template file \"%2$s\": %3$s"
+msgstr "\"%2$s\" şablon dosyasından yeni \"%1$s\" dosyası oluşturulamıyor: %3$s"
+
+#: src/xfdesktop-file-utils.c:1000 src/xfdesktop-file-utils.c:1114
+#: src/xfdesktop-file-utils.c:1210
 msgid "Create File Error"
 msgstr "Dosya Oluşturma Hatası"
 
-#: ../src/xfdesktop-file-utils.c:1047
+#: src/xfdesktop-file-utils.c:1002 src/xfdesktop-file-utils.c:1276
 msgid "Could not create a new file"
 msgstr "Yeni dosya oluşturulamadı"
 
-#: ../src/xfdesktop-file-utils.c:1104
-msgid "Create Document Error"
-msgstr "Dökuman Oluşturma Hatası"
+#: src/xfdesktop-file-utils.c:1015
+msgid "New Empty File"
+msgstr "Yeni Boş Dosya"
 
-#: ../src/xfdesktop-file-utils.c:1105
-msgid "Could not create a new document from the template"
-msgstr "Şablondan, yeni bir dosya oluşturulamadı"
+#: src/xfdesktop-file-utils.c:1110
+#, c-format
+msgid "Unable to create new folder \"%1$s\": %2$s"
+msgstr "Yeni klasör \"%1$s\" oluşturulamıyor: %2$s"
 
-#: ../src/xfdesktop-file-utils.c:1156
+#: src/xfdesktop-file-utils.c:1116 src/xfdesktop-file-utils.c:1309
+msgid "Could not create a new folder"
+msgstr "Yeni bir klasör oluşturulamadı"
+
+#: src/xfdesktop-file-utils.c:1150
+msgid "C_reate"
+msgstr "Oluştu_r"
+
+#: src/xfdesktop-file-utils.c:1208
+#, c-format
+msgid "Cannot convert filename \"%s\" to the local encoding"
+msgstr "Dosya adı \"%s\" yerel dosya kodlamasına dönüştürülemiyor"
+
+#: src/xfdesktop-file-utils.c:1270
+#, c-format
+msgid "Create Document from template \"%s\""
+msgstr "\"%s\" şablolunu kullanarak belge oluştur"
+
+#: src/xfdesktop-file-utils.c:1273 src/xfdesktop-file-utils.c:1306
+msgid "Enter the name:"
+msgstr "Adı gir:"
+
+#: src/xfdesktop-file-utils.c:1298
+msgid "New Folder"
+msgstr "Yeni Klasör"
+
+#: src/xfdesktop-file-utils.c:1304
+msgid "Create New Folder"
+msgstr "Yeni Klasör Oluştur"
+
+#: src/xfdesktop-file-utils.c:1400
 msgid "File Properties Error"
-msgstr "Dosya Seçenekleri Hatası"
+msgstr "Dosya Özellikleri Hatası"
 
-#: ../src/xfdesktop-file-utils.c:1157
+#: src/xfdesktop-file-utils.c:1401
 msgid "The file properties dialog could not be opened"
 msgstr "Dosya özellikleri penceresi açılamadı"
 
-#: ../src/xfdesktop-file-utils.c:1218
+#: src/xfdesktop-file-utils.c:1462
 msgid "The file could not be opened"
 msgstr "Dosya açılamadı"
 
-#: ../src/xfdesktop-file-utils.c:1292 ../src/xfdesktop-file-utils.c:1316
+#: src/xfdesktop-file-utils.c:1483 src/xfdesktop-file-utils.c:1593
 #, c-format
 msgid "Failed to run \"%s\""
 msgstr "\"%s\" başlatılamadı"
 
-#: ../src/xfdesktop-file-utils.c:1382
+#: src/xfdesktop-file-utils.c:1661
 msgid "The application chooser could not be opened"
 msgstr "Uygulama seçicisi açılamadı."
 
-#: ../src/xfdesktop-file-utils.c:1441 ../src/xfdesktop-file-utils.c:1456
-#: ../src/xfdesktop-file-utils.c:1519 ../src/xfdesktop-file-utils.c:1536
+#: src/xfdesktop-file-utils.c:1732 src/xfdesktop-file-utils.c:1801
 msgid "Transfer Error"
 msgstr "Taşıma Hatası"
 
-#: ../src/xfdesktop-file-utils.c:1442 ../src/xfdesktop-file-utils.c:1457
-#: ../src/xfdesktop-file-utils.c:1520 ../src/xfdesktop-file-utils.c:1537
+#: src/xfdesktop-file-utils.c:1733 src/xfdesktop-file-utils.c:1802
 msgid "The file transfer could not be performed"
 msgstr "Dosya taşıma işlemi gerçekleştirilemedi"
 
+#: src/xfdesktop-icon-view-manager.c:485
+msgid "Arrange Icons"
+msgstr "Simgeleri Düzenle"
+
+#: src/xfdesktop-icon-view-manager.c:506
+msgid ""
+"This will reorder all desktop items and place them on different screen positions.\n"
+"Are you sure?"
+msgstr "Bu, tüm masaüstü ögelerini yeniden sıralayacak ve başka ekran konumlarına yerleştirecektir.\nEmin misiniz?"
+
+#: src/xfdesktop-icon-view-manager.c:510
+msgid "Do _not ask me again"
+msgstr "Ye_niden sorma"
+
+#: src/xfdesktop-monitor-chooser-ui.glade:78
+msgid "Allow Xfce to auto-assign the best match"
+msgstr "Xfce’nin en uygun eşleşmeyi otomatik atamasına izin ver"
+
+#: src/xfdesktop-monitor-chooser-ui.glade:93
+msgid "Select from existing monitor configurations:"
+msgstr "Hazır monitör yapılandırmalarından seç:"
+
+#: src/xfdesktop-monitor-chooser-ui.glade:127
+msgid "Always auto-assign"
+msgstr "Her zaman otomatik ata"
+
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:127
+#: src/xfdesktop-notify.c:125
 msgid "Unmounting device"
 msgstr "Aygıt ayrılıyor"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:130
+#: src/xfdesktop-notify.c:128
 #, c-format
 msgid ""
 "The device \"%s\" is being unmounted by the system. Please do not remove the"
 " media or disconnect the drive"
-msgstr "\"%s\" sürücüsü sistemden ayrılıyor. Lütfen medyayı çıkartmayın veya sürücü bağlantısını kesmeyin"
+msgstr "\"%s\" sürücüsü sistemden ayrılıyor. Lütfen ortamı çıkartmayın veya sürücü bağlantısını kesmeyin"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:137 ../src/xfdesktop-notify.c:322
+#: src/xfdesktop-notify.c:132 src/xfdesktop-notify.c:229
 msgid "Writing data to device"
 msgstr "Aygıta veri yazılıyor"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:140 ../src/xfdesktop-notify.c:325
+#: src/xfdesktop-notify.c:135 src/xfdesktop-notify.c:232
 #, c-format
 msgid ""
 "There is data that needs to be written to the device \"%s\" before it can be"
 " removed. Please do not remove the media or disconnect the drive"
-msgstr "\"%s\" aygıtı çıkartılmadan önce bazı verilerin yazılması gerekiyor. Lütfen ortam aygıtını çıkarmayın veya sürücünün bağlantısını kesmeyin."
+msgstr "\"%s\" aygıtı çıkarılmadan önce yazılması gereken bazı veriler var. Lütfen ortam aygıtını çıkarmayın veya sürücünün bağlantısını kesmeyin"
 
-#: ../src/xfdesktop-notify.c:221
+#: src/xfdesktop-notify.c:199
 msgid "Unmount Finished"
 msgstr "Ayırma Tamamlandı"
 
-#: ../src/xfdesktop-notify.c:223 ../src/xfdesktop-notify.c:408
+#: src/xfdesktop-notify.c:200 src/xfdesktop-notify.c:386
 #, c-format
 msgid "The device \"%s\" has been safely removed from the system. "
 msgstr "\"%s\" aygıtı sistemden güvenle kaldırıldı."
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:313
+#: src/xfdesktop-notify.c:222
 msgid "Ejecting device"
 msgstr "Aygıt çıkartılıyor"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:316
+#: src/xfdesktop-notify.c:225
 #, c-format
 msgid "The device \"%s\" is being ejected. This may take some time"
-msgstr "\"%s\" çıkarılıyor. Bu biraz zaman alabilir."
+msgstr "\"%s\" aygıtı çıkarılıyor. Bu biraz zaman alabilir"
 
-#: ../src/xfdesktop-notify.c:406
+#: src/xfdesktop-notify.c:385
 msgid "Eject Finished"
 msgstr "Çıkartma Tamamlandı"
 
-#: ../src/xfdesktop-regular-file-icon.c:817
+#: src/xfdesktop-regular-file-icon.c:880
 #, c-format
 msgid ""
 "Name: %s\n"
 "Type: %s\n"
 "Size: %s\n"
 "Last modified: %s"
-msgstr "İsim: %s\nTür: %s\nBoyut: %s\nSon değişiklik: %s"
+msgstr "Ad: %s\nTür: %s\nBoyut: %s\nSon değişiklik: %s"
 
-#: ../src/xfdesktop-special-file-icon.c:461
+#: src/xfdesktop-special-file-icon.c:291
 msgid "Trash is empty"
 msgstr "Çöp boş"
 
-#: ../src/xfdesktop-special-file-icon.c:464
-msgid "Trash contains one item"
-msgstr "Çöpte bir öge var"
-
-#: ../src/xfdesktop-special-file-icon.c:465
+#: src/xfdesktop-special-file-icon.c:294
 #, c-format
-msgid "Trash contains %d items"
-msgstr "Çöpte %d öge var"
+msgid "Trash contains %d item"
+msgid_plural "Trash contains %d items"
+msgstr[0] "Çöp kutusunda %döğe var"
+msgstr[1] "Çöp kutusunda %d öğe var"
 
-#: ../src/xfdesktop-special-file-icon.c:494
+#: src/xfdesktop-special-file-icon.c:323
 #, c-format
 msgid ""
 "%s\n"
@@ -1108,54 +1396,86 @@ msgid ""
 "Last modified: %s"
 msgstr "%s\nBoyut: %s\nSon değiştirme: %s"
 
-#: ../src/xfdesktop-special-file-icon.c:561
-msgid "_Empty Trash"
-msgstr "Çöpü _Boşalt"
+#: src/xfdesktop-volume-icon.c:324
+msgid "(not mounted)"
+msgstr "(bağlı değil)"
 
-#: ../src/xfdesktop-volume-icon.c:480
+#: src/xfdesktop-volume-icon.c:325 src/xfdesktop-volume-icon.c:326
+msgid "(unknown)"
+msgstr "(bilinmiyor)"
+
+#: src/xfdesktop-volume-icon.c:330
 #, c-format
 msgid ""
-"Removable Volume\n"
-"Mounted in \"%s\"\n"
-"%s left (%s total)"
-msgstr "Çıkartılabilir Aygıt\nBağlama Noktası: \"%s\"\nBoş Alan: %s (Toplam Alan: %s)"
+"Name: %s\n"
+"Type: %s\n"
+"Mounted at: %s\n"
+"Size: %s\n"
+"Free Space: %s"
+msgstr "Ad: %s\nTür: %s\nBağlanma noktası: %s\nBoyut: %s\nBoş Alan: %s"
 
-#: ../src/xfdesktop-volume-icon.c:487
-msgid ""
-"Removable Volume\n"
-"Not mounted yet"
-msgstr "Çıkartılabilir Aygıt\nBağlı değil"
+#: src/xfdesktop-volume-icon.c:332
+msgid "Removable Volume"
+msgstr "Çıkartılabilir Birim"
 
-#: ../src/xfdesktop-volume-icon.c:516 ../src/xfdesktop-volume-icon.c:562
+#: src/xfdesktop-volume-icon.c:379 src/xfdesktop-volume-icon.c:426
 #, c-format
 msgid "Failed to eject \"%s\""
 msgstr "\"%s\" çıkartılamadı"
 
-#: ../src/xfdesktop-volume-icon.c:521 ../src/xfdesktop-volume-icon.c:567
+#: src/xfdesktop-volume-icon.c:383 src/xfdesktop-volume-icon.c:431
 msgid "Eject Failed"
 msgstr "Çıkartma Başarısız"
 
-#: ../src/xfdesktop-volume-icon.c:600
+#: src/xfdesktop-volume-icon.c:510
 #, c-format
 msgid "Failed to mount \"%s\""
 msgstr "\"%s\" bağlanamadı"
 
-#: ../src/xfdesktop-volume-icon.c:603
+#: src/xfdesktop-volume-icon.c:513
 msgid "Mount Failed"
 msgstr "Bağlama Başarısız"
 
-#: ../src/xfdesktop-volume-icon.c:825
-msgid "E_ject Volume"
-msgstr "Diski _Çıkar"
+#: src/xfdesktop-volume-icon.c:770
+msgid "Safely _Remove Volume"
+msgstr "Birimi Güvenli _Kaldır"
 
-#: ../src/xfdesktop-volume-icon.c:832
+#: src/xfdesktop-volume-icon.c:773
+msgid "_Disconnect Volume"
+msgstr "Birim Bağlantısını _Kes"
+
+#: src/xfdesktop-volume-icon.c:776
+msgid "Stop the _Multi-Disk Drive"
+msgstr "_Çoklu Disk Sürücüyü Durdur"
+
+#: src/xfdesktop-volume-icon.c:779
+msgid "_Lock Volume"
+msgstr "Birimi _Kilitle"
+
+#: src/xfdesktop-volume-icon.c:782
+msgid "_Eject Volume"
+msgstr "Birimi _Çıkar"
+
+#: src/xfdesktop-volume-icon.c:791
 msgid "_Unmount Volume"
 msgstr "_Birimi Ayır"
 
-#: ../src/xfdesktop-volume-icon.c:839
+#: src/xfdesktop-volume-icon.c:798
 msgid "_Mount Volume"
-msgstr "Birim _Bağla"
+msgstr "Birimi _Bağla"
 
-#: ../src/xfdesktop-window-icon.c:193
-msgid "_Window Actions"
-msgstr "_Pencere Eylemleri"
+#: src/xfdesktop-window-icon-manager.c:293
+msgid "_Run Program..."
+msgstr "Çalıştır..."
+
+#: src/xfdesktop.desktop.in:4
+msgid "Xfce Desktop Manager"
+msgstr "Xfce Masaüstü Yöneticisi"
+
+#: src/xfdesktop.desktop.in:5
+msgid "Displays desktop background, menu, and icons"
+msgstr "Masaüstü arkaplan, menü ve simgeyi gösterir"
+
+#: src/xfdesktop.desktop.in:12
+msgid "desktop;background;wallpaper;xfce;"
+msgstr "masaüstü;arka plan;duvar kağıdı;xfce"
