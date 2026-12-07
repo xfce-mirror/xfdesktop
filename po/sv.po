@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfdesktop\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-10-10 01:03+0200\n"
+"POT-Creation-Date: 2026-12-07 01:02+0100\n"
 "PO-Revision-Date: 2013-07-02 20:50+0000\n"
 "Last-Translator: Luna Jernberg <droidbittin@gmail.com>, 2024-2026\n"
 "Language-Team: Swedish (http://app.transifex.com/xfce/xfdesktop/language/sv/)\n"
@@ -79,13 +79,13 @@ msgid "Create _Folder"
 msgstr "Skapa _mapp"
 
 #: common/xfdesktop-keyboard-shortcuts.c:104
-#: src/xfdesktop-file-icon-manager.c:1940
+#: src/xfdesktop-file-icon-manager.c:1980
 msgid "Create _Document"
 msgstr "Skapa _dokument"
 
 #: common/xfdesktop-keyboard-shortcuts.c:105
-#: src/xfdesktop-file-icon-manager.c:1998
-#: src/xfdesktop-special-file-icon.c:373 src/xfdesktop-volume-icon.c:750
+#: src/xfdesktop-file-icon-manager.c:2038
+#: src/xfdesktop-special-file-icon.c:372 src/xfdesktop-volume-icon.c:746
 msgid "_Open"
 msgstr "_Öppna"
 
@@ -110,17 +110,17 @@ msgid "_Rename"
 msgstr "_Byt namn"
 
 #: common/xfdesktop-keyboard-shortcuts.c:111
-#: src/xfdesktop-file-icon-manager.c:2144
+#: src/xfdesktop-file-icon-manager.c:2184
 msgid "Cu_t"
 msgstr "Klipp u_t"
 
 #: common/xfdesktop-keyboard-shortcuts.c:113
-#: src/xfdesktop-file-icon-manager.c:2152
+#: src/xfdesktop-file-icon-manager.c:2192
 msgid "_Copy"
 msgstr "_Kopiera"
 
 #: common/xfdesktop-keyboard-shortcuts.c:115
-#: src/xfdesktop-file-icon-manager.c:2131
+#: src/xfdesktop-file-icon-manager.c:2171
 msgid "_Paste"
 msgstr "Klistra _in"
 
@@ -129,17 +129,17 @@ msgid "Paste _Into Folder"
 msgstr "Klistra _in i mapp"
 
 #: common/xfdesktop-keyboard-shortcuts.c:118
-#: src/xfdesktop-file-icon-manager.c:2175
+#: src/xfdesktop-file-icon-manager.c:2215
 msgid "Mo_ve to Trash"
 msgstr "Fl_ytta till papperskorg"
 
 #: common/xfdesktop-keyboard-shortcuts.c:121
-#: src/xfdesktop-special-file-icon.c:389
+#: src/xfdesktop-special-file-icon.c:388
 msgid "_Empty Trash"
 msgstr "_Töm papperskorgen"
 
 #: common/xfdesktop-keyboard-shortcuts.c:122
-#: src/xfdesktop-file-icon-manager.c:2184
+#: src/xfdesktop-file-icon-manager.c:2224
 msgid "_Delete"
 msgstr "_Ta bort"
 
@@ -172,11 +172,11 @@ msgstr "Aktivera felrättningsmeddelanden"
 msgid "Type '%s --help' for usage."
 msgstr "Ange \"%s --help\" för användningsinformation."
 
-#: settings/main.c:122 src/xfdesktop-application.c:1275
+#: settings/main.c:122 src/xfdesktop-application.c:1270
 msgid "The Xfce development team. All rights reserved."
 msgstr "The Xfce development team. Alla rättigheter reserverade."
 
-#: settings/main.c:123 src/xfdesktop-application.c:1276
+#: settings/main.c:123 src/xfdesktop-application.c:1271
 #, c-format
 msgid "Please report bugs to <%s>."
 msgstr "Rapportera fel till <%s>."
@@ -193,7 +193,7 @@ msgstr "Det gick inte att kontakta inställningsservern"
 msgid "Quit"
 msgstr "Avsluta"
 
-#: settings/xfdesktop-background-settings.c:245
+#: settings/xfdesktop-background-settings.c:246
 msgid "Choose the folder to select wallpapers from."
 msgstr "Välj mapp att välja bakgrunder från."
 
@@ -205,82 +205,75 @@ msgid ""
 "Size: %s"
 msgstr "<b>%s</b>\nTyp: %s\nStorlek: %s"
 
-#: settings/xfdesktop-background-settings.c:550
-#: settings/xfdesktop-background-settings.c:630
+#: settings/xfdesktop-background-settings.c:547
+#: settings/xfdesktop-background-settings.c:627
 #, c-format
 msgid "Unable to load images from folder \"%s\""
 msgstr "Misslyckades med att ladda bilder från mapp \"%s\""
 
-#: settings/xfdesktop-background-settings.c:733
+#. Multi-monitor single workspace
+#. Single monitor and per workspace wallpaper
+#: settings/xfdesktop-background-settings.c:729
+#: settings/xfdesktop-background-settings.c:760
 #, c-format
-msgid "Wallpaper for Monitor %d (%s)"
-msgstr "Bakgrundsbild för monitor %d (%s)"
+msgid "Wallpaper for %s"
+msgstr "Bakgrundsbild för %s"
 
-#: settings/xfdesktop-background-settings.c:737
-#, c-format
-msgid "Wallpaper for Monitor %d"
-msgstr "Bakgrundsbild för monitor %d"
-
-#: settings/xfdesktop-background-settings.c:743
+#: settings/xfdesktop-background-settings.c:734
 msgid "Move this dialog to the display you want to edit the settings for."
 msgstr "Flytta denna dialogruta till skärmen som du vill ändra inställningar för."
 
-#: settings/xfdesktop-background-settings.c:748
+#. Multi-monitor per workspace wallpaper
+#: settings/xfdesktop-background-settings.c:738
 #, c-format
-msgid "Wallpaper for %s on Monitor %d (%s)"
-msgstr "Bakgrundsbild för %s på monitor %d (%s)"
+msgid "Wallpaper for %s on %s"
+msgstr ""
 
-#: settings/xfdesktop-background-settings.c:753
-#, c-format
-msgid "Wallpaper for %s on Monitor %d"
-msgstr "Bakgrundsbild för %s på monitor %d"
-
-#: settings/xfdesktop-background-settings.c:761
+#: settings/xfdesktop-background-settings.c:745
 msgid ""
 "Move this dialog to the display and workspace you want to edit the settings "
 "for."
 msgstr "Flytta denna dialogruta till den skärm och skrivbord som du vill ändra inställningar för."
 
 #. Single monitor and single workspace
-#: settings/xfdesktop-background-settings.c:770
+#: settings/xfdesktop-background-settings.c:754
 msgid "Wallpaper for my desktop"
 msgstr "Bakgrundsbild för mitt skrivbord"
 
-#. Single monitor and per workspace wallpaper
-#: settings/xfdesktop-background-settings.c:776
-#, c-format
-msgid "Wallpaper for %s"
-msgstr "Bakgrundsbild för %s"
-
-#: settings/xfdesktop-background-settings.c:781
+#: settings/xfdesktop-background-settings.c:765
 msgid "Move this dialog to the workspace you want to edit the settings for."
 msgstr "Flytta den här dialogrutan till det skrivbord du vill ändra inställningarna för."
 
-#: settings/xfdesktop-background-settings.c:1095
+#: settings/xfdesktop-background-settings.c:1069
 msgid "Image selection is unavailable while the image style is set to None."
 msgstr "Bildval är inte tillgängligt när bildstil är satt till Ingen."
 
-#: settings/xfdesktop-background-settings.c:2021
+#: settings/xfdesktop-background-settings.c:1514
+#, c-format
+msgid "Monitor %d"
+msgstr "Monitor %d"
+
+#: settings/xfdesktop-background-settings.c:2005
 msgid "Image files"
 msgstr "Bildfiler"
 
 #. Change the title of the file chooser dialog
-#: settings/xfdesktop-background-settings.c:2029
+#: settings/xfdesktop-background-settings.c:2013
 msgid "Select a Directory"
 msgstr "Välj en katalog"
 
 #: settings/xfdesktop-file-icon-settings.c:90
-#: src/xfdesktop-special-file-icon.c:270 src/xfdesktop-special-file-icon.c:308
+#: src/xfdesktop-special-file-icon.c:269 src/xfdesktop-special-file-icon.c:307
 msgid "Home"
 msgstr "Hem"
 
 #: settings/xfdesktop-file-icon-settings.c:92
-#: src/xfdesktop-special-file-icon.c:272 src/xfdesktop-special-file-icon.c:306
+#: src/xfdesktop-special-file-icon.c:271 src/xfdesktop-special-file-icon.c:305
 msgid "File System"
 msgstr "Filsystem"
 
 #: settings/xfdesktop-file-icon-settings.c:94
-#: src/xfdesktop-special-file-icon.c:274
+#: src/xfdesktop-special-file-icon.c:273
 msgid "Trash"
 msgstr "Papperskorg"
 
@@ -306,49 +299,49 @@ msgstr "Andra enheter"
 
 #. TRANSLATORS: Please split the message in half with '\n' so the dialog will
 #. not be too wide.
-#: settings/xfdesktop-icon-settings.c:86
+#: settings/xfdesktop-icon-settings.c:84
 msgid ""
 "Would you like to arrange all existing\n"
 "icons according to the selected orientation?"
 msgstr "Skulle du vilja ordna alla befintliga\nikoner enligt den valda orienteringen?"
 
-#: settings/xfdesktop-icon-settings.c:90
+#: settings/xfdesktop-icon-settings.c:88
 msgid "Arrange icons"
 msgstr "Ordna ikoner"
 
 #. printf is to be translator-friendly
-#: settings/xfdesktop-icon-settings.c:94 src/xfdesktop-file-icon-manager.c:814
-#: src/xfdesktop-file-icon-manager.c:1375
+#: settings/xfdesktop-icon-settings.c:92 src/xfdesktop-file-icon-manager.c:822
+#: src/xfdesktop-file-icon-manager.c:1382
 #, c-format
 msgid "Unable to launch \"%s\":"
 msgstr "Det gick inte att starta \"%s\":"
 
-#: settings/xfdesktop-icon-settings.c:95 src/xfdesktop-file-icon-manager.c:816
-#: src/xfdesktop-file-icon-manager.c:1060
-#: src/xfdesktop-file-icon-manager.c:1108
-#: src/xfdesktop-file-icon-manager.c:1377 src/xfdesktop-file-utils.c:579
-#: src/xfdesktop-file-utils.c:1462 src/xfdesktop-file-utils.c:1487
-#: src/xfdesktop-file-utils.c:1597 src/xfdesktop-file-utils.c:1661
+#: settings/xfdesktop-icon-settings.c:93 src/xfdesktop-file-icon-manager.c:824
+#: src/xfdesktop-file-icon-manager.c:1067
+#: src/xfdesktop-file-icon-manager.c:1115
+#: src/xfdesktop-file-icon-manager.c:1384 src/xfdesktop-file-utils.c:578
+#: src/xfdesktop-file-utils.c:1461 src/xfdesktop-file-utils.c:1486
+#: src/xfdesktop-file-utils.c:1596 src/xfdesktop-file-utils.c:1660
 msgid "Launch Error"
 msgstr "Startfel"
 
-#: settings/xfdesktop-icon-settings.c:97
+#: settings/xfdesktop-icon-settings.c:95
 #: settings/xfdesktop-settings-ui.glade:198
-#: src/xfdesktop-file-icon-manager.c:752 src/xfdesktop-file-icon-manager.c:818
-#: src/xfdesktop-file-icon-manager.c:1064
-#: src/xfdesktop-file-icon-manager.c:1112
-#: src/xfdesktop-file-icon-manager.c:1379
-#: src/xfdesktop-file-icon-manager.c:3844 src/xfdesktop-file-utils.c:582
-#: src/xfdesktop-file-utils.c:699 src/xfdesktop-file-utils.c:754
-#: src/xfdesktop-file-utils.c:818 src/xfdesktop-file-utils.c:879
-#: src/xfdesktop-file-utils.c:940 src/xfdesktop-file-utils.c:988
-#: src/xfdesktop-file-utils.c:1007 src/xfdesktop-file-utils.c:1121
-#: src/xfdesktop-file-utils.c:1217 src/xfdesktop-file-utils.c:1405
-#: src/xfdesktop-file-utils.c:1466 src/xfdesktop-file-utils.c:1489
-#: src/xfdesktop-file-utils.c:1601 src/xfdesktop-file-utils.c:1665
-#: src/xfdesktop-file-utils.c:1736 src/xfdesktop-file-utils.c:1806
-#: src/xfdesktop-volume-icon.c:389 src/xfdesktop-volume-icon.c:437
-#: src/xfdesktop-volume-icon.c:519
+#: src/xfdesktop-file-icon-manager.c:760 src/xfdesktop-file-icon-manager.c:826
+#: src/xfdesktop-file-icon-manager.c:1071
+#: src/xfdesktop-file-icon-manager.c:1119
+#: src/xfdesktop-file-icon-manager.c:1386
+#: src/xfdesktop-file-icon-manager.c:3986 src/xfdesktop-file-utils.c:581
+#: src/xfdesktop-file-utils.c:698 src/xfdesktop-file-utils.c:753
+#: src/xfdesktop-file-utils.c:817 src/xfdesktop-file-utils.c:878
+#: src/xfdesktop-file-utils.c:939 src/xfdesktop-file-utils.c:987
+#: src/xfdesktop-file-utils.c:1006 src/xfdesktop-file-utils.c:1120
+#: src/xfdesktop-file-utils.c:1216 src/xfdesktop-file-utils.c:1404
+#: src/xfdesktop-file-utils.c:1465 src/xfdesktop-file-utils.c:1488
+#: src/xfdesktop-file-utils.c:1600 src/xfdesktop-file-utils.c:1664
+#: src/xfdesktop-file-utils.c:1735 src/xfdesktop-file-utils.c:1805
+#: src/xfdesktop-volume-icon.c:385 src/xfdesktop-volume-icon.c:433
+#: src/xfdesktop-volume-icon.c:515
 msgid "_Close"
 msgstr "_Stäng"
 
@@ -853,15 +846,15 @@ msgstr "skrivbord;bakgrund;bakgrundsbild;inställningar;xfce;"
 msgid "_Applications"
 msgstr "_Program"
 
-#: src/windowlist.c:79
+#: src/windowlist.c:78
 msgid "Window List"
 msgstr "Fönsterlista"
 
-#: src/xfce-desktop.c:1279
+#: src/xfce-desktop.c:1276
 msgid "The \"gtk\" plugin for gstreamer required for video playback was not found"
 msgstr "Pluginet \"gtk\" för gstreamer som krävs för videouppspelning hittades inte"
 
-#: src/xfce-desktop.c:1343
+#: src/xfce-desktop.c:1340
 msgid "Unable to create gstreamer video player"
 msgstr "Misslyckades med att skapa gstreamer videospelare"
 
@@ -901,220 +894,220 @@ msgstr "Vänta inte på att en fönsterhanterare skall starta"
 msgid "Cause xfdesktop to quit"
 msgstr "Gör så att xfdesktop avslutas"
 
-#: src/xfdesktop-application.c:1268
+#: src/xfdesktop-application.c:1263
 #, c-format
 msgid "This is %s version %s, running on Xfce %s.\n"
 msgstr "Detta är %s version %s, som körs i Xfce %s.\n"
 
-#: src/xfdesktop-application.c:1270
+#: src/xfdesktop-application.c:1265
 #, c-format
 msgid "Built with GTK+ %d.%d.%d, linked with GTK+ %d.%d.%d."
 msgstr "Byggt med GTK+ %d.%d.%d, länkat med GTK+ %d.%d,%d"
 
-#: src/xfdesktop-application.c:1278
+#: src/xfdesktop-application.c:1273
 msgid "Build options:\n"
 msgstr "Kompileringsflaggor:\n"
 
-#: src/xfdesktop-application.c:1279
+#: src/xfdesktop-application.c:1274
 #, c-format
 msgid "    Desktop Menu:        %s\n"
 msgstr "Skrivbordsmeny: %s\n"
 
-#: src/xfdesktop-application.c:1281 src/xfdesktop-application.c:1288
-#: src/xfdesktop-application.c:1295
+#: src/xfdesktop-application.c:1276 src/xfdesktop-application.c:1283
+#: src/xfdesktop-application.c:1290
 msgid "enabled"
 msgstr "aktiverad"
 
-#: src/xfdesktop-application.c:1283 src/xfdesktop-application.c:1290
-#: src/xfdesktop-application.c:1297
+#: src/xfdesktop-application.c:1278 src/xfdesktop-application.c:1285
+#: src/xfdesktop-application.c:1292
 msgid "disabled"
 msgstr "inaktiverad"
 
-#: src/xfdesktop-application.c:1286
+#: src/xfdesktop-application.c:1281
 #, c-format
 msgid "    Desktop Icons:       %s\n"
 msgstr "Skrivbordsikoner: %s\n"
 
-#: src/xfdesktop-application.c:1293
+#: src/xfdesktop-application.c:1288
 #, c-format
 msgid "    Desktop File Icons:  %s\n"
 msgstr "Skrivbordsikoner för filer: %s\n"
 
-#: src/xfdesktop-application.c:1360
+#: src/xfdesktop-application.c:1355
 #, c-format
 msgid "%s is already running"
 msgstr "%skörs redan"
 
-#: src/xfdesktop-file-icon-manager.c:749 src/xfdesktop-file-utils.c:750
-#: src/xfdesktop-file-utils.c:814
+#: src/xfdesktop-file-icon-manager.c:757 src/xfdesktop-file-utils.c:749
+#: src/xfdesktop-file-utils.c:813
 msgid "Rename Error"
 msgstr "Fel vid namnbyte"
 
-#: src/xfdesktop-file-icon-manager.c:750 src/xfdesktop-file-utils.c:815
+#: src/xfdesktop-file-icon-manager.c:758 src/xfdesktop-file-utils.c:814
 msgid "The files could not be renamed"
 msgstr "Filerna kunde inte döpas om"
 
-#: src/xfdesktop-file-icon-manager.c:751
+#: src/xfdesktop-file-icon-manager.c:759
 msgid "None of the icons selected support being renamed."
 msgstr "Ingen av de markerade ikonerna stödjer namnbyte"
 
-#: src/xfdesktop-file-icon-manager.c:1009
+#: src/xfdesktop-file-icon-manager.c:1017
 #, c-format
 msgid "_Open With \"%s\""
 msgstr "_Öppna med \"%s\""
 
-#: src/xfdesktop-file-icon-manager.c:1012
+#: src/xfdesktop-file-icon-manager.c:1020
 #, c-format
 msgid "Open With \"%s\""
 msgstr "Öppna med \"%s\""
 
-#: src/xfdesktop-file-icon-manager.c:1062
-#: src/xfdesktop-file-icon-manager.c:1110
+#: src/xfdesktop-file-icon-manager.c:1069
+#: src/xfdesktop-file-icon-manager.c:1117
 msgid ""
 "Unable to launch \"xfce-desktop-item-edit\", which is required to create and"
 " edit launchers and links on the desktop."
 msgstr "Det går inte att starta \"xfce-desktop-item-edit\", som krävs för att skapa och redigera programstartare och länkar på skrivbordet."
 
-#: src/xfdesktop-file-icon-manager.c:1628
+#: src/xfdesktop-file-icon-manager.c:1655
 msgid "Choose Monitor Configuration"
 msgstr "Välj skärmkonfiguration"
 
-#: src/xfdesktop-file-icon-manager.c:1631
+#: src/xfdesktop-file-icon-manager.c:1658
 #, c-format
 msgid ""
 "Would you like to assign an existing desktop icon layout to monitor "
 "<b>%s</b>?"
 msgstr "Vill du tilldela en befintlig skrivbordsikonlayout till skärm <b>%s</b>?"
 
-#: src/xfdesktop-file-icon-manager.c:1639
+#: src/xfdesktop-file-icon-manager.c:1666
 msgid "Monitors"
 msgstr "Skärmar"
 
-#: src/xfdesktop-file-icon-manager.c:1900
+#: src/xfdesktop-file-icon-manager.c:1940
 msgid "_Open all"
 msgstr "_Öppna alla"
 
-#: src/xfdesktop-file-icon-manager.c:1912
+#: src/xfdesktop-file-icon-manager.c:1952
 msgid "Create _Launcher..."
 msgstr "Skapa _programstartare..."
 
-#: src/xfdesktop-file-icon-manager.c:1922
+#: src/xfdesktop-file-icon-manager.c:1962
 msgid "Create _URL Link..."
 msgstr "Skapa _URL-länk..."
 
-#: src/xfdesktop-file-icon-manager.c:1932
+#: src/xfdesktop-file-icon-manager.c:1972
 msgid "Create _Folder..."
 msgstr "Skapa _mapp..."
 
-#: src/xfdesktop-file-icon-manager.c:1971
+#: src/xfdesktop-file-icon-manager.c:2011
 msgid "No templates installed"
 msgstr "Inga mallar installerade"
 
-#: src/xfdesktop-file-icon-manager.c:1989
+#: src/xfdesktop-file-icon-manager.c:2029
 msgid "_Empty File"
 msgstr "_Tom fil"
 
-#: src/xfdesktop-file-icon-manager.c:1998
+#: src/xfdesktop-file-icon-manager.c:2038
 msgid "_Open All"
 msgstr "_Öppna alla"
 
-#: src/xfdesktop-file-icon-manager.c:2011
+#: src/xfdesktop-file-icon-manager.c:2051
 msgid "_Execute"
 msgstr "_Kör"
 
-#: src/xfdesktop-file-icon-manager.c:2024
+#: src/xfdesktop-file-icon-manager.c:2064
 msgid "Edit _Launcher"
 msgstr "Redigera _programstartare"
 
-#: src/xfdesktop-file-icon-manager.c:2072
+#: src/xfdesktop-file-icon-manager.c:2112
 msgid "Ope_n With"
 msgstr "Öpp_na med"
 
-#: src/xfdesktop-file-icon-manager.c:2100
-#: src/xfdesktop-file-icon-manager.c:2117
+#: src/xfdesktop-file-icon-manager.c:2140
+#: src/xfdesktop-file-icon-manager.c:2157
 msgid "Ope_n With Other Application..."
 msgstr "Öppn_a med annat program..."
 
-#: src/xfdesktop-file-icon-manager.c:2108
+#: src/xfdesktop-file-icon-manager.c:2148
 msgid "Set Defa_ult Application..."
 msgstr "Ställ in stand_ard program..."
 
-#: src/xfdesktop-file-icon-manager.c:2164
+#: src/xfdesktop-file-icon-manager.c:2204
 msgid "Paste Into Folder"
 msgstr "Klistra in i mapp"
 
-#: src/xfdesktop-file-icon-manager.c:2195
+#: src/xfdesktop-file-icon-manager.c:2235
 msgid "_Rename..."
 msgstr "_Byt namn..."
 
-#: src/xfdesktop-file-icon-manager.c:2246
+#: src/xfdesktop-file-icon-manager.c:2286
 msgid "_Open in New Window"
 msgstr "_Öppna i nytt fönster"
 
-#: src/xfdesktop-file-icon-manager.c:2253
+#: src/xfdesktop-file-icon-manager.c:2293
 #: src/xfdesktop-window-icon-manager.c:305
 msgid "Arrange Desktop _Icons"
 msgstr "Ordna skrivbordsikoner"
 
-#: src/xfdesktop-file-icon-manager.c:2268
+#: src/xfdesktop-file-icon-manager.c:2308
 #: src/xfdesktop-window-icon-manager.c:319
 msgid "_Next Background"
 msgstr "_Nästa bakgrund"
 
-#: src/xfdesktop-file-icon-manager.c:2278
+#: src/xfdesktop-file-icon-manager.c:2318
 #: src/xfdesktop-window-icon-manager.c:332
 msgid "Desktop _Settings..."
 msgstr "S_krivbordsinställningar..."
 
-#: src/xfdesktop-file-icon-manager.c:2285 src/xfdesktop-volume-icon.c:812
+#: src/xfdesktop-file-icon-manager.c:2325 src/xfdesktop-volume-icon.c:808
 msgid "_Properties..."
 msgstr "_Egenskaper..."
 
-#: src/xfdesktop-file-icon-manager.c:3282
+#: src/xfdesktop-file-icon-manager.c:3387
 #, c-format
 msgid "Failed to save dropped file to '%s'"
 msgstr "misslyckades att spara den tappade filen till '%s'"
 
-#: src/xfdesktop-file-icon-manager.c:3284
+#: src/xfdesktop-file-icon-manager.c:3389
 msgid "Drop Failure"
 msgstr "Misslyckat släpp"
 
-#: src/xfdesktop-file-icon-manager.c:3288
+#: src/xfdesktop-file-icon-manager.c:3393
 #: src/xfdesktop-icon-view-manager.c:489
 msgid "_OK"
 msgstr "_OK"
 
-#: src/xfdesktop-file-icon-manager.c:3693
+#: src/xfdesktop-file-icon-manager.c:3835
 msgid "Copy _Here"
 msgstr "Kopiera _hit"
 
-#: src/xfdesktop-file-icon-manager.c:3694
+#: src/xfdesktop-file-icon-manager.c:3836
 msgid "_Move Here"
 msgstr "_Flytta hit"
 
-#: src/xfdesktop-file-icon-manager.c:3695
+#: src/xfdesktop-file-icon-manager.c:3837
 msgid "_Link Here"
 msgstr "_Länka hit"
 
-#: src/xfdesktop-file-icon-manager.c:3720 src/xfdesktop-file-utils.c:1149
+#: src/xfdesktop-file-icon-manager.c:3862 src/xfdesktop-file-utils.c:1148
 #: src/xfdesktop-icon-view-manager.c:488
 msgid "_Cancel"
 msgstr "_Avbryt"
 
-#: src/xfdesktop-file-icon-manager.c:3817
+#: src/xfdesktop-file-icon-manager.c:3959
 #, c-format
 msgid "Could not create the desktop folder \"%s\""
 msgstr "Det gick inte att skapa skrivbordsmappen \"%s\""
 
-#: src/xfdesktop-file-icon-manager.c:3825
+#: src/xfdesktop-file-icon-manager.c:3967
 msgid "Failed to load the desktop folder"
 msgstr "Misslyckades med att läsa in skrivbordskatalogen"
 
-#: src/xfdesktop-file-icon-manager.c:3834
+#: src/xfdesktop-file-icon-manager.c:3976
 msgid "A desktop file icon error occurred"
 msgstr "Ett skrivbordsfil ikon fel inträffade"
 
-#: src/xfdesktop-file-icon-manager.c:3838
+#: src/xfdesktop-file-icon-manager.c:3980
 msgid "Desktop Folder Error"
 msgstr "Skrivbordsfel"
 
@@ -1148,7 +1141,7 @@ msgid "%x at %X"
 msgstr "%x kl %X"
 
 #. the file_time is invalid
-#: src/xfdesktop-file-utils.c:200 src/xfdesktop-file-utils.c:1731
+#: src/xfdesktop-file-utils.c:200 src/xfdesktop-file-utils.c:1730
 msgid "Unknown"
 msgstr "Okänd"
 
@@ -1157,136 +1150,136 @@ msgstr "Okänd"
 msgid "%.*s %u%s"
 msgstr "%.*s %u%s"
 
-#: src/xfdesktop-file-utils.c:580
+#: src/xfdesktop-file-utils.c:579
 msgid "The folder could not be opened"
 msgstr "Mappen gick inte att öppna"
 
-#: src/xfdesktop-file-utils.c:696
+#: src/xfdesktop-file-utils.c:695
 msgid "Error"
 msgstr "Fel"
 
-#: src/xfdesktop-file-utils.c:697
+#: src/xfdesktop-file-utils.c:696
 msgid "The requested operation could not be completed"
 msgstr "Den begärda operationen kunde inte slutföras"
 
-#: src/xfdesktop-file-utils.c:751
+#: src/xfdesktop-file-utils.c:750
 msgid "The file could not be renamed"
 msgstr "Filen kunde inte döpas om"
 
-#: src/xfdesktop-file-utils.c:752 src/xfdesktop-file-utils.c:816
-#: src/xfdesktop-file-utils.c:877 src/xfdesktop-file-utils.c:1403
-#: src/xfdesktop-file-utils.c:1464 src/xfdesktop-file-utils.c:1599
-#: src/xfdesktop-file-utils.c:1663 src/xfdesktop-file-utils.c:1804
+#: src/xfdesktop-file-utils.c:751 src/xfdesktop-file-utils.c:815
+#: src/xfdesktop-file-utils.c:876 src/xfdesktop-file-utils.c:1402
+#: src/xfdesktop-file-utils.c:1463 src/xfdesktop-file-utils.c:1598
+#: src/xfdesktop-file-utils.c:1662 src/xfdesktop-file-utils.c:1803
 msgid ""
 "This feature requires a file manager service to be present (such as the one "
 "supplied by Thunar)."
 msgstr "Den här funktionen kräver att en filhanterartjänst körs (som till exempel den som tillhandahålls av Thunar)."
 
-#: src/xfdesktop-file-utils.c:875
+#: src/xfdesktop-file-utils.c:874
 msgid "Delete Error"
 msgstr "Fel vid borttagning"
 
-#: src/xfdesktop-file-utils.c:876
+#: src/xfdesktop-file-utils.c:875
 msgid "The selected files could not be deleted"
 msgstr "De markerade filerna kunde inte tas bort"
 
-#: src/xfdesktop-file-utils.c:936 src/xfdesktop-file-utils.c:984
+#: src/xfdesktop-file-utils.c:935 src/xfdesktop-file-utils.c:983
 msgid "Trash Error"
 msgstr "Papperskorgsfel"
 
-#: src/xfdesktop-file-utils.c:937
+#: src/xfdesktop-file-utils.c:936
 msgid "The selected files could not be moved to the trash"
 msgstr "De markerade filerna kunde inte flyttas till papperskorgen"
 
-#: src/xfdesktop-file-utils.c:938 src/xfdesktop-file-utils.c:986
+#: src/xfdesktop-file-utils.c:937 src/xfdesktop-file-utils.c:985
 msgid ""
 "This feature requires a trash service to be present (such as the one "
 "supplied by Thunar)."
 msgstr "Den här funktionen kräver att att en papperskorgstjänst körs (som till exempel den som tillhandahålls av Thunar)."
 
-#: src/xfdesktop-file-utils.c:985
+#: src/xfdesktop-file-utils.c:984
 msgid "Could not empty the trash"
 msgstr "Det gick inte att tömma papperskorgen"
 
-#: src/xfdesktop-file-utils.c:995
+#: src/xfdesktop-file-utils.c:994
 #, c-format
 msgid "Unable to create new file \"%1$s\" from template file \"%2$s\": %3$s"
 msgstr "Misslyckades med att skapa ny fil \"%1$s\" från mallfil \"%2$s\": %3$s"
 
-#: src/xfdesktop-file-utils.c:1001 src/xfdesktop-file-utils.c:1115
-#: src/xfdesktop-file-utils.c:1211
+#: src/xfdesktop-file-utils.c:1000 src/xfdesktop-file-utils.c:1114
+#: src/xfdesktop-file-utils.c:1210
 msgid "Create File Error"
 msgstr "Fel vid borttagning av fil"
 
-#: src/xfdesktop-file-utils.c:1003 src/xfdesktop-file-utils.c:1277
+#: src/xfdesktop-file-utils.c:1002 src/xfdesktop-file-utils.c:1276
 msgid "Could not create a new file"
 msgstr "Det gick inte att skapa en ny fil"
 
-#: src/xfdesktop-file-utils.c:1016
+#: src/xfdesktop-file-utils.c:1015
 msgid "New Empty File"
 msgstr "Ny tom fil"
 
-#: src/xfdesktop-file-utils.c:1111
+#: src/xfdesktop-file-utils.c:1110
 #, c-format
 msgid "Unable to create new folder \"%1$s\": %2$s"
 msgstr "Misslyckades med att skapa ny mapp \"%1$s\": %2$s"
 
-#: src/xfdesktop-file-utils.c:1117 src/xfdesktop-file-utils.c:1310
+#: src/xfdesktop-file-utils.c:1116 src/xfdesktop-file-utils.c:1309
 msgid "Could not create a new folder"
 msgstr "Kunde inte skapa en ny mapp"
 
-#: src/xfdesktop-file-utils.c:1151
+#: src/xfdesktop-file-utils.c:1150
 msgid "C_reate"
 msgstr "S_kapa"
 
-#: src/xfdesktop-file-utils.c:1209
+#: src/xfdesktop-file-utils.c:1208
 #, c-format
 msgid "Cannot convert filename \"%s\" to the local encoding"
 msgstr "Kan inte konvertera filnamnet \"%s\" till lokal teckenkodning"
 
-#: src/xfdesktop-file-utils.c:1271
+#: src/xfdesktop-file-utils.c:1270
 #, c-format
 msgid "Create Document from template \"%s\""
 msgstr "Skapa dokument från mallen \"%s\""
 
-#: src/xfdesktop-file-utils.c:1274 src/xfdesktop-file-utils.c:1307
+#: src/xfdesktop-file-utils.c:1273 src/xfdesktop-file-utils.c:1306
 msgid "Enter the name:"
 msgstr "Fyll i namnet:"
 
-#: src/xfdesktop-file-utils.c:1299
+#: src/xfdesktop-file-utils.c:1298
 msgid "New Folder"
 msgstr "Ny mapp"
 
-#: src/xfdesktop-file-utils.c:1305
+#: src/xfdesktop-file-utils.c:1304
 msgid "Create New Folder"
 msgstr "Skapa ny mapp"
 
-#: src/xfdesktop-file-utils.c:1401
+#: src/xfdesktop-file-utils.c:1400
 msgid "File Properties Error"
 msgstr "Fel i filegenskaper"
 
-#: src/xfdesktop-file-utils.c:1402
+#: src/xfdesktop-file-utils.c:1401
 msgid "The file properties dialog could not be opened"
 msgstr "Dialogrutan för filegenskaper kunde inte öppnas"
 
-#: src/xfdesktop-file-utils.c:1463
+#: src/xfdesktop-file-utils.c:1462
 msgid "The file could not be opened"
 msgstr "Filen kunde inte öppnas"
 
-#: src/xfdesktop-file-utils.c:1484 src/xfdesktop-file-utils.c:1594
+#: src/xfdesktop-file-utils.c:1483 src/xfdesktop-file-utils.c:1593
 #, c-format
 msgid "Failed to run \"%s\""
 msgstr "Misslyckades med att köra \"%s\""
 
-#: src/xfdesktop-file-utils.c:1662
+#: src/xfdesktop-file-utils.c:1661
 msgid "The application chooser could not be opened"
 msgstr "Programväljaren kunde inte öppnas"
 
-#: src/xfdesktop-file-utils.c:1733 src/xfdesktop-file-utils.c:1802
+#: src/xfdesktop-file-utils.c:1732 src/xfdesktop-file-utils.c:1801
 msgid "Transfer Error"
 msgstr "Överföringsfel"
 
-#: src/xfdesktop-file-utils.c:1734 src/xfdesktop-file-utils.c:1803
+#: src/xfdesktop-file-utils.c:1733 src/xfdesktop-file-utils.c:1802
 msgid "The file transfer could not be performed"
 msgstr "Filöverföringen kunde inte utföras"
 
@@ -1317,12 +1310,12 @@ msgid "Always auto-assign"
 msgstr "Tilldela alltid automatiskt"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: src/xfdesktop-notify.c:133
+#: src/xfdesktop-notify.c:125
 msgid "Unmounting device"
 msgstr "Avmonterar enheten"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: src/xfdesktop-notify.c:136
+#: src/xfdesktop-notify.c:128
 #, c-format
 msgid ""
 "The device \"%s\" is being unmounted by the system. Please do not remove the"
@@ -1330,43 +1323,43 @@ msgid ""
 msgstr "Enheten \"%s\" håller på att avmonteras av systemet. Ta inte bort mediumet eller koppla inte från enheten"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: src/xfdesktop-notify.c:140 src/xfdesktop-notify.c:237
+#: src/xfdesktop-notify.c:132 src/xfdesktop-notify.c:229
 msgid "Writing data to device"
 msgstr "Skriver data till enheten"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: src/xfdesktop-notify.c:143 src/xfdesktop-notify.c:240
+#: src/xfdesktop-notify.c:135 src/xfdesktop-notify.c:232
 #, c-format
 msgid ""
 "There is data that needs to be written to the device \"%s\" before it can be"
 " removed. Please do not remove the media or disconnect the drive"
 msgstr "Det finns data som behöver skrivas till enheten \"%s\" innan den kan kopplas från. Koppla inte loss detta media eller enhet från systemet än"
 
-#: src/xfdesktop-notify.c:207
+#: src/xfdesktop-notify.c:199
 msgid "Unmount Finished"
 msgstr "Avmontering klar"
 
-#: src/xfdesktop-notify.c:208 src/xfdesktop-notify.c:394
+#: src/xfdesktop-notify.c:200 src/xfdesktop-notify.c:386
 #, c-format
 msgid "The device \"%s\" has been safely removed from the system. "
 msgstr "Enheten \"%s\" har tagits bort från systemet."
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: src/xfdesktop-notify.c:230
+#: src/xfdesktop-notify.c:222
 msgid "Ejecting device"
 msgstr "Matar ut enheten"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: src/xfdesktop-notify.c:233
+#: src/xfdesktop-notify.c:225
 #, c-format
 msgid "The device \"%s\" is being ejected. This may take some time"
 msgstr "Enheten \"%s\" håller på att matas ut. Detta kan ta lite tid"
 
-#: src/xfdesktop-notify.c:393
+#: src/xfdesktop-notify.c:385
 msgid "Eject Finished"
 msgstr "Utmatning klar"
 
-#: src/xfdesktop-regular-file-icon.c:885
+#: src/xfdesktop-regular-file-icon.c:880
 #, c-format
 msgid ""
 "Name: %s\n"
@@ -1375,18 +1368,18 @@ msgid ""
 "Last modified: %s"
 msgstr "Namn%s\nTyp%s\nStorlek%s\nSenast ändrad%s"
 
-#: src/xfdesktop-special-file-icon.c:292
+#: src/xfdesktop-special-file-icon.c:291
 msgid "Trash is empty"
 msgstr "Papperskorgen är tom"
 
-#: src/xfdesktop-special-file-icon.c:295
+#: src/xfdesktop-special-file-icon.c:294
 #, c-format
 msgid "Trash contains %d item"
 msgid_plural "Trash contains %d items"
 msgstr[0] "Papperskorgen innehåller %d objekt"
 msgstr[1] "Papperskorgen innehåller %d flera objekt"
 
-#: src/xfdesktop-special-file-icon.c:324
+#: src/xfdesktop-special-file-icon.c:323
 #, c-format
 msgid ""
 "%s\n"
@@ -1394,15 +1387,15 @@ msgid ""
 "Last modified: %s"
 msgstr "%s\nStorlek: %s\nSenast ändrad: %s"
 
-#: src/xfdesktop-volume-icon.c:328
+#: src/xfdesktop-volume-icon.c:324
 msgid "(not mounted)"
 msgstr "(inte monterad)"
 
-#: src/xfdesktop-volume-icon.c:329 src/xfdesktop-volume-icon.c:330
+#: src/xfdesktop-volume-icon.c:325 src/xfdesktop-volume-icon.c:326
 msgid "(unknown)"
 msgstr "(okänt)"
 
-#: src/xfdesktop-volume-icon.c:334
+#: src/xfdesktop-volume-icon.c:330
 #, c-format
 msgid ""
 "Name: %s\n"
@@ -1412,53 +1405,53 @@ msgid ""
 "Free Space: %s"
 msgstr "Namn: %s\nTyp: %s\nMonterad på: %s\nStorlek: %s\nFritt utrymme: %s"
 
-#: src/xfdesktop-volume-icon.c:336
+#: src/xfdesktop-volume-icon.c:332
 msgid "Removable Volume"
 msgstr "Flyttbar volym"
 
-#: src/xfdesktop-volume-icon.c:383 src/xfdesktop-volume-icon.c:430
+#: src/xfdesktop-volume-icon.c:379 src/xfdesktop-volume-icon.c:426
 #, c-format
 msgid "Failed to eject \"%s\""
 msgstr "Misslyckades med att mata ut \"%s\""
 
-#: src/xfdesktop-volume-icon.c:387 src/xfdesktop-volume-icon.c:435
+#: src/xfdesktop-volume-icon.c:383 src/xfdesktop-volume-icon.c:431
 msgid "Eject Failed"
 msgstr "Utmatning misslyckades"
 
-#: src/xfdesktop-volume-icon.c:514
+#: src/xfdesktop-volume-icon.c:510
 #, c-format
 msgid "Failed to mount \"%s\""
 msgstr "Misslyckades med att montera \"%s\""
 
-#: src/xfdesktop-volume-icon.c:517
+#: src/xfdesktop-volume-icon.c:513
 msgid "Mount Failed"
 msgstr "Montering misslyckades"
 
-#: src/xfdesktop-volume-icon.c:774
+#: src/xfdesktop-volume-icon.c:770
 msgid "Safely _Remove Volume"
 msgstr "Säker _borttagning av volym"
 
-#: src/xfdesktop-volume-icon.c:777
+#: src/xfdesktop-volume-icon.c:773
 msgid "_Disconnect Volume"
 msgstr "_Koppla ifrån volym"
 
-#: src/xfdesktop-volume-icon.c:780
+#: src/xfdesktop-volume-icon.c:776
 msgid "Stop the _Multi-Disk Drive"
 msgstr "Stoppa _multidiskenheten"
 
-#: src/xfdesktop-volume-icon.c:783
+#: src/xfdesktop-volume-icon.c:779
 msgid "_Lock Volume"
 msgstr "_Lås volym"
 
-#: src/xfdesktop-volume-icon.c:786
+#: src/xfdesktop-volume-icon.c:782
 msgid "_Eject Volume"
 msgstr "_Borttagning av volym"
 
-#: src/xfdesktop-volume-icon.c:795
+#: src/xfdesktop-volume-icon.c:791
 msgid "_Unmount Volume"
 msgstr "Avmontera volym"
 
-#: src/xfdesktop-volume-icon.c:802
+#: src/xfdesktop-volume-icon.c:798
 msgid "_Mount Volume"
 msgstr "_Montera volym"
 
