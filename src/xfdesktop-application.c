@@ -914,7 +914,7 @@ mirror_set_monitors_compare(gconstpointer a, gconstpointer b) {
 
         GdkRectangle b_geom;
         xfw_monitor_get_logical_geometry(bm, &b_geom);
-        gint b_area = a_geom.width * a_geom.height;
+        gint b_area = b_geom.width * b_geom.height;
 
         return CLAMP(b_area - a_area, -1, 1);
     }
