@@ -200,6 +200,10 @@ xfdesktop_file_icon_settings_init(XfdesktopSettings *settings) {
     xfconf_g_property_bind(settings->channel, DESKTOP_ICONS_SORT_FOLDERS_BEFORE_FILES_PROP, G_TYPE_BOOLEAN,
                            G_OBJECT(chk_sort_folders_before_files), "active");
 
+    GtkWidget *chk_auto_assign_layouts = GTK_WIDGET(gtk_builder_get_object(settings->main_gxml, "chk_auto_assign_layouts"));
+    xfconf_g_property_bind(settings->channel, DESKTOP_ICONS_ALWAYS_AUTO_ASSIGN_LAYOUTS, G_TYPE_BOOLEAN,
+                           G_OBJECT(chk_auto_assign_layouts), "active");
+
     /* emblems */
     GtkWidget *chk_show_emblems = GTK_WIDGET(gtk_builder_get_object(settings->main_gxml, "chk_show_emblems"));
     xfconf_g_property_bind(settings->channel, DESKTOP_ICONS_SHOW_EMBLEMS, G_TYPE_BOOLEAN,
