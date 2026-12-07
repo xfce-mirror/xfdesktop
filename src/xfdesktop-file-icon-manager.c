@@ -1345,6 +1345,13 @@ dismiss_active_chooser_dialog(XfdesktopFileIconManager *fmanager) {
 }
 
 static void
+config_chooser_radio_toggled(GtkToggleButton *radio_select_monitor, GtkWidget *chk_always_auto_assign) {
+    if (gtk_toggle_button_get_active(radio_select_monitor)) {
+        gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(chk_always_auto_assign), FALSE);
+    }
+}
+
+static void
 create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
     XfwScreen *screen = xfdesktop_icon_view_manager_get_screen(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
     XfconfChannel *channel = xfdesktop_icon_view_manager_get_channel(XFDESKTOP_ICON_VIEW_MANAGER(fmanager));
@@ -1369,6 +1376,12 @@ create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
 
     while (position_config == NULL && candidates != NULL) {
         if (fmanager->active_chooser_dialog != NULL) {
+            position_config = candidates->data;
+            g_list_free(candidates);
+            break;
+        }
+
+        if (xfconf_channel_get_bool(channel, DESKTOP_ICONS_ALWAYS_AUTO_ASSIGN_LAYOUTS_PROP, FALSE)) {
             position_config = candidates->data;
             g_list_free(candidates);
             break;
@@ -1414,15 +1427,24 @@ create_icon_view(XfdesktopFileIconManager *fmanager, XfceDesktop *desktop) {
         GtkWidget *chk_always_auto_assign = GTK_WIDGET(gtk_builder_get_object(builder, "chk_always_auto_assign"));
         g_object_bind_property(radio_auto_assign, "active", chk_always_auto_assign, "sensitive", G_BINDING_SYNC_CREATE);
         GtkWidget *radio_select_monitor = GTK_WIDGET(gtk_builder_get_object(builder, "radio_select_monitor"));
+        g_signal_connect(radio_select_monitor,
+                         "toggled",
+                         G_CALLBACK(config_chooser_radio_toggled),
+                         chk_always_auto_assign);
 
         fmanager->active_chooser_dialog = dialog;
         gchar *monitor_id = g_strdup(xfw_monitor_get_identifier(monitor));
 
         gtk_widget_show_all(dialog);
+        gtk_window_present_with_time(GTK_WINDOW(dialog), gtk_get_current_event_time());
         GtkResponseType response = gtk_dialog_run(GTK_DIALOG(dialog));
         fmanager->active_chooser_dialog = NULL;
 
         if (response == GTK_RESPONSE_ACCEPT) {
+            if (gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(chk_always_auto_assign))) {
+                xfconf_channel_set_bool(channel, DESKTOP_ICONS_ALWAYS_AUTO_ASSIGN_LAYOUTS_PROP, TRUE);
+            }
+
             if (gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(radio_select_monitor))) {
                 GtkTreeSelection *selection = gtk_tree_view_get_selection(GTK_TREE_VIEW(monitor_list_view));
                 GtkTreeIter iter;
