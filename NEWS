@@ -1,3 +1,26 @@
+4.20.3 (2026-12-06)
+======
+- Fix icons dropped on an empty spot landing in the wrong column
+- Fix crash when file icon manager destroyed with layout choosers open
+- Make the "always auto-assign" checkbox work properly
+- file-icons: Preserve positions when reloading model
+- When a regular file is deleted, remove its position from the config
+  file
+- Move start-grid-resize and end-grid-resize signal connections later
+- Wayland: preserve icon positions at startup
+- Dismiss stale monitor chooser dialogs
+- Update geometry and display name when assigning monitor config
+- When assigning a monitor to a config, remove it from other configs
+- I18n: Update po/LINGUAS list
+- Fix incorrect GValue type
+- Remove G_GNUC_CONST
+- Deduplicate monitor layout candidates
+- Use XfwMonitor in backdrop settings instead of GdkMonitor
+- I18n: Update po/LINGUAS list
+- Translation Updates:
+  Azerbaijani, Catalan, Croatian, Czech, Greek, Italian, Lao, Latin,
+  Latvian, Portuguese, Slovenian
+
 4.20.2 (2026-03-27)
 ======
 - I18n: Update po/LINGUAS list
