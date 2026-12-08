@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfdesktop\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-12-07 01:02+0100\n"
+"POT-Creation-Date: 2026-12-07 13:07+0100\n"
 "PO-Revision-Date: 2013-07-02 20:50+0000\n"
 "Last-Translator: Besnik Bleta <besnik@programeshqip.org>, 2007,2020-2026\n"
 "Language-Team: Albanian (http://app.transifex.com/xfce/xfdesktop/language/sq/)\n"
@@ -71,12 +71,12 @@ msgid "Create _Folder"
 msgstr "Krijo _Dosje"
 
 #: common/xfdesktop-keyboard-shortcuts.c:104
-#: src/xfdesktop-file-icon-manager.c:1980
+#: src/xfdesktop-file-icon-manager.c:2002
 msgid "Create _Document"
 msgstr "Krijo _Dokument"
 
 #: common/xfdesktop-keyboard-shortcuts.c:105
-#: src/xfdesktop-file-icon-manager.c:2038
+#: src/xfdesktop-file-icon-manager.c:2060
 #: src/xfdesktop-special-file-icon.c:372 src/xfdesktop-volume-icon.c:746
 msgid "_Open"
 msgstr "_Hape"
@@ -102,17 +102,17 @@ msgid "_Rename"
 msgstr "_Riemërtoje"
 
 #: common/xfdesktop-keyboard-shortcuts.c:111
-#: src/xfdesktop-file-icon-manager.c:2184
+#: src/xfdesktop-file-icon-manager.c:2206
 msgid "Cu_t"
 msgstr "_Prije"
 
 #: common/xfdesktop-keyboard-shortcuts.c:113
-#: src/xfdesktop-file-icon-manager.c:2192
+#: src/xfdesktop-file-icon-manager.c:2214
 msgid "_Copy"
 msgstr "_Kopjoje"
 
 #: common/xfdesktop-keyboard-shortcuts.c:115
-#: src/xfdesktop-file-icon-manager.c:2171
+#: src/xfdesktop-file-icon-manager.c:2193
 msgid "_Paste"
 msgstr "_Ngjite"
 
@@ -121,7 +121,7 @@ msgid "Paste _Into Folder"
 msgstr "Ngjite N_ë Dosje"
 
 #: common/xfdesktop-keyboard-shortcuts.c:118
-#: src/xfdesktop-file-icon-manager.c:2215
+#: src/xfdesktop-file-icon-manager.c:2237
 msgid "Mo_ve to Trash"
 msgstr "_Shpjere te Hedhurinat"
 
@@ -131,7 +131,7 @@ msgid "_Empty Trash"
 msgstr "_Zbraz Hedhurinat"
 
 #: common/xfdesktop-keyboard-shortcuts.c:122
-#: src/xfdesktop-file-icon-manager.c:2224
+#: src/xfdesktop-file-icon-manager.c:2246
 msgid "_Delete"
 msgstr "_Fshije"
 
@@ -219,7 +219,7 @@ msgstr "Shpjereni këtë dialog te ekrani të cilit doni t’i përpunoni rregul
 #: settings/xfdesktop-background-settings.c:738
 #, c-format
 msgid "Wallpaper for %s on %s"
-msgstr ""
+msgstr "Sfond për %s te %s"
 
 #: settings/xfdesktop-background-settings.c:745
 msgid ""
@@ -302,16 +302,16 @@ msgid "Arrange icons"
 msgstr "Sistemoji ikonat"
 
 #. printf is to be translator-friendly
-#: settings/xfdesktop-icon-settings.c:92 src/xfdesktop-file-icon-manager.c:822
-#: src/xfdesktop-file-icon-manager.c:1382
+#: settings/xfdesktop-icon-settings.c:92 src/xfdesktop-file-icon-manager.c:823
+#: src/xfdesktop-file-icon-manager.c:1383
 #, c-format
 msgid "Unable to launch \"%s\":"
 msgstr "S’arrihet të niset “%s”:"
 
-#: settings/xfdesktop-icon-settings.c:93 src/xfdesktop-file-icon-manager.c:824
-#: src/xfdesktop-file-icon-manager.c:1067
-#: src/xfdesktop-file-icon-manager.c:1115
-#: src/xfdesktop-file-icon-manager.c:1384 src/xfdesktop-file-utils.c:578
+#: settings/xfdesktop-icon-settings.c:93 src/xfdesktop-file-icon-manager.c:825
+#: src/xfdesktop-file-icon-manager.c:1068
+#: src/xfdesktop-file-icon-manager.c:1116
+#: src/xfdesktop-file-icon-manager.c:1385 src/xfdesktop-file-utils.c:578
 #: src/xfdesktop-file-utils.c:1461 src/xfdesktop-file-utils.c:1486
 #: src/xfdesktop-file-utils.c:1596 src/xfdesktop-file-utils.c:1660
 msgid "Launch Error"
@@ -319,11 +319,11 @@ msgstr "Gabim Nisësi"
 
 #: settings/xfdesktop-icon-settings.c:95
 #: settings/xfdesktop-settings-ui.glade:198
-#: src/xfdesktop-file-icon-manager.c:760 src/xfdesktop-file-icon-manager.c:826
-#: src/xfdesktop-file-icon-manager.c:1071
-#: src/xfdesktop-file-icon-manager.c:1119
-#: src/xfdesktop-file-icon-manager.c:1386
-#: src/xfdesktop-file-icon-manager.c:3986 src/xfdesktop-file-utils.c:581
+#: src/xfdesktop-file-icon-manager.c:761 src/xfdesktop-file-icon-manager.c:827
+#: src/xfdesktop-file-icon-manager.c:1072
+#: src/xfdesktop-file-icon-manager.c:1120
+#: src/xfdesktop-file-icon-manager.c:1387
+#: src/xfdesktop-file-icon-manager.c:4008 src/xfdesktop-file-utils.c:581
 #: src/xfdesktop-file-utils.c:698 src/xfdesktop-file-utils.c:753
 #: src/xfdesktop-file-utils.c:817 src/xfdesktop-file-utils.c:878
 #: src/xfdesktop-file-utils.c:939 src/xfdesktop-file-utils.c:987
@@ -756,73 +756,77 @@ msgstr "Shfaq mundësinë “Fshije” te menuja e kontekstit për kartelën"
 msgid "_Arrange folders before files"
 msgstr "_Sistemo dosjet përpara kartelave"
 
-#: settings/xfdesktop-settings-ui.glade:1321
+#: settings/xfdesktop-settings-ui.glade:1317
+msgid "Always auto-assign icon _layouts to new monitors"
+msgstr "Vetëcaktoju përherë _skema ikonash monitorëve të rinj"
+
+#: settings/xfdesktop-settings-ui.glade:1338
 msgid "General"
 msgstr "Të përgjithshme"
 
-#: settings/xfdesktop-settings-ui.glade:1350
+#: settings/xfdesktop-settings-ui.glade:1367
 msgid "Show _emblems on file icons"
 msgstr "Shfaq _emblema në ikona kartelash"
 
-#: settings/xfdesktop-settings-ui.glade:1355
+#: settings/xfdesktop-settings-ui.glade:1372
 msgid ""
 "Unchecking this hides all of the emblems below, without changing their "
 "individual settings."
 msgstr "Heqja e shenjës kësaj fsheh krejt emblemat më poshtë, pa ndryshuar rregullimet e tyre individuale."
 
-#: settings/xfdesktop-settings-ui.glade:1368
+#: settings/xfdesktop-settings-ui.glade:1385
 msgid "Show user-assi_gned emblems"
 msgstr "Shfaq emblema të caktuara nga përdoruesi"
 
-#: settings/xfdesktop-settings-ui.glade:1373
+#: settings/xfdesktop-settings-ui.glade:1390
 msgid ""
 "Select this option to show emblems that were manually assigned to a file, "
 "e.g. via Thunar's Properties dialog."
 msgstr "Përzgjidheni këtë mundësi që të shfaqen emblema që qenë caktuar dorazi mbi një kartelë, p.sh., përmes dialogut Veti, të Thunar-it."
 
-#: settings/xfdesktop-settings-ui.glade:1387
+#: settings/xfdesktop-settings-ui.glade:1404
 msgid "Show _symlink emblem"
 msgstr "Shfaq emblemë _simlidhje"
 
-#: settings/xfdesktop-settings-ui.glade:1392
+#: settings/xfdesktop-settings-ui.glade:1409
 msgid ""
 "Select this option to overlay an emblem on desktop icons that are symbolic "
 "links."
 msgstr "Përzgjidheni këtë mundësi që të mbivendoset një emblemë mbi ikona desktopi që janë lidhje simbolike."
 
-#: settings/xfdesktop-settings-ui.glade:1406
+#: settings/xfdesktop-settings-ui.glade:1423
 msgid "Show _read-only emblem"
 msgstr "Shfaq emblemë _vetë-për-lexim"
 
-#: settings/xfdesktop-settings-ui.glade:1411
+#: settings/xfdesktop-settings-ui.glade:1428
 msgid ""
 "Select this option to overlay an emblem on desktop icons for files you don't"
 " have permission to write to."
 msgstr "Përzgjidheni këtë mundësi që të mbivendoset një emblemë mbi ikona desktopi për kartela te të cilat s’keni leje të shkruani."
 
-#: settings/xfdesktop-settings-ui.glade:1425
+#: settings/xfdesktop-settings-ui.glade:1442
 msgid "Show _unreadable emblem"
 msgstr "Shfaq emblemë e pale_xushme"
 
-#: settings/xfdesktop-settings-ui.glade:1430
+#: settings/xfdesktop-settings-ui.glade:1447
 msgid ""
 "Select this option to overlay an emblem on desktop icons for files you don't"
 " have permission to read."
 msgstr "Përzgjidheni këtë mundësi që të mbivendoset një emblemë mbi ikona desktopi për kartela për të cilat s’keni leje t’i lexoni."
 
-#: settings/xfdesktop-settings-ui.glade:1448
+#: settings/xfdesktop-settings-ui.glade:1465
 msgid "Emblems"
 msgstr "Emblema"
 
-#: settings/xfdesktop-settings-ui.glade:1492
+#: settings/xfdesktop-settings-ui.glade:1509
 msgid "Default Icons"
 msgstr "Ikona Parazgjedhje"
 
-#: settings/xfdesktop-settings-ui.glade:1522
+#: settings/xfdesktop-settings-ui.glade:1539
 msgid "_File/Launcher Icons"
 msgstr "Ikona _Kartelash/Nisësish"
 
-#: settings/xfdesktop-settings-ui.glade:1548
+#: settings/xfdesktop-settings-ui.glade:1565
 msgid "_Keyboard Shortcuts"
 msgstr "Shkurtore _Tastiere"
 
@@ -930,176 +934,176 @@ msgstr "    Ikona Kartelash Desktopi:  %s\n"
 msgid "%s is already running"
 msgstr "%s është tashmë në funksionim"
 
-#: src/xfdesktop-file-icon-manager.c:757 src/xfdesktop-file-utils.c:749
+#: src/xfdesktop-file-icon-manager.c:758 src/xfdesktop-file-utils.c:749
 #: src/xfdesktop-file-utils.c:813
 msgid "Rename Error"
 msgstr "Gabim Riemërtimi"
 
-#: src/xfdesktop-file-icon-manager.c:758 src/xfdesktop-file-utils.c:814
+#: src/xfdesktop-file-icon-manager.c:759 src/xfdesktop-file-utils.c:814
 msgid "The files could not be renamed"
 msgstr "Kartelat s’u riemërtuan dot"
 
-#: src/xfdesktop-file-icon-manager.c:759
+#: src/xfdesktop-file-icon-manager.c:760
 msgid "None of the icons selected support being renamed."
 msgstr "Asnjë prej ikonave të përzgjedhura nuk mbulon riemërtim të vetes."
 
-#: src/xfdesktop-file-icon-manager.c:1017
+#: src/xfdesktop-file-icon-manager.c:1018
 #, c-format
 msgid "_Open With \"%s\""
 msgstr "_Hape Me “%s”"
 
-#: src/xfdesktop-file-icon-manager.c:1020
+#: src/xfdesktop-file-icon-manager.c:1021
 #, c-format
 msgid "Open With \"%s\""
 msgstr "Hape Me “%s”"
 
-#: src/xfdesktop-file-icon-manager.c:1069
-#: src/xfdesktop-file-icon-manager.c:1117
+#: src/xfdesktop-file-icon-manager.c:1070
+#: src/xfdesktop-file-icon-manager.c:1118
 msgid ""
 "Unable to launch \"xfce-desktop-item-edit\", which is required to create and"
 " edit launchers and links on the desktop."
 msgstr "S’arrihet të niset “xfce-desktop-item-edit”, që është i domosdoshëm për të krijuar dhe vënë në punë nisësit dhe lidhjet te desktopi."
 
-#: src/xfdesktop-file-icon-manager.c:1655
+#: src/xfdesktop-file-icon-manager.c:1672
 msgid "Choose Monitor Configuration"
 msgstr "Zgjidhni Formësim Monitori"
 
-#: src/xfdesktop-file-icon-manager.c:1658
+#: src/xfdesktop-file-icon-manager.c:1674
 #, c-format
 msgid ""
 "Would you like to assign an existing desktop icon layout to monitor "
 "<b>%s</b>?"
 msgstr "Doni t’i përshoqëroni monitorit <b>%s</b> një skemë ekzistuese ikonash desktopi?"
 
-#: src/xfdesktop-file-icon-manager.c:1666
+#: src/xfdesktop-file-icon-manager.c:1682
 msgid "Monitors"
 msgstr "Monitorë"
 
-#: src/xfdesktop-file-icon-manager.c:1940
+#: src/xfdesktop-file-icon-manager.c:1962
 msgid "_Open all"
 msgstr "_Hapi krejt"
 
-#: src/xfdesktop-file-icon-manager.c:1952
+#: src/xfdesktop-file-icon-manager.c:1974
 msgid "Create _Launcher..."
 msgstr "Krijoni _Nisës…"
 
-#: src/xfdesktop-file-icon-manager.c:1962
+#: src/xfdesktop-file-icon-manager.c:1984
 msgid "Create _URL Link..."
 msgstr "Krijoni Lidhje _URL…"
 
-#: src/xfdesktop-file-icon-manager.c:1972
+#: src/xfdesktop-file-icon-manager.c:1994
 msgid "Create _Folder..."
 msgstr "Krijoni _Dosje…"
 
-#: src/xfdesktop-file-icon-manager.c:2011
+#: src/xfdesktop-file-icon-manager.c:2033
 msgid "No templates installed"
 msgstr "S’ka gjedhe të instaluara"
 
-#: src/xfdesktop-file-icon-manager.c:2029
+#: src/xfdesktop-file-icon-manager.c:2051
 msgid "_Empty File"
 msgstr "Kartelë e _Zbrazët"
 
-#: src/xfdesktop-file-icon-manager.c:2038
+#: src/xfdesktop-file-icon-manager.c:2060
 msgid "_Open All"
 msgstr "_Hapi Krejt"
 
-#: src/xfdesktop-file-icon-manager.c:2051
+#: src/xfdesktop-file-icon-manager.c:2073
 msgid "_Execute"
 msgstr "_Kryeje"
 
-#: src/xfdesktop-file-icon-manager.c:2064
+#: src/xfdesktop-file-icon-manager.c:2086
 msgid "Edit _Launcher"
 msgstr "Përpunoni _Nisës"
 
-#: src/xfdesktop-file-icon-manager.c:2112
+#: src/xfdesktop-file-icon-manager.c:2134
 msgid "Ope_n With"
 msgstr "H_ape Me"
 
-#: src/xfdesktop-file-icon-manager.c:2140
-#: src/xfdesktop-file-icon-manager.c:2157
+#: src/xfdesktop-file-icon-manager.c:2162
+#: src/xfdesktop-file-icon-manager.c:2179
 msgid "Ope_n With Other Application..."
 msgstr "_Hapeni Me Tjetër Aplikacion…"
 
-#: src/xfdesktop-file-icon-manager.c:2148
+#: src/xfdesktop-file-icon-manager.c:2170
 msgid "Set Defa_ult Application..."
 msgstr "Caktoni Aplikacion _Parazgjedhje…"
 
-#: src/xfdesktop-file-icon-manager.c:2204
+#: src/xfdesktop-file-icon-manager.c:2226
 msgid "Paste Into Folder"
 msgstr "Ngjite Në Dosje"
 
-#: src/xfdesktop-file-icon-manager.c:2235
+#: src/xfdesktop-file-icon-manager.c:2257
 msgid "_Rename..."
 msgstr "_Riemërtoni…"
 
-#: src/xfdesktop-file-icon-manager.c:2286
+#: src/xfdesktop-file-icon-manager.c:2308
 msgid "_Open in New Window"
 msgstr "_Hape në Dritare të Re"
 
-#: src/xfdesktop-file-icon-manager.c:2293
+#: src/xfdesktop-file-icon-manager.c:2315
 #: src/xfdesktop-window-icon-manager.c:305
 msgid "Arrange Desktop _Icons"
 msgstr "Sistemoni _Ikona Desktopi"
 
-#: src/xfdesktop-file-icon-manager.c:2308
+#: src/xfdesktop-file-icon-manager.c:2330
 #: src/xfdesktop-window-icon-manager.c:319
 msgid "_Next Background"
 msgstr "Sfondi _Pasues"
 
-#: src/xfdesktop-file-icon-manager.c:2318
+#: src/xfdesktop-file-icon-manager.c:2340
 #: src/xfdesktop-window-icon-manager.c:332
 msgid "Desktop _Settings..."
 msgstr "R_regullime Desktopi…"
 
-#: src/xfdesktop-file-icon-manager.c:2325 src/xfdesktop-volume-icon.c:808
+#: src/xfdesktop-file-icon-manager.c:2347 src/xfdesktop-volume-icon.c:808
 msgid "_Properties..."
 msgstr "_Veti..."
 
-#: src/xfdesktop-file-icon-manager.c:3387
+#: src/xfdesktop-file-icon-manager.c:3409
 #, c-format
 msgid "Failed to save dropped file to '%s'"
 msgstr "S’u arrit të ruhej te “%s” kartela e hedhur"
 
-#: src/xfdesktop-file-icon-manager.c:3389
+#: src/xfdesktop-file-icon-manager.c:3411
 msgid "Drop Failure"
 msgstr "Dështim Hedhjeje"
 
-#: src/xfdesktop-file-icon-manager.c:3393
+#: src/xfdesktop-file-icon-manager.c:3415
 #: src/xfdesktop-icon-view-manager.c:489
 msgid "_OK"
 msgstr "_OK"
 
-#: src/xfdesktop-file-icon-manager.c:3835
+#: src/xfdesktop-file-icon-manager.c:3857
 msgid "Copy _Here"
 msgstr "Kopjoje _Këtu"
 
-#: src/xfdesktop-file-icon-manager.c:3836
+#: src/xfdesktop-file-icon-manager.c:3858
 msgid "_Move Here"
 msgstr "_Sille Këtu"
 
-#: src/xfdesktop-file-icon-manager.c:3837
+#: src/xfdesktop-file-icon-manager.c:3859
 msgid "_Link Here"
 msgstr "_Lidhe Këtu"
 
-#: src/xfdesktop-file-icon-manager.c:3862 src/xfdesktop-file-utils.c:1148
+#: src/xfdesktop-file-icon-manager.c:3884 src/xfdesktop-file-utils.c:1148
 #: src/xfdesktop-icon-view-manager.c:488
 msgid "_Cancel"
 msgstr "_Anuloje"
 
-#: src/xfdesktop-file-icon-manager.c:3959
+#: src/xfdesktop-file-icon-manager.c:3981
 #, c-format
 msgid "Could not create the desktop folder \"%s\""
 msgstr "S’u krijua dot dosja e desktopit “%s”"
 
-#: src/xfdesktop-file-icon-manager.c:3967
+#: src/xfdesktop-file-icon-manager.c:3989
 msgid "Failed to load the desktop folder"
 msgstr "S’u arrit të ngarkohej dosja e desktopit"
 
-#: src/xfdesktop-file-icon-manager.c:3976
+#: src/xfdesktop-file-icon-manager.c:3998
 msgid "A desktop file icon error occurred"
 msgstr "Ndodhi një gabim ikone kartele desktopi"
 
-#: src/xfdesktop-file-icon-manager.c:3980
+#: src/xfdesktop-file-icon-manager.c:4002
 msgid "Desktop Folder Error"
 msgstr "Gabim Dosje Desktopi"
 
