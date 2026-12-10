@@ -422,7 +422,7 @@ xfdesktop_debug_set(gboolean debug)
 }
 
 #define LAST_SETTINGS_MIGRATION_PROP "/last-settings-migration-version"
-#define CUR_SETTINGS_MIGRATION_VERSION 1
+#define CUR_SETTINGS_MIGRATION_VERSION 2
 
 static gboolean
 maybe_migrate_gdkcolor(XfconfChannel *channel,
@@ -529,6 +529,7 @@ fixup_image_filename(XfconfChannel *channel, const gchar *property_name, const G
     static const gchar *to_svg[] = {
         BACKGROUNDS_DIR "/xfce-stripes.png",
         BACKGROUNDS_DIR "/xfce-teal.png",
+        BACKGROUNDS_DIR "/xfce-teal.jpg",
         BACKGROUNDS_DIR "/xfce-verticals.png",
     };
 
@@ -549,7 +550,8 @@ fixup_image_filename(XfconfChannel *channel, const gchar *property_name, const G
     }
 }
 
-// NB: this can only successfully migrate for monitors that are currently plugged in
+// NB: the version-1 migration can only successfully migrate for monitors that
+// are currently plugged in
 void
 xfdesktop_migrate_backdrop_settings(GdkDisplay *display, XfconfChannel *channel) {
     guint migration_version = xfconf_channel_get_uint(channel, LAST_SETTINGS_MIGRATION_PROP, 0);
@@ -619,13 +621,20 @@ xfdesktop_migrate_backdrop_settings(GdkDisplay *display, XfconfChannel *channel)
         }
 
         g_hash_table_destroy(backdrop_properties);
+    }
 
-        // Fetch them again because the names of properties may have changed
-        backdrop_properties = xfconf_channel_get_properties(channel, "/backdrop");
+    if (migration_version < 2) {
+        GHashTable *backdrop_properties = xfconf_channel_get_properties(channel, "/backdrop");
+
+        GHashTableIter iter;
         g_hash_table_iter_init(&iter, backdrop_properties);
+
+        gchar *name;
+        GValue *value;
         while (g_hash_table_iter_next(&iter, (gpointer)&name, (gpointer)&value)) {
-            fixup_image_filename(channel,name, value);
+            fixup_image_filename(channel, name, value);
         }
+
         g_hash_table_destroy(backdrop_properties);
     }
 
