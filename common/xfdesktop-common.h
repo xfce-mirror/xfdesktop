@@ -263,8 +263,10 @@ void xfdesktop_debug(const char *func, const char *file, int line, const char *f
 
 void xfdesktop_debug_set(gboolean debug);
 
-void xfdesktop_migrate_backdrop_settings(GdkDisplay *display,
-                                         XfconfChannel *channel);
+void xfdesktop_migrate_backdrop_settings(XfconfChannel *channel);
+
+void xfdesktop_migrate_numeric_monitor_settings(XfwScreen *screen,
+                                                XfconfChannel *channel);
 G_END_DECLS
 
 #endif
