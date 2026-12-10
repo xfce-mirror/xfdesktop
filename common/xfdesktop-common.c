@@ -550,19 +550,18 @@ fixup_image_filename(XfconfChannel *channel, const gchar *property_name, const G
     }
 }
 
-// NB: the version-1 migration can only successfully migrate for monitors that
-// are currently plugged in
+// This runs whenver monitors-changed fires, because we can only migrate a
+// monitor once it's plugged in.
 void
-xfdesktop_migrate_backdrop_settings(GdkDisplay *display, XfconfChannel *channel) {
-    guint migration_version = xfconf_channel_get_uint(channel, LAST_SETTINGS_MIGRATION_PROP, 0);
+xfdesktop_migrate_numeric_monitor_settings(XfwScreen *screen, XfconfChannel *channel) {
+    g_return_if_fail(XFW_IS_SCREEN(screen));
+    g_return_if_fail(XFCONF_IS_CHANNEL(channel));
 
-    if (migration_version < 1) {
-        XfwScreen *xfw_screen = xfw_screen_get_default();
-        XfwWorkspaceManager *workspace_manager = xfw_screen_get_workspace_manager(xfw_screen);
-        gint n_workspaces = g_list_length(xfw_workspace_manager_list_workspaces(workspace_manager));
-        g_object_unref(xfw_screen);
+    XfwWorkspaceManager *workspace_manager = xfw_screen_get_workspace_manager(screen);
+    gint n_workspaces = g_list_length(xfw_workspace_manager_list_workspaces(workspace_manager));
 
-        gint n_monitors = gdk_display_get_n_monitors(display);
+    if (n_workspaces > 0) {
+        GList *monitors = xfw_screen_get_monitors(screen);
         GHashTable *backdrop_properties = xfconf_channel_get_properties(channel, "/backdrop");
 
         GHashTableIter iter;
@@ -581,9 +580,10 @@ xfdesktop_migrate_backdrop_settings(GdkDisplay *display, XfconfChannel *channel)
                     monitor_num >= 0 &&
                     setting_name != NULL)
                 {
-                    if (monitor_num < n_monitors) {
-                        GdkMonitor *monitor = gdk_display_get_monitor(display, monitor_num);
-                        const gchar *monitor_name = gdk_monitor_get_model(monitor);
+                    XfwMonitor *monitor = g_list_nth_data(monitors, monitor_num);
+
+                    if (monitor != NULL) {
+                        const gchar *monitor_name = xfw_monitor_get_connector(monitor);
 
                         if (!maybe_migrate_gdkcolor(channel, name, value, screen_num, monitor_name, setting_name, n_workspaces) &&
                             !maybe_migrate_image_show(channel, name, value, screen_num, monitor_name, setting_name, n_workspaces))
@@ -607,21 +607,28 @@ xfdesktop_migrate_backdrop_settings(GdkDisplay *display, XfconfChannel *channel)
                                 g_free(new_name);
                             }
                         }
+
+                        xfconf_channel_reset_property(channel, name, FALSE);
                     } else {
-                        g_message("Unable to migrate old setting %s; monitor %d is not currently attached", name, monitor_num);
+                        XF_DEBUG("not migrating %s; monitor %d is not currently attached", name, monitor_num);
                     }
 
-                    xfconf_channel_reset_property(channel, name, FALSE);
-                }
-
-                if (setting_name != NULL) {
-                    free(setting_name);
+                    if (setting_name != NULL) {
+                        free(setting_name);
+                    }
                 }
             }
         }
 
         g_hash_table_destroy(backdrop_properties);
+    } else {
+        XF_DEBUG("no workspaces known yet; not migrating legacy backdrop settings");
     }
+}
+
+void
+xfdesktop_migrate_backdrop_settings(XfconfChannel *channel) {
+    guint migration_version = xfconf_channel_get_uint(channel, LAST_SETTINGS_MIGRATION_PROP, 0);
 
     if (migration_version < 2) {
         GHashTable *backdrop_properties = xfconf_channel_get_properties(channel, "/backdrop");
