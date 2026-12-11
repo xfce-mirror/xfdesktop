@@ -49,6 +49,13 @@
 
 #include "xfdesktop-common.h"
 
+// characters allowed in xfconf property name segments
+#define PROPERTY_NAME_CHARS \
+    "abcdefghijklmnopqrstuvwxyz" \
+    "ABCDEFGHIJKLMNOPQRSTUVWXYZ" \
+    "0123456789" \
+    "_-:.,[]{}<>"
+
 // Allow building with glib 2.72 (these appear first in 2.74).
 #define XFDESKTOP_G_DEFINE_ENUM_VALUE(EnumValue, EnumNick) \
   { EnumValue, #EnumValue, EnumNick }
@@ -139,12 +146,11 @@ xfce_translate_image_styles(gint input)
 
 
 /*
- * xfdesktop_remove_whitspaces:
- * remove all whitespaces from string (not only trailing or leading)
+ * remove_whitespace:
+ * remove all whitespace from string in place (not only trailing or leading)
  */
-gchar*
-xfdesktop_remove_whitspaces(gchar* str)
-{
+static gchar *
+remove_whitespace(gchar *str) {
     gchar* dest;
     guint offs, curr;
 
@@ -161,6 +167,28 @@ xfdesktop_remove_whitspaces(gchar* str)
     }
 
     return str;
+}
+
+
+/**
+ * xfdesktop_property_name_from_monitor_connector:
+ * @connector: A monitor connector name.
+ *
+ * Builds the name a monitor is stored under in the backdrop configuration.
+ *
+ * Normally we'd just replace all invalid chars with '_', but previous code
+ * removed all whitespace rather than replacing, so to avoid breaking those
+ * names, we do it in two passes, removing whitespace first, and then replacing
+ * invalid chars with underscores.
+ *
+ * Return value: (transfer full): The property name component for @connector.
+ **/
+gchar *
+xfdesktop_property_name_from_monitor_connector(const gchar *connector) {
+    g_return_val_if_fail(connector != NULL, NULL);
+
+    gchar *name = g_strdup(connector);
+    return g_strcanon(remove_whitespace(name), PROPERTY_NAME_CHARS, '_');
 }
 
 

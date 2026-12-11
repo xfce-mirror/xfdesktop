@@ -214,7 +214,7 @@ gint xfdesktop_compare_paths(GFile *a, GFile *b);
 
 gint xfce_translate_image_styles(gint input);
 
-gchar* xfdesktop_remove_whitspaces(gchar* str);
+gchar *xfdesktop_property_name_from_monitor_connector(const gchar *connector);
 
 GtkWidget* xfdesktop_menu_create_menu_item_with_markup(const gchar *name,
                                                        GtkWidget   *image);
