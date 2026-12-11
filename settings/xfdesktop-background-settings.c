@@ -788,11 +788,13 @@ xfdesktop_settings_generate_per_workspace_binding_string(XfdesktopBackgroundSett
                               background_settings->workspace,
                               property);
     } else {
-        buf = xfdesktop_remove_whitspaces(g_strdup_printf("/backdrop/screen%d/monitor%s/workspace%d/%s",
+        gchar *monitor_name = xfdesktop_property_name_from_monitor_connector(background_settings->monitor_connector);
+        buf = g_strdup_printf("/backdrop/screen%d/monitor%s/workspace%d/%s",
                               background_settings->screen,
-                              background_settings->monitor_connector,
+                              monitor_name,
                               background_settings->workspace,
-                              property));
+                              property);
+        g_free(monitor_name);
     }
 
     XF_DEBUG("name %s", buf);

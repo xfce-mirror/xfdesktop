@@ -151,7 +151,7 @@ monitor_new(XfdesktopBackdropManager *manager, XfwMonitor *xfwmonitor) {
     monitor->xfwmonitor = g_object_ref(xfwmonitor);
     // TODO: this is what we use now, but it would be better to use _get_identifier()
     // after migrating config.
-    monitor->identifier = g_strdup(xfw_monitor_get_connector(xfwmonitor));
+    monitor->identifier = xfdesktop_property_name_from_monitor_connector(xfw_monitor_get_connector(xfwmonitor));
 
     g_object_set_qdata(G_OBJECT(xfwmonitor), MONITOR_QUARK, monitor);
 
