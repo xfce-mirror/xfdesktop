@@ -27,9 +27,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfdesktop\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-12-07 01:02+0100\n"
+"POT-Creation-Date: 2026-12-07 13:07+0100\n"
 "PO-Revision-Date: 2013-07-02 20:50+0000\n"
-"Last-Translator: SZERVÁC  Libre art  Attila  Libre art, 2022\n"
+"Last-Translator: max mint, 2026\n"
 "Language-Team: Hungarian (http://app.transifex.com/xfce/xfdesktop/language/hu/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -86,12 +86,12 @@ msgid "Create _Folder"
 msgstr "_Mappa létrehozása"
 
 #: common/xfdesktop-keyboard-shortcuts.c:104
-#: src/xfdesktop-file-icon-manager.c:1980
+#: src/xfdesktop-file-icon-manager.c:2002
 msgid "Create _Document"
 msgstr "_Dokumentum létrehozása"
 
 #: common/xfdesktop-keyboard-shortcuts.c:105
-#: src/xfdesktop-file-icon-manager.c:2038
+#: src/xfdesktop-file-icon-manager.c:2060
 #: src/xfdesktop-special-file-icon.c:372 src/xfdesktop-volume-icon.c:746
 msgid "_Open"
 msgstr "_Megnyitás"
@@ -117,17 +117,17 @@ msgid "_Rename"
 msgstr "Átne_vezés"
 
 #: common/xfdesktop-keyboard-shortcuts.c:111
-#: src/xfdesktop-file-icon-manager.c:2184
+#: src/xfdesktop-file-icon-manager.c:2206
 msgid "Cu_t"
 msgstr "_Kivágás"
 
 #: common/xfdesktop-keyboard-shortcuts.c:113
-#: src/xfdesktop-file-icon-manager.c:2192
+#: src/xfdesktop-file-icon-manager.c:2214
 msgid "_Copy"
 msgstr "_Másolás"
 
 #: common/xfdesktop-keyboard-shortcuts.c:115
-#: src/xfdesktop-file-icon-manager.c:2171
+#: src/xfdesktop-file-icon-manager.c:2193
 msgid "_Paste"
 msgstr "_Beilleszt"
 
@@ -136,7 +136,7 @@ msgid "Paste _Into Folder"
 msgstr "Be_illesztés mappába"
 
 #: common/xfdesktop-keyboard-shortcuts.c:118
-#: src/xfdesktop-file-icon-manager.c:2215
+#: src/xfdesktop-file-icon-manager.c:2237
 msgid "Mo_ve to Trash"
 msgstr "Áthelyezés a K_ukába"
 
@@ -146,7 +146,7 @@ msgid "_Empty Trash"
 msgstr "_Kuka ürítése"
 
 #: common/xfdesktop-keyboard-shortcuts.c:122
-#: src/xfdesktop-file-icon-manager.c:2224
+#: src/xfdesktop-file-icon-manager.c:2246
 msgid "_Delete"
 msgstr "_Töröl"
 
@@ -234,7 +234,7 @@ msgstr "Párbeszédablak mozgatása arra a képernyőre, amelyet be szeretne ál
 #: settings/xfdesktop-background-settings.c:738
 #, c-format
 msgid "Wallpaper for %s on %s"
-msgstr ""
+msgstr "Háttérkép ehhez: %s, ezen: %s"
 
 #: settings/xfdesktop-background-settings.c:745
 msgid ""
@@ -317,16 +317,16 @@ msgid "Arrange icons"
 msgstr "Ikonok rendezése"
 
 #. printf is to be translator-friendly
-#: settings/xfdesktop-icon-settings.c:92 src/xfdesktop-file-icon-manager.c:822
-#: src/xfdesktop-file-icon-manager.c:1382
+#: settings/xfdesktop-icon-settings.c:92 src/xfdesktop-file-icon-manager.c:823
+#: src/xfdesktop-file-icon-manager.c:1383
 #, c-format
 msgid "Unable to launch \"%s\":"
 msgstr "„%s” nem indítható:"
 
-#: settings/xfdesktop-icon-settings.c:93 src/xfdesktop-file-icon-manager.c:824
-#: src/xfdesktop-file-icon-manager.c:1067
-#: src/xfdesktop-file-icon-manager.c:1115
-#: src/xfdesktop-file-icon-manager.c:1384 src/xfdesktop-file-utils.c:578
+#: settings/xfdesktop-icon-settings.c:93 src/xfdesktop-file-icon-manager.c:825
+#: src/xfdesktop-file-icon-manager.c:1068
+#: src/xfdesktop-file-icon-manager.c:1116
+#: src/xfdesktop-file-icon-manager.c:1385 src/xfdesktop-file-utils.c:578
 #: src/xfdesktop-file-utils.c:1461 src/xfdesktop-file-utils.c:1486
 #: src/xfdesktop-file-utils.c:1596 src/xfdesktop-file-utils.c:1660
 msgid "Launch Error"
@@ -334,11 +334,11 @@ msgstr "Indítási hiba"
 
 #: settings/xfdesktop-icon-settings.c:95
 #: settings/xfdesktop-settings-ui.glade:198
-#: src/xfdesktop-file-icon-manager.c:760 src/xfdesktop-file-icon-manager.c:826
-#: src/xfdesktop-file-icon-manager.c:1071
-#: src/xfdesktop-file-icon-manager.c:1119
-#: src/xfdesktop-file-icon-manager.c:1386
-#: src/xfdesktop-file-icon-manager.c:3986 src/xfdesktop-file-utils.c:581
+#: src/xfdesktop-file-icon-manager.c:761 src/xfdesktop-file-icon-manager.c:827
+#: src/xfdesktop-file-icon-manager.c:1072
+#: src/xfdesktop-file-icon-manager.c:1120
+#: src/xfdesktop-file-icon-manager.c:1387
+#: src/xfdesktop-file-icon-manager.c:4008 src/xfdesktop-file-utils.c:581
 #: src/xfdesktop-file-utils.c:698 src/xfdesktop-file-utils.c:753
 #: src/xfdesktop-file-utils.c:817 src/xfdesktop-file-utils.c:878
 #: src/xfdesktop-file-utils.c:939 src/xfdesktop-file-utils.c:987
@@ -771,73 +771,77 @@ msgstr "\"Törlés\" lehetőség megjelenítése a helyi menüben"
 msgid "_Arrange folders before files"
 msgstr "_Mappák a fájlok előtt"
 
-#: settings/xfdesktop-settings-ui.glade:1321
+#: settings/xfdesktop-settings-ui.glade:1317
+msgid "Always auto-assign icon _layouts to new monitors"
+msgstr "Mindig rendeljen automatikusan ikon_elrendezéseket az új monitorokhoz"
+
+#: settings/xfdesktop-settings-ui.glade:1338
 msgid "General"
 msgstr "Általános"
 
-#: settings/xfdesktop-settings-ui.glade:1350
+#: settings/xfdesktop-settings-ui.glade:1367
 msgid "Show _emblems on file icons"
-msgstr ""
+msgstr "_Emblémák megjelenítése a fájlikonokon"
 
-#: settings/xfdesktop-settings-ui.glade:1355
+#: settings/xfdesktop-settings-ui.glade:1372
 msgid ""
 "Unchecking this hides all of the emblems below, without changing their "
 "individual settings."
-msgstr ""
+msgstr "A jelölőnégyzet törlésével az alábbi összes embléma elrejtésre kerül anélkül, hogy az egyéni beállításaik megváltoznának."
 
-#: settings/xfdesktop-settings-ui.glade:1368
+#: settings/xfdesktop-settings-ui.glade:1385
 msgid "Show user-assi_gned emblems"
-msgstr ""
+msgstr "Felhasználó által _hozzárendelt emblémák megjelenítése"
 
-#: settings/xfdesktop-settings-ui.glade:1373
+#: settings/xfdesktop-settings-ui.glade:1390
 msgid ""
 "Select this option to show emblems that were manually assigned to a file, "
 "e.g. via Thunar's Properties dialog."
-msgstr ""
+msgstr "Jelölje be ezt a lehetőséget a fájlhoz kézzel (például a Thunar Tulajdonságok párbeszédablakában) hozzárendelt emblémák megjelenítéséhez."
 
-#: settings/xfdesktop-settings-ui.glade:1387
+#: settings/xfdesktop-settings-ui.glade:1404
 msgid "Show _symlink emblem"
-msgstr ""
+msgstr "_Szimbolikus link embléma megjelenítése"
 
-#: settings/xfdesktop-settings-ui.glade:1392
+#: settings/xfdesktop-settings-ui.glade:1409
 msgid ""
 "Select this option to overlay an emblem on desktop icons that are symbolic "
 "links."
-msgstr ""
+msgstr "Válassza ezt a lehetőséget, ha emblémát szeretne megjeleníteni a szimbolikus linkekre mutató asztali ikonokon."
 
-#: settings/xfdesktop-settings-ui.glade:1406
+#: settings/xfdesktop-settings-ui.glade:1423
 msgid "Show _read-only emblem"
-msgstr ""
+msgstr "Í_rásvédett embléma megjelenítése"
 
-#: settings/xfdesktop-settings-ui.glade:1411
+#: settings/xfdesktop-settings-ui.glade:1428
 msgid ""
 "Select this option to overlay an emblem on desktop icons for files you don't"
 " have permission to write to."
-msgstr ""
+msgstr "Válassza ezt a lehetőséget, ha emblémát szeretne megjeleníteni az olyan fájlok asztali ikonjain, amelyekhez nincs írási jogosultsága."
 
-#: settings/xfdesktop-settings-ui.glade:1425
+#: settings/xfdesktop-settings-ui.glade:1442
 msgid "Show _unreadable emblem"
-msgstr ""
+msgstr "_Olvashatatlan embléma megjelenítése"
 
-#: settings/xfdesktop-settings-ui.glade:1430
+#: settings/xfdesktop-settings-ui.glade:1447
 msgid ""
 "Select this option to overlay an emblem on desktop icons for files you don't"
 " have permission to read."
-msgstr ""
+msgstr "Válassza ezt a lehetőséget, ha emblémát szeretne megjeleníteni az olyan fájlok asztali ikonjain, amelyekhez nincs olvasási jogosultsága."
 
-#: settings/xfdesktop-settings-ui.glade:1448
+#: settings/xfdesktop-settings-ui.glade:1465
 msgid "Emblems"
 msgstr "Matricák"
 
-#: settings/xfdesktop-settings-ui.glade:1492
+#: settings/xfdesktop-settings-ui.glade:1509
 msgid "Default Icons"
 msgstr "Alapértelmezett ikonok"
 
-#: settings/xfdesktop-settings-ui.glade:1522
+#: settings/xfdesktop-settings-ui.glade:1539
 msgid "_File/Launcher Icons"
 msgstr "Fájl/indítóikonok"
 
-#: settings/xfdesktop-settings-ui.glade:1548
+#: settings/xfdesktop-settings-ui.glade:1565
 msgid "_Keyboard Shortcuts"
 msgstr "_Gyorsbillentyűk"
 
@@ -943,178 +947,178 @@ msgstr "Asztali fájlikonok: %s\n"
 #: src/xfdesktop-application.c:1355
 #, c-format
 msgid "%s is already running"
-msgstr ""
+msgstr "A következő program már fut: %s"
 
-#: src/xfdesktop-file-icon-manager.c:757 src/xfdesktop-file-utils.c:749
+#: src/xfdesktop-file-icon-manager.c:758 src/xfdesktop-file-utils.c:749
 #: src/xfdesktop-file-utils.c:813
 msgid "Rename Error"
 msgstr "Átnevezési hiba"
 
-#: src/xfdesktop-file-icon-manager.c:758 src/xfdesktop-file-utils.c:814
+#: src/xfdesktop-file-icon-manager.c:759 src/xfdesktop-file-utils.c:814
 msgid "The files could not be renamed"
 msgstr "A fájlokat nem lehet átnevezni"
 
-#: src/xfdesktop-file-icon-manager.c:759
+#: src/xfdesktop-file-icon-manager.c:760
 msgid "None of the icons selected support being renamed."
 msgstr "A kiválasztott ikonok nem támogatják az átnevezést."
 
-#: src/xfdesktop-file-icon-manager.c:1017
+#: src/xfdesktop-file-icon-manager.c:1018
 #, c-format
 msgid "_Open With \"%s\""
 msgstr "Megnyitás e_zzel: „%s”"
 
-#: src/xfdesktop-file-icon-manager.c:1020
+#: src/xfdesktop-file-icon-manager.c:1021
 #, c-format
 msgid "Open With \"%s\""
 msgstr "Megnyitás ezzel: „%s”"
 
-#: src/xfdesktop-file-icon-manager.c:1069
-#: src/xfdesktop-file-icon-manager.c:1117
+#: src/xfdesktop-file-icon-manager.c:1070
+#: src/xfdesktop-file-icon-manager.c:1118
 msgid ""
 "Unable to launch \"xfce-desktop-item-edit\", which is required to create and"
 " edit launchers and links on the desktop."
 msgstr "Nem sikerült elindítani az \"xfce-desktop-item-edit\" alkalmazást, amely az asztalon lévő indítóikonok és hivatkozások létrehozásához és szerkesztéséhez szükséges."
 
-#: src/xfdesktop-file-icon-manager.c:1655
+#: src/xfdesktop-file-icon-manager.c:1672
 msgid "Choose Monitor Configuration"
 msgstr "Monitorkonfiguráció kiválasztása"
 
-#: src/xfdesktop-file-icon-manager.c:1658
+#: src/xfdesktop-file-icon-manager.c:1674
 #, c-format
 msgid ""
 "Would you like to assign an existing desktop icon layout to monitor "
 "<b>%s</b>?"
 msgstr "Hozzárendeli a meglévő asztaliikon-elrendezést a(z) <b>%s</b>  monitorhoz?"
 
-#: src/xfdesktop-file-icon-manager.c:1666
+#: src/xfdesktop-file-icon-manager.c:1682
 msgid "Monitors"
 msgstr "Monitorok"
 
-#: src/xfdesktop-file-icon-manager.c:1940
+#: src/xfdesktop-file-icon-manager.c:1962
 msgid "_Open all"
 msgstr "Ö_sszes megnyitása"
 
-#: src/xfdesktop-file-icon-manager.c:1952
+#: src/xfdesktop-file-icon-manager.c:1974
 msgid "Create _Launcher..."
 msgstr "In_dítóikon létrehozása…"
 
-#: src/xfdesktop-file-icon-manager.c:1962
+#: src/xfdesktop-file-icon-manager.c:1984
 msgid "Create _URL Link..."
 msgstr "URL _hivatkozás létrehozása…"
 
-#: src/xfdesktop-file-icon-manager.c:1972
+#: src/xfdesktop-file-icon-manager.c:1994
 msgid "Create _Folder..."
 msgstr "_Mappa létrehozása…"
 
-#: src/xfdesktop-file-icon-manager.c:2011
+#: src/xfdesktop-file-icon-manager.c:2033
 msgid "No templates installed"
 msgstr "Nincsenek telepítve sablonok"
 
-#: src/xfdesktop-file-icon-manager.c:2029
+#: src/xfdesktop-file-icon-manager.c:2051
 msgid "_Empty File"
 msgstr "Ü_res fájl"
 
-#: src/xfdesktop-file-icon-manager.c:2038
+#: src/xfdesktop-file-icon-manager.c:2060
 msgid "_Open All"
 msgstr "Összes megnyitása"
 
-#: src/xfdesktop-file-icon-manager.c:2051
+#: src/xfdesktop-file-icon-manager.c:2073
 msgid "_Execute"
 msgstr "_Végrehajtás"
 
-#: src/xfdesktop-file-icon-manager.c:2064
+#: src/xfdesktop-file-icon-manager.c:2086
 msgid "Edit _Launcher"
 msgstr "_Indítóikon szerkesztése"
 
-#: src/xfdesktop-file-icon-manager.c:2112
+#: src/xfdesktop-file-icon-manager.c:2134
 msgid "Ope_n With"
 msgstr "Megnyitás _ezzel…"
 
-#: src/xfdesktop-file-icon-manager.c:2140
-#: src/xfdesktop-file-icon-manager.c:2157
+#: src/xfdesktop-file-icon-manager.c:2162
+#: src/xfdesktop-file-icon-manager.c:2179
 msgid "Ope_n With Other Application..."
 msgstr "Megnyitás _más alkalmazással…"
 
-#: src/xfdesktop-file-icon-manager.c:2148
+#: src/xfdesktop-file-icon-manager.c:2170
 msgid "Set Defa_ult Application..."
 msgstr "_Alapértelmezett alkalmazás beállítása…"
 
-#: src/xfdesktop-file-icon-manager.c:2204
+#: src/xfdesktop-file-icon-manager.c:2226
 msgid "Paste Into Folder"
 msgstr "Beillesztés mappába"
 
-#: src/xfdesktop-file-icon-manager.c:2235
+#: src/xfdesktop-file-icon-manager.c:2257
 msgid "_Rename..."
 msgstr "Á_tnevezés…"
 
-#: src/xfdesktop-file-icon-manager.c:2286
+#: src/xfdesktop-file-icon-manager.c:2308
 msgid "_Open in New Window"
 msgstr "Megnyitás új _ablakban"
 
-#: src/xfdesktop-file-icon-manager.c:2293
+#: src/xfdesktop-file-icon-manager.c:2315
 #: src/xfdesktop-window-icon-manager.c:305
 msgid "Arrange Desktop _Icons"
 msgstr "Asztali ikonok _rendezése"
 
-#: src/xfdesktop-file-icon-manager.c:2308
+#: src/xfdesktop-file-icon-manager.c:2330
 #: src/xfdesktop-window-icon-manager.c:319
 msgid "_Next Background"
 msgstr "_Következő háttér"
 
-#: src/xfdesktop-file-icon-manager.c:2318
+#: src/xfdesktop-file-icon-manager.c:2340
 #: src/xfdesktop-window-icon-manager.c:332
 msgid "Desktop _Settings..."
 msgstr "_Asztal beállításai…"
 
-#: src/xfdesktop-file-icon-manager.c:2325 src/xfdesktop-volume-icon.c:808
+#: src/xfdesktop-file-icon-manager.c:2347 src/xfdesktop-volume-icon.c:808
 msgid "_Properties..."
 msgstr "T_ulajdonságok…"
 
-#: src/xfdesktop-file-icon-manager.c:3387
+#: src/xfdesktop-file-icon-manager.c:3409
 #, c-format
 msgid "Failed to save dropped file to '%s'"
 msgstr "Az ide dobott fájl mentése sikertelen: „%s”"
 
-#: src/xfdesktop-file-icon-manager.c:3389
+#: src/xfdesktop-file-icon-manager.c:3411
 msgid "Drop Failure"
 msgstr "Sikertelen ejtés"
 
-#: src/xfdesktop-file-icon-manager.c:3393
+#: src/xfdesktop-file-icon-manager.c:3415
 #: src/xfdesktop-icon-view-manager.c:489
 msgid "_OK"
 msgstr "_OK"
 
-#: src/xfdesktop-file-icon-manager.c:3835
+#: src/xfdesktop-file-icon-manager.c:3857
 msgid "Copy _Here"
 msgstr "Másolás i_de"
 
-#: src/xfdesktop-file-icon-manager.c:3836
+#: src/xfdesktop-file-icon-manager.c:3858
 msgid "_Move Here"
 msgstr "Á_thelyezés ide"
 
-#: src/xfdesktop-file-icon-manager.c:3837
+#: src/xfdesktop-file-icon-manager.c:3859
 msgid "_Link Here"
 msgstr "_Linkelés ide"
 
-#: src/xfdesktop-file-icon-manager.c:3862 src/xfdesktop-file-utils.c:1148
+#: src/xfdesktop-file-icon-manager.c:3884 src/xfdesktop-file-utils.c:1148
 #: src/xfdesktop-icon-view-manager.c:488
 msgid "_Cancel"
 msgstr "_Mégse"
 
-#: src/xfdesktop-file-icon-manager.c:3959
+#: src/xfdesktop-file-icon-manager.c:3981
 #, c-format
 msgid "Could not create the desktop folder \"%s\""
 msgstr "Nem hozható létre az asztal mappa („%s”)"
 
-#: src/xfdesktop-file-icon-manager.c:3967
+#: src/xfdesktop-file-icon-manager.c:3989
 msgid "Failed to load the desktop folder"
 msgstr "Az asztal mappa betöltése meghiúsult"
 
-#: src/xfdesktop-file-icon-manager.c:3976
+#: src/xfdesktop-file-icon-manager.c:3998
 msgid "A desktop file icon error occurred"
 msgstr "Hiba történt az asztali fájlikonnal"
 
-#: src/xfdesktop-file-icon-manager.c:3980
+#: src/xfdesktop-file-icon-manager.c:4002
 msgid "Desktop Folder Error"
 msgstr "Asztal mappa hiba"
 
@@ -1468,12 +1472,12 @@ msgstr "Program _futtatása…"
 
 #: src/xfdesktop.desktop.in:4
 msgid "Xfce Desktop Manager"
-msgstr ""
+msgstr "Xfce asztalkezelő"
 
 #: src/xfdesktop.desktop.in:5
 msgid "Displays desktop background, menu, and icons"
-msgstr ""
+msgstr "Megjeleníti az asztal hátterét, a menüt és az ikonokat"
 
 #: src/xfdesktop.desktop.in:12
 msgid "desktop;background;wallpaper;xfce;"
-msgstr ""
+msgstr "asztal;háttér;háttérkép;xfce;"
