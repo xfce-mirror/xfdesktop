@@ -2979,14 +2979,16 @@ select_drag_action(MonitorData *mdata, GdkDragContext *context, GList *src_files
 
             for (GList *l = src_files; l != NULL; l = l->next) {
                 GFile *src_file = G_FILE(l->data);
+                // Querying web addresses blocks until the server answers.
+                gboolean is_web = g_file_has_uri_scheme(src_file, "http") || g_file_has_uri_scheme(src_file, "https");
 
-                GFile *parent = g_file_get_parent(src_file);
+                GFile *parent = is_web ? NULL : g_file_get_parent(src_file);
                 gboolean parent_writable = parent != NULL && file_is_writable_cached(parent_writable_cache, parent);
                 if (parent != NULL) {
                     g_object_unref(parent);
                 }
 
-                GFileInfo *src_file_info = g_file_query_info(src_file, "id::filesystem", G_FILE_QUERY_INFO_NONE, NULL, NULL);
+                GFileInfo *src_file_info = is_web ? NULL : g_file_query_info(src_file, "id::filesystem", G_FILE_QUERY_INFO_NONE, NULL, NULL);
                 gboolean on_same_filesystem = src_file_info != NULL
                     && files_are_on_same_filesystem(src_file_info, dest_file_info);
                 if (src_file_info != NULL) {
