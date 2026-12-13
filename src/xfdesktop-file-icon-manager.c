@@ -2979,18 +2979,26 @@ select_drag_action(MonitorData *mdata, GdkDragContext *context, GList *src_files
 
             for (GList *l = src_files; l != NULL; l = l->next) {
                 GFile *src_file = G_FILE(l->data);
+                gboolean is_local = g_file_has_uri_scheme(src_file, "file") || g_file_has_uri_scheme(src_file, "trash");
+                // Querying web addresses blocks until the server answers.
+                gboolean is_web = g_file_has_uri_scheme(src_file, "http") || g_file_has_uri_scheme(src_file, "https");
+                gboolean parent_writable = FALSE;
+                gboolean on_same_filesystem = FALSE;
 
-                GFile *parent = g_file_get_parent(src_file);
-                gboolean parent_writable = parent != NULL && file_is_writable_cached(parent_writable_cache, parent);
-                if (parent != NULL) {
-                    g_object_unref(parent);
+                if (is_local || (dest_is_trash && !is_web)) {
+                    GFile *parent = g_file_get_parent(src_file);
+                    parent_writable = parent != NULL && file_is_writable_cached(parent_writable_cache, parent);
+                    if (parent != NULL) {
+                        g_object_unref(parent);
+                    }
                 }
 
-                GFileInfo *src_file_info = g_file_query_info(src_file, "id::filesystem", G_FILE_QUERY_INFO_NONE, NULL, NULL);
-                gboolean on_same_filesystem = src_file_info != NULL
-                    && files_are_on_same_filesystem(src_file_info, dest_file_info);
-                if (src_file_info != NULL) {
-                    g_object_unref(src_file_info);
+                if (is_local) {
+                    GFileInfo *src_file_info = g_file_query_info(src_file, "id::filesystem", G_FILE_QUERY_INFO_NONE, NULL, NULL);
+                    on_same_filesystem = src_file_info != NULL && files_are_on_same_filesystem(src_file_info, dest_file_info);
+                    if (src_file_info != NULL) {
+                        g_object_unref(src_file_info);
+                    }
                 }
 
                 DBG("parent_writable=%d, on_same_fs=%d", parent_writable, on_same_filesystem);
