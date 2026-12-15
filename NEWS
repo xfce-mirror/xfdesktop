@@ -1,3 +1,54 @@
+4.21.2 (2026-12-15)
+======
+- Use same xfconf string canonicalization in settings & xfdesktop
+- Run monitor number->name migration every time monitors-changed fires
+- Fix incorrect migration of xfce-teal image filename
+- Don't freeze when dragging a web address over the desktop
+- Save the image, not its link, when dropping from Firefox
+- Move monitors-changed handling into an idle function
+- Add clang-format config
+- Fix computing monitor area from wrong geometry
+- I18n: Update po/LINGUAS list
+- Make the "always auto-assign" checkbox work properly
+- Use the monitor description instead of index in the settings dialog
+- Update background settings when the window changes monitors
+- Avoid multiple config chooser dialogs & guard against stale monitors
+- Update geometry and display name when assigning monitor config
+- When assigning a monitor to a config, remove it from other configs
+- Fix drops on the desktop doing nothing on Wayland
+- Fix icons dropped on an empty spot landing in the wrong column
+- Fix thumbnail large size support test
+- Wayland: preserve icon positions at startup
+- Fix dropping images on the desktop on Wayland
+- Remove unused unconditional `gdkx.h` include in `windowlist.c`
+- I18n: Update po/LINGUAS list
+- gobject-linter: Fix strcmp_explicit_comparison
+- gobject-linter: Fix use_explicit_default_flags
+- gobject-linter: Fix use_g_steal_pointer
+- gobject-linter: Fix use_g_string_free_and_steal
+- gobject-linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix use_g_source_once
+- gobject-linter: Fix missing_implementation
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix matching_declare_define
+- gobject-linter: Fix property_switch_exhaustiveness
+- gobject-linter: Fix missing_autoptr_cleanup
+- build: Bump requirements for Xfce 4.22
+- Translation Updates:
+  Albanian, Amharic, Arabic, Armenian (Armenia), Asturian, Azerbaijani,
+  Azerbaijani (Azerbaijan), Basque, Belarusian, Belarusian (Tarask),
+  Bulgarian, Catalan, Chinese (China), Chinese (Hong Kong), Chinese
+  (Taiwan), Croatian, Czech, Danish, Dutch, Eastern Armenian, English
+  (Australia), English (Canada), English (United Kingdom), Estonian,
+  Finnish, French, Galician, Georgian, German, Greek, Hebrew,
+  Hungarian, Icelandic, Indonesian, Interlingue, Italian, Japanese,
+  Kabyle, Kazakh, Korean, Lao, Latin, Latvian, Lithuanian, Malay,
+  Norwegian Bokmål, Norwegian Nynorsk, Occitan (post 1500), Persian
+  (Iran), Polish, Portuguese, Portuguese (Brazil), Romanian, Russian,
+  Serbian, Slovenian, Spanish, Swedish, Tatar, Thai, Turkish,
+  Ukrainian, Uyghur, Venetian, Vietnamese
+
 4.21.1 (2026-10-10)
 ======
 - Fix incorrect filename in po/POTFILES
