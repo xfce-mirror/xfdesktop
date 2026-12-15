@@ -49,6 +49,13 @@
 
 #include "xfdesktop-common.h"
 
+// characters allowed in xfconf property name segments
+#define PROPERTY_NAME_CHARS \
+    "abcdefghijklmnopqrstuvwxyz" \
+    "ABCDEFGHIJKLMNOPQRSTUVWXYZ" \
+    "0123456789" \
+    "_-:.,[]{}<>"
+
 // Allow building with glib 2.72 (these appear first in 2.74).
 #define XFDESKTOP_G_DEFINE_ENUM_VALUE(EnumValue, EnumNick) \
   { EnumValue, #EnumValue, EnumNick }
@@ -139,12 +146,11 @@ xfce_translate_image_styles(gint input)
 
 
 /*
- * xfdesktop_remove_whitspaces:
- * remove all whitespaces from string (not only trailing or leading)
+ * remove_whitespace:
+ * remove all whitespace from string in place (not only trailing or leading)
  */
-gchar*
-xfdesktop_remove_whitspaces(gchar* str)
-{
+static gchar *
+remove_whitespace(gchar *str) {
     gchar* dest;
     guint offs, curr;
 
@@ -161,6 +167,28 @@ xfdesktop_remove_whitspaces(gchar* str)
     }
 
     return str;
+}
+
+
+/**
+ * xfdesktop_property_name_from_monitor_connector:
+ * @connector: A monitor connector name.
+ *
+ * Builds the name a monitor is stored under in the backdrop configuration.
+ *
+ * Normally we'd just replace all invalid chars with '_', but previous code
+ * removed all whitespace rather than replacing, so to avoid breaking those
+ * names, we do it in two passes, removing whitespace first, and then replacing
+ * invalid chars with underscores.
+ *
+ * Return value: (transfer full): The property name component for @connector.
+ **/
+gchar *
+xfdesktop_property_name_from_monitor_connector(const gchar *connector) {
+    g_return_val_if_fail(connector != NULL, NULL);
+
+    gchar *name = g_strdup(connector);
+    return g_strcanon(remove_whitespace(name), PROPERTY_NAME_CHARS, '_');
 }
 
 
@@ -422,7 +450,7 @@ xfdesktop_debug_set(gboolean debug)
 }
 
 #define LAST_SETTINGS_MIGRATION_PROP "/last-settings-migration-version"
-#define CUR_SETTINGS_MIGRATION_VERSION 1
+#define CUR_SETTINGS_MIGRATION_VERSION 2
 
 static gboolean
 maybe_migrate_gdkcolor(XfconfChannel *channel,
@@ -529,6 +557,7 @@ fixup_image_filename(XfconfChannel *channel, const gchar *property_name, const G
     static const gchar *to_svg[] = {
         BACKGROUNDS_DIR "/xfce-stripes.png",
         BACKGROUNDS_DIR "/xfce-teal.png",
+        BACKGROUNDS_DIR "/xfce-teal.jpg",
         BACKGROUNDS_DIR "/xfce-verticals.png",
     };
 
@@ -549,18 +578,18 @@ fixup_image_filename(XfconfChannel *channel, const gchar *property_name, const G
     }
 }
 
-// NB: this can only successfully migrate for monitors that are currently plugged in
+// This runs whenver monitors-changed fires, because we can only migrate a
+// monitor once it's plugged in.
 void
-xfdesktop_migrate_backdrop_settings(GdkDisplay *display, XfconfChannel *channel) {
-    guint migration_version = xfconf_channel_get_uint(channel, LAST_SETTINGS_MIGRATION_PROP, 0);
+xfdesktop_migrate_numeric_monitor_settings(XfwScreen *screen, XfconfChannel *channel) {
+    g_return_if_fail(XFW_IS_SCREEN(screen));
+    g_return_if_fail(XFCONF_IS_CHANNEL(channel));
 
-    if (migration_version < 1) {
-        XfwScreen *xfw_screen = xfw_screen_get_default();
-        XfwWorkspaceManager *workspace_manager = xfw_screen_get_workspace_manager(xfw_screen);
-        gint n_workspaces = g_list_length(xfw_workspace_manager_list_workspaces(workspace_manager));
-        g_object_unref(xfw_screen);
+    XfwWorkspaceManager *workspace_manager = xfw_screen_get_workspace_manager(screen);
+    gint n_workspaces = g_list_length(xfw_workspace_manager_list_workspaces(workspace_manager));
 
-        gint n_monitors = gdk_display_get_n_monitors(display);
+    if (n_workspaces > 0) {
+        GList *monitors = xfw_screen_get_monitors(screen);
         GHashTable *backdrop_properties = xfconf_channel_get_properties(channel, "/backdrop");
 
         GHashTableIter iter;
@@ -579,9 +608,10 @@ xfdesktop_migrate_backdrop_settings(GdkDisplay *display, XfconfChannel *channel)
                     monitor_num >= 0 &&
                     setting_name != NULL)
                 {
-                    if (monitor_num < n_monitors) {
-                        GdkMonitor *monitor = gdk_display_get_monitor(display, monitor_num);
-                        const gchar *monitor_name = gdk_monitor_get_model(monitor);
+                    XfwMonitor *monitor = g_list_nth_data(monitors, monitor_num);
+
+                    if (monitor != NULL) {
+                        const gchar *monitor_name = xfw_monitor_get_connector(monitor);
 
                         if (!maybe_migrate_gdkcolor(channel, name, value, screen_num, monitor_name, setting_name, n_workspaces) &&
                             !maybe_migrate_image_show(channel, name, value, screen_num, monitor_name, setting_name, n_workspaces))
@@ -605,27 +635,41 @@ xfdesktop_migrate_backdrop_settings(GdkDisplay *display, XfconfChannel *channel)
                                 g_free(new_name);
                             }
                         }
+
+                        xfconf_channel_reset_property(channel, name, FALSE);
                     } else {
-                        g_message("Unable to migrate old setting %s; monitor %d is not currently attached", name, monitor_num);
+                        XF_DEBUG("not migrating %s; monitor %d is not currently attached", name, monitor_num);
                     }
 
-                    xfconf_channel_reset_property(channel, name, FALSE);
-                }
-
-                if (setting_name != NULL) {
-                    free(setting_name);
+                    if (setting_name != NULL) {
+                        free(setting_name);
+                    }
                 }
             }
         }
 
         g_hash_table_destroy(backdrop_properties);
+    } else {
+        XF_DEBUG("no workspaces known yet; not migrating legacy backdrop settings");
+    }
+}
 
-        // Fetch them again because the names of properties may have changed
-        backdrop_properties = xfconf_channel_get_properties(channel, "/backdrop");
+void
+xfdesktop_migrate_backdrop_settings(XfconfChannel *channel) {
+    guint migration_version = xfconf_channel_get_uint(channel, LAST_SETTINGS_MIGRATION_PROP, 0);
+
+    if (migration_version < 2) {
+        GHashTable *backdrop_properties = xfconf_channel_get_properties(channel, "/backdrop");
+
+        GHashTableIter iter;
         g_hash_table_iter_init(&iter, backdrop_properties);
+
+        gchar *name;
+        GValue *value;
         while (g_hash_table_iter_next(&iter, (gpointer)&name, (gpointer)&value)) {
-            fixup_image_filename(channel,name, value);
+            fixup_image_filename(channel, name, value);
         }
+
         g_hash_table_destroy(backdrop_properties);
     }
 

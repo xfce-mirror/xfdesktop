@@ -991,6 +991,10 @@ monitors_changed_idled(gpointer data) {
 
     app->monitors_changed_idle_id = 0;
 
+    if (app->channel != NULL) {
+        xfdesktop_migrate_numeric_monitor_settings(app->screen, app->channel);
+    }
+
 #ifdef ENABLE_DESKTOP_ICONS
     XfdesktopIconViewManager *manager = app->icon_view_manager;
 
@@ -1169,7 +1173,7 @@ xfdesktop_application_start(XfdesktopApplication *app)
     }
 
     if (app->channel != NULL) {
-        xfdesktop_migrate_backdrop_settings(gdk_display_get_default(), app->channel);
+        xfdesktop_migrate_backdrop_settings(app->channel);
     }
 
     app->backdrop_manager = xfdesktop_backdrop_manager_new(app->screen, app->channel);
