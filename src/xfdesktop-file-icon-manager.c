@@ -2979,7 +2979,8 @@ select_drag_action(MonitorData *mdata, GdkDragContext *context, GList *src_files
 
             for (GList *l = src_files; l != NULL; l = l->next) {
                 GFile *src_file = G_FILE(l->data);
-                gboolean is_local = g_file_has_uri_scheme(src_file, "file") || g_file_has_uri_scheme(src_file, "trash");
+                gboolean src_in_trash = g_file_has_uri_scheme(src_file, "trash");
+                gboolean is_local = g_file_has_uri_scheme(src_file, "file") || src_in_trash;
                 // Querying web addresses blocks until the server answers.
                 gboolean is_web = g_file_has_uri_scheme(src_file, "http") || g_file_has_uri_scheme(src_file, "https");
                 gboolean parent_writable = FALSE;
@@ -3007,6 +3008,9 @@ select_drag_action(MonitorData *mdata, GdkDragContext *context, GList *src_files
                     // is on the same file system as our destination, so _MOVE
                     // is possible, though we still may need to check more
                     // files.
+                    // (note that trash is a different (virtual) filesystem,
+                    // so this does not catch situations with the source in
+                    // the trash.)
                     suggested_action = GDK_ACTION_MOVE;
                 } else {
                     // If the src file's parent is not writable (meaning we
@@ -3014,6 +3018,10 @@ select_drag_action(MonitorData *mdata, GdkDragContext *context, GList *src_files
                     if (dest_is_trash) {
                         // ... and the dest is trash, we can't really do anything here.
                         actions = 0;
+                        break;
+                    } else if (src_in_trash) {
+                        // copying or linking out of the trash doesn't make sense.
+                        suggested_action = GDK_ACTION_MOVE;
                         break;
                     } else {
                         // ... and if the src file and the destination are on
