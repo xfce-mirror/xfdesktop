@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfdesktop\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-12-07 01:02+0100\n"
+"POT-Creation-Date: 2026-12-07 13:07+0100\n"
 "PO-Revision-Date: 2013-07-02 20:50+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Latin (http://app.transifex.com/xfce/xfdesktop/language/la/)\n"
@@ -35,7 +35,7 @@ msgstr "Ostende prōximum fundum"
 
 #: common/xfdesktop-keyboard-shortcuts.c:84
 msgid "_Activate Icon"
-msgstr "_Āctīvā īcōnem"
+msgstr "_Āctīvā īconem"
 
 #: common/xfdesktop-keyboard-shortcuts.c:89
 msgid "_Toggle Cursor Icon"
@@ -47,7 +47,7 @@ msgstr "Sēlige omni_a"
 
 #: common/xfdesktop-keyboard-shortcuts.c:92
 msgid "U_nselect All"
-msgstr "Sēlēctiō_nem tolle"
+msgstr "Tolle _omnem sēlēctiōnem"
 
 #: common/xfdesktop-keyboard-shortcuts.c:93
 msgid "A_rrange Icons"
@@ -63,15 +63,15 @@ msgstr "_Claude fenestram"
 
 #: common/xfdesktop-keyboard-shortcuts.c:103
 msgid "Create _Folder"
-msgstr "Creā D_īrēctōrium"
+msgstr "Creā _directōrium"
 
 #: common/xfdesktop-keyboard-shortcuts.c:104
-#: src/xfdesktop-file-icon-manager.c:1980
+#: src/xfdesktop-file-icon-manager.c:2002
 msgid "Create _Document"
 msgstr "Creā _Documentum"
 
 #: common/xfdesktop-keyboard-shortcuts.c:105
-#: src/xfdesktop-file-icon-manager.c:2038
+#: src/xfdesktop-file-icon-manager.c:2060
 #: src/xfdesktop-special-file-icon.c:372 src/xfdesktop-volume-icon.c:746
 msgid "_Open"
 msgstr "_Aperī"
@@ -90,49 +90,49 @@ msgstr "Aperī _Domum"
 
 #: common/xfdesktop-keyboard-shortcuts.c:109
 msgid "Open _Trash"
-msgstr "Aperī _pūrgāmenta"
+msgstr "Aperī _purgāmenta"
 
 #: common/xfdesktop-keyboard-shortcuts.c:110
 msgid "_Rename"
-msgstr "_Mūtā nōmen"
+msgstr "_Trānsnōminā"
 
 #: common/xfdesktop-keyboard-shortcuts.c:111
-#: src/xfdesktop-file-icon-manager.c:2184
+#: src/xfdesktop-file-icon-manager.c:2206
 msgid "Cu_t"
 msgstr "_Secā"
 
 #: common/xfdesktop-keyboard-shortcuts.c:113
-#: src/xfdesktop-file-icon-manager.c:2192
+#: src/xfdesktop-file-icon-manager.c:2214
 msgid "_Copy"
 msgstr "_Duplicā"
 
 #: common/xfdesktop-keyboard-shortcuts.c:115
-#: src/xfdesktop-file-icon-manager.c:2171
+#: src/xfdesktop-file-icon-manager.c:2193
 msgid "_Paste"
 msgstr "_Īnsere"
 
 #: common/xfdesktop-keyboard-shortcuts.c:117
 msgid "Paste _Into Folder"
-msgstr "_Īnsere in dīrēctōrium"
+msgstr "_Īnsere in directōrium"
 
 #: common/xfdesktop-keyboard-shortcuts.c:118
-#: src/xfdesktop-file-icon-manager.c:2215
+#: src/xfdesktop-file-icon-manager.c:2237
 msgid "Mo_ve to Trash"
-msgstr "Mo_vē ad pūrgāmenta"
+msgstr "Mo_vē ad purgāmenta"
 
 #: common/xfdesktop-keyboard-shortcuts.c:121
 #: src/xfdesktop-special-file-icon.c:388
 msgid "_Empty Trash"
-msgstr "Dēlē pūrgām_enta"
+msgstr "_Evacuā cistam purgāmentōrum"
 
 #: common/xfdesktop-keyboard-shortcuts.c:122
-#: src/xfdesktop-file-icon-manager.c:2224
+#: src/xfdesktop-file-icon-manager.c:2246
 msgid "_Delete"
 msgstr "_Dēlē"
 
 #: common/xfdesktop-keyboard-shortcuts.c:125
 msgid "Show _Hidden Files"
-msgstr "Monstrā P_licās Occultās"
+msgstr "Ostende _plicās occultās"
 
 #: common/xfdesktop-keyboard-shortcuts.c:126
 msgid "_Properties"
@@ -148,11 +148,11 @@ msgstr "NUMERUS RECEPTĀCULĪ"
 
 #: settings/main.c:97
 msgid "Version information"
-msgstr "Notitiae dē versiōne"
+msgstr "Infōrmātiō dē versiōne"
 
 #: settings/main.c:98 src/xfdesktop-application.c:286
 msgid "Enable debug messages"
-msgstr "Āctīvā nūntiōs ad vitia investiganda"
+msgstr "Permitte nūntiōs ad menda investiganda"
 
 #: settings/main.c:110
 #, c-format
@@ -161,16 +161,16 @@ msgstr "Scrībe '%s --help' ut praecepta ūsūs videās."
 
 #: settings/main.c:122 src/xfdesktop-application.c:1270
 msgid "The Xfce development team. All rights reserved."
-msgstr "Grex prōgrammātōrum Xfce. Omnia iūra reservāta sunt."
+msgstr "Grex programmātōrum Xfce. Omnia iūra reservāta sunt."
 
 #: settings/main.c:123 src/xfdesktop-application.c:1271
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr "Quaesō, vitia ad <%s> nūntiā."
+msgstr "Quaesō, menda ad <%s> nūntiā."
 
 #: settings/main.c:129
 msgid "Desktop Settings"
-msgstr "optiōnēs mēnsae"
+msgstr "Optiōnēs mēnsae"
 
 #: settings/main.c:131
 msgid "Unable to contact settings server"
@@ -182,7 +182,7 @@ msgstr "Exī"
 
 #: settings/xfdesktop-background-settings.c:246
 msgid "Choose the folder to select wallpapers from."
-msgstr "Sēlige dīrēctōrium imāginum fundī."
+msgstr "Sēlige directōrium imāginum fundī."
 
 #: settings/xfdesktop-background-settings.c:463
 #, c-format
@@ -196,7 +196,7 @@ msgstr "<b>%s</b>\nGenus: %s\nMagnitūdō: %s"
 #: settings/xfdesktop-background-settings.c:627
 #, c-format
 msgid "Unable to load images from folder \"%s\""
-msgstr "Imāginēs ex dīrēctōriō \"%s\" legī nōn possunt."
+msgstr "Imāginēs ex directōriō \"%s\" legī nōn possunt."
 
 #. Multi-monitor single workspace
 #. Single monitor and per workspace wallpaper
@@ -247,7 +247,7 @@ msgstr "Plicae imāginum"
 #. Change the title of the file chooser dialog
 #: settings/xfdesktop-background-settings.c:2013
 msgid "Select a Directory"
-msgstr "Sēlige dīrēctōrium"
+msgstr "Sēlige directōrium"
 
 #: settings/xfdesktop-file-icon-settings.c:90
 #: src/xfdesktop-special-file-icon.c:269 src/xfdesktop-special-file-icon.c:307
@@ -262,7 +262,7 @@ msgstr "Systēma Plicārum"
 #: settings/xfdesktop-file-icon-settings.c:94
 #: src/xfdesktop-special-file-icon.c:273
 msgid "Trash"
-msgstr "Pūrgāmenta"
+msgstr "Purgāmenta"
 
 #: settings/xfdesktop-file-icon-settings.c:96
 msgid "Devices"
@@ -274,7 +274,7 @@ msgstr "Opēs per rēte commūnicātae"
 
 #: settings/xfdesktop-file-icon-settings.c:100
 msgid "Removable Disks and Drives"
-msgstr "Discī et apparātūs mōbilēs"
+msgstr "Discī et apparātūs removēbilēs"
 
 #: settings/xfdesktop-file-icon-settings.c:102
 msgid "Fixed Disks and Drives"
@@ -297,16 +297,16 @@ msgid "Arrange icons"
 msgstr "Ōrdinā īconēs"
 
 #. printf is to be translator-friendly
-#: settings/xfdesktop-icon-settings.c:92 src/xfdesktop-file-icon-manager.c:822
-#: src/xfdesktop-file-icon-manager.c:1382
+#: settings/xfdesktop-icon-settings.c:92 src/xfdesktop-file-icon-manager.c:823
+#: src/xfdesktop-file-icon-manager.c:1383
 #, c-format
 msgid "Unable to launch \"%s\":"
 msgstr "\"%s\" incipī nōn potest:"
 
-#: settings/xfdesktop-icon-settings.c:93 src/xfdesktop-file-icon-manager.c:824
-#: src/xfdesktop-file-icon-manager.c:1067
-#: src/xfdesktop-file-icon-manager.c:1115
-#: src/xfdesktop-file-icon-manager.c:1384 src/xfdesktop-file-utils.c:578
+#: settings/xfdesktop-icon-settings.c:93 src/xfdesktop-file-icon-manager.c:825
+#: src/xfdesktop-file-icon-manager.c:1068
+#: src/xfdesktop-file-icon-manager.c:1116
+#: src/xfdesktop-file-icon-manager.c:1385 src/xfdesktop-file-utils.c:578
 #: src/xfdesktop-file-utils.c:1461 src/xfdesktop-file-utils.c:1486
 #: src/xfdesktop-file-utils.c:1596 src/xfdesktop-file-utils.c:1660
 msgid "Launch Error"
@@ -314,11 +314,11 @@ msgstr "Error in incipiendō"
 
 #: settings/xfdesktop-icon-settings.c:95
 #: settings/xfdesktop-settings-ui.glade:198
-#: src/xfdesktop-file-icon-manager.c:760 src/xfdesktop-file-icon-manager.c:826
-#: src/xfdesktop-file-icon-manager.c:1071
-#: src/xfdesktop-file-icon-manager.c:1119
-#: src/xfdesktop-file-icon-manager.c:1386
-#: src/xfdesktop-file-icon-manager.c:3986 src/xfdesktop-file-utils.c:581
+#: src/xfdesktop-file-icon-manager.c:761 src/xfdesktop-file-icon-manager.c:827
+#: src/xfdesktop-file-icon-manager.c:1072
+#: src/xfdesktop-file-icon-manager.c:1120
+#: src/xfdesktop-file-icon-manager.c:1387
+#: src/xfdesktop-file-icon-manager.c:4008 src/xfdesktop-file-utils.c:581
 #: src/xfdesktop-file-utils.c:698 src/xfdesktop-file-utils.c:753
 #: src/xfdesktop-file-utils.c:817 src/xfdesktop-file-utils.c:878
 #: src/xfdesktop-file-utils.c:939 src/xfdesktop-file-utils.c:987
@@ -400,7 +400,7 @@ msgstr "Per omnia monitōria extenta"
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:172
 #: src/xfdesktop-monitor-chooser-ui.glade:34
 msgid "Apply"
-msgstr "Adhibe"
+msgstr "Adhibē"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:187
 msgid "St_yle:"
@@ -436,7 +436,7 @@ msgstr "Adhibē ad omnēs āreās _labōris"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:287
 msgid "_Folder:"
-msgstr "_Dīrēctōrium:"
+msgstr "_Directōrium:"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:301
 msgid "C_olor:"
@@ -449,7 +449,7 @@ msgstr "M_ūtā fundum "
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:375
 msgid ""
 "Automatically select a different background from the current directory."
-msgstr "Automāticē alium fundum ex hōc dīrēctōriō sēlige."
+msgstr "Automāticē alium fundum ex hōc directōriō sēlige."
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:391
 msgid "Specify how often the background will change."
@@ -495,7 +495,7 @@ msgstr "Ōrdō fo_rtuītus"
 msgid ""
 "Randomly selects another image from the same directory when the wallpaper is"
 " to cycle."
-msgstr "Cum fundus mūtātur, Xfce aliam imāginem ex eōdem dīrēctōriō fortuītō sēligit."
+msgstr "Cum fundus mūtātur, Xfce aliam imāginem ex eōdem directōriō fortuītō sēligit."
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:450
 msgid "_Pause video if window overlaps desktop"
@@ -533,11 +533,11 @@ msgstr "Control"
 
 #: settings/xfdesktop-settings-ui.glade:120
 msgid "Minimized application icons"
-msgstr "Īcōnēs applicātiōnum reductārum"
+msgstr "Īconēs applicātiōnum reductārum"
 
 #: settings/xfdesktop-settings-ui.glade:123
 msgid "File/launcher icons"
-msgstr "Īcōnēs plicārum et iaculātōrum"
+msgstr "Īconēs plicārum et iaculātōrum"
 
 #: settings/xfdesktop-settings-ui.glade:134
 msgid "Top Left Vertical"
@@ -581,7 +581,7 @@ msgstr "_Fundus"
 
 #: settings/xfdesktop-settings-ui.glade:271
 msgid "Include applications menu on _desktop right click"
-msgstr "Monstrā indicem applicātiōnum cum _dextram bullam mūris in mēnsā premis."
+msgstr "Ostende indicem applicātiōnum cum _dextrā bullā mūris in mēnsā premis"
 
 #: settings/xfdesktop-settings-ui.glade:304
 msgid "_Button:"
@@ -589,11 +589,11 @@ msgstr "_Bulla:"
 
 #: settings/xfdesktop-settings-ui.glade:338
 msgid "Mo_difier:"
-msgstr "Mū_tātor:"
+msgstr "Clāvis _mūtāns:"
 
 #: settings/xfdesktop-settings-ui.glade:376
 msgid "Show _application icons in menu"
-msgstr "Monstrā īconēs _applicātiōnum in indice"
+msgstr "Ostende īconēs _applicātiōnum in indice"
 
 #: settings/xfdesktop-settings-ui.glade:398
 msgid "_Edit desktop menu"
@@ -605,7 +605,7 @@ msgstr "<b>Index Mēnsae</b>"
 
 #: settings/xfdesktop-settings-ui.glade:461
 msgid "Show _window list menu on desktop middle click"
-msgstr "Monstrā indicem _fenestrārum cum mediam bullam mūris in mēnsā premis"
+msgstr "Ostende indicem _fenestrārum cum mediā bullā mūris in mēnsā premis"
 
 #: settings/xfdesktop-settings-ui.glade:494
 msgid "B_utton:"
@@ -613,11 +613,11 @@ msgstr "B_ulla:"
 
 #: settings/xfdesktop-settings-ui.glade:528
 msgid "Modi_fier:"
-msgstr "Mūtāto_r:"
+msgstr "Clāvis mū_tāns:"
 
 #: settings/xfdesktop-settings-ui.glade:566
 msgid "Sh_ow application icons in menu"
-msgstr "Monstrā īcōnēs _applicātiōnum in indice"
+msgstr "Ostende īconēs _applicātiōnum in indice"
 
 #: settings/xfdesktop-settings-ui.glade:583
 msgid "List windows on a_ll workspaces"
@@ -625,7 +625,7 @@ msgstr "Ēnumerā fenestrās in _omnibus āreīs labōris"
 
 #: settings/xfdesktop-settings-ui.glade:600
 msgid "Show workspace _names in list"
-msgstr "Monstrā _nōmina āreārum labōris in indice"
+msgstr "Ostende _nōmina āreārum labōris in indice"
 
 #: settings/xfdesktop-settings-ui.glade:623
 msgid "Use _submenus for the windows in each workspace"
@@ -633,15 +633,15 @@ msgstr "Ūtere _subindicibus prō fenestrīs singulārum āreārum labōris"
 
 #: settings/xfdesktop-settings-ui.glade:646
 msgid "Show s_ticky windows only in active workspace"
-msgstr "Monstrā fenestrās _affīxās tantum in āreā labōris āctīvā"
+msgstr "Ostende fenestrās _affīxās tantum in āreā labōris actuōsā"
 
 #: settings/xfdesktop-settings-ui.glade:662
 msgid "Show a section listing all _urgent windows on other workspaces"
-msgstr "Monstrā indicem omnium fenestrārum _urgentium in aliīs āreīs labōris."
+msgstr "Ostende indicem omnium fenestrārum _urgentium in aliīs āreīs labōris"
 
 #: settings/xfdesktop-settings-ui.glade:678
 msgid "Show a_dd and remove workspace options in list"
-msgstr "Monstrā in indice optiōnēs «A_dde āream labōris» et «Removē āream labōris»"
+msgstr "Ostende in indice optiōnēs «A_dde āream labōris» et «Removē āream labōris»"
 
 #: settings/xfdesktop-settings-ui.glade:707
 msgid "<b>Window List Menu</b>"
@@ -661,7 +661,7 @@ msgstr "Magnitūdō īconi_s:"
 
 #: settings/xfdesktop-settings-ui.glade:829
 msgid "48"
-msgstr "XLVIII"
+msgstr "48"
 
 #: settings/xfdesktop-settings-ui.glade:840
 msgid "Fo_nt size:"
@@ -669,19 +669,19 @@ msgstr "Mag_nitūdō typī:"
 
 #: settings/xfdesktop-settings-ui.glade:860
 msgid "12"
-msgstr "XII"
+msgstr "12"
 
 #: settings/xfdesktop-settings-ui.glade:871
 msgid "Show icon toolt_ips. Size:"
-msgstr "Monstrā suggestūs _īconum. Magnitūdō:"
+msgstr "Ostende suggestūs _īconum. Magnitūdō:"
 
 #: settings/xfdesktop-settings-ui.glade:890
 msgid "Size of the tooltip preview image."
-msgstr "Magnitūdō imāginis praevisae in suggestū."
+msgstr "Magnitūdō praevīsī imāginis in suggestū."
 
 #: settings/xfdesktop-settings-ui.glade:892
 msgid "64"
-msgstr "LXIV"
+msgstr "64"
 
 #: settings/xfdesktop-settings-ui.glade:903
 msgid "Font co_lor:"
@@ -689,7 +689,7 @@ msgstr "Co_lor litterārum:"
 
 #: settings/xfdesktop-settings-ui.glade:941
 msgid "Label bac_kground color:"
-msgstr "Color _fundī titulī:"
+msgstr "Color _fundī īnscrīptiōnis:"
 
 #: settings/xfdesktop-settings-ui.glade:984
 msgid "<b>Appearance</b>"
@@ -701,11 +701,11 @@ msgstr "_Dīrēctiō collocātiōnis:"
 
 #: settings/xfdesktop-settings-ui.glade:1059
 msgid "Show icons only on _primary display"
-msgstr "Monstrā īconēs tantum in monitōriō _prīmāriō"
+msgstr "Ostende īconēs tantum in monitōriō _prīmāriō"
 
 #: settings/xfdesktop-settings-ui.glade:1074
 msgid "Single click to _activate items"
-msgstr "Semel preme ut rēs _āctīvēs"
+msgstr "Ūnā pressiōne rēs _āctīvā"
 
 #: settings/xfdesktop-settings-ui.glade:1090
 msgid "_Underline text on hover"
@@ -721,109 +721,113 @@ msgstr "Mōrēs"
 
 #: settings/xfdesktop-settings-ui.glade:1150
 msgid "Desktop _Icons"
-msgstr "_Īconēs Mēnsae"
+msgstr "_Īconēs mēnsae"
 
 #: settings/xfdesktop-settings-ui.glade:1204
 msgid ""
 "File/Launcher icons are not enabled. You can enable them from the \"Desktop "
 "Icons\" tab."
-msgstr "Īconēs plicārum et iaculātōrum nōn āctīvae sunt. Eās in tabulā \"Īconēs mēnsae\" āctīvāre potes."
+msgstr "Īconēs plicārum et iaculātōrum nōn permissae sunt. Eās in lingulā \"Īconēs mēnsae\" permittere potes."
 
 #: settings/xfdesktop-settings-ui.glade:1250
 msgid "Show hidden files on the desktop"
-msgstr "Monstrā plicās occultās in mēnsā"
+msgstr "Ostende plicās occultās in mēnsā"
 
 #: settings/xfdesktop-settings-ui.glade:1266
 msgid "Show t_humbnails"
-msgstr "Monstrā _miniātūrās"
+msgstr "Ostende _miniātūrās"
 
 #: settings/xfdesktop-settings-ui.glade:1271
 msgid ""
 "Select this option to display preview-able files on the desktop as "
 "automatically generated thumbnail icons."
-msgstr "Monstrā plicās in mēnsā ut miniātūrās, sī fierī potest. Xfce miniātūrās automāticē creat."
+msgstr "Sēlige hanc optiōnem ut plicae quās praevīdēre potes in mēnsā ut miniātūrae automāticē ostendantur."
 
 #: settings/xfdesktop-settings-ui.glade:1283
 msgid "Show \"Delete\" option in file context menu"
-msgstr "Monstrā optiōnem «Dēlē» in indice contextuālī plicae"
+msgstr "Ostende optiōnem «Dēlē» in indice contextūs plicae"
 
 #: settings/xfdesktop-settings-ui.glade:1300
 msgid "_Arrange folders before files"
 msgstr "_Ōrdinā directōria ante plicās"
 
-#: settings/xfdesktop-settings-ui.glade:1321
+#: settings/xfdesktop-settings-ui.glade:1317
+msgid "Always auto-assign icon _layouts to new monitors"
+msgstr ""
+
+#: settings/xfdesktop-settings-ui.glade:1338
 msgid "General"
 msgstr "Generālis"
 
-#: settings/xfdesktop-settings-ui.glade:1350
+#: settings/xfdesktop-settings-ui.glade:1367
 msgid "Show _emblems on file icons"
-msgstr "Monstrā _īnsignia in īcōnibus plicārum"
+msgstr "Ostende _īnsignia in īconibus plicārum"
 
-#: settings/xfdesktop-settings-ui.glade:1355
+#: settings/xfdesktop-settings-ui.glade:1372
 msgid ""
 "Unchecking this hides all of the emblems below, without changing their "
 "individual settings."
 msgstr "Sī hanc optiōnem tollis, Xfce omnia īnsignia īnfrā cēlat. Optiōnēs singulōrum īnsignium nōn mūtat."
 
-#: settings/xfdesktop-settings-ui.glade:1368
+#: settings/xfdesktop-settings-ui.glade:1385
 msgid "Show user-assi_gned emblems"
-msgstr "Monstrā īnsignia ab ūsōre _attribūta"
+msgstr "Ostende īnsignia ab ūsōre _attribūta"
 
-#: settings/xfdesktop-settings-ui.glade:1373
+#: settings/xfdesktop-settings-ui.glade:1390
 msgid ""
 "Select this option to show emblems that were manually assigned to a file, "
 "e.g. via Thunar's Properties dialog."
-msgstr "Monstrā īnsignia quae ūsor plicae attribuit, exemplī grātiā in fenestrā Proprietātum Thunar."
+msgstr "Sēlige hanc optiōnem ut īnsignia ab ūsōre plicae attribūta ostendantur, exemplī grātiā in fenestrā proprietātum Thunar."
 
-#: settings/xfdesktop-settings-ui.glade:1387
+#: settings/xfdesktop-settings-ui.glade:1404
 msgid "Show _symlink emblem"
-msgstr "Monstrā īnsigne _vinculī symbolicī"
+msgstr "Ostende īnsigne _vinculī symbolicī"
 
-#: settings/xfdesktop-settings-ui.glade:1392
+#: settings/xfdesktop-settings-ui.glade:1409
 msgid ""
 "Select this option to overlay an emblem on desktop icons that are symbolic "
 "links."
-msgstr "Monstrā īnsigne in īconibus vinculōrum symbolicōrum in mēnsā."
+msgstr "Ostende īnsigne in īconibus vinculōrum symbolicōrum in mēnsā."
 
-#: settings/xfdesktop-settings-ui.glade:1406
+#: settings/xfdesktop-settings-ui.glade:1423
 msgid "Show _read-only emblem"
-msgstr "Monstrā īnsigne plicārum in quās scrībere _nōn licet"
+msgstr "Ostende īnsigne plicārum in quās scrībere _nōn licet"
 
-#: settings/xfdesktop-settings-ui.glade:1411
+#: settings/xfdesktop-settings-ui.glade:1428
 msgid ""
 "Select this option to overlay an emblem on desktop icons for files you don't"
 " have permission to write to."
-msgstr "Monstrā īnsigne in īconibus plicārum in quās scrībere nōn licet."
+msgstr "Ostende īnsigne in īconibus plicārum in quās scrībere nōn licet."
 
-#: settings/xfdesktop-settings-ui.glade:1425
+#: settings/xfdesktop-settings-ui.glade:1442
 msgid "Show _unreadable emblem"
-msgstr "Monstrā īnsigne plicārum quae legī nōn _possunt"
+msgstr "Ostende īnsigne plicārum quae legī nōn _possunt"
 
-#: settings/xfdesktop-settings-ui.glade:1430
+#: settings/xfdesktop-settings-ui.glade:1447
 msgid ""
 "Select this option to overlay an emblem on desktop icons for files you don't"
 " have permission to read."
-msgstr "Monstrā īnsigne in īconibus plicārum quās legere nōn licet."
+msgstr "Ostende īnsigne in īconibus plicārum quās legere nōn licet."
 
-#: settings/xfdesktop-settings-ui.glade:1448
+#: settings/xfdesktop-settings-ui.glade:1465
 msgid "Emblems"
-msgstr "Īnsigna"
+msgstr "Īnsignia"
 
-#: settings/xfdesktop-settings-ui.glade:1492
+#: settings/xfdesktop-settings-ui.glade:1509
 msgid "Default Icons"
-msgstr "Īcōnēs Praedēsignātae"
+msgstr "Īconēs praedēsignātae"
 
-#: settings/xfdesktop-settings-ui.glade:1522
+#: settings/xfdesktop-settings-ui.glade:1539
 msgid "_File/Launcher Icons"
-msgstr "Īcōnēs _plicārum et iaculātōrum"
+msgstr "Īconēs _plicārum et iaculātōrum"
 
-#: settings/xfdesktop-settings-ui.glade:1548
+#: settings/xfdesktop-settings-ui.glade:1565
 msgid "_Keyboard Shortcuts"
 msgstr "_Compendia clāviātūrae"
 
 #: settings/xfdesktop-settings.desktop.in:5
 msgid "Set desktop background and menu and icon behavior"
-msgstr "Cōnstitue fundum mēnsae, indicem et mōrēs īcōnum"
+msgstr "Cōnstitue fundum mēnsae, indicem et mōrēs īconum"
 
 #: settings/xfdesktop-settings.desktop.in:17
 msgid "desktop;background;wallpaper;settings;xfce;"
@@ -843,11 +847,11 @@ msgstr "Xfce īnsertum «gtk» GStreamerī nōn invēnit. Hoc īnsertum necessā
 
 #: src/xfce-desktop.c:1340
 msgid "Unable to create gstreamer video player"
-msgstr "Reproductōrem pelliculārum GStreamer creāre nōn potuit"
+msgstr "Reprōductōrem pelliculārum GStreamer creāre nōn potuit"
 
 #: src/xfdesktop-application.c:278
 msgid "Display version information"
-msgstr "Monstrā notitiās dē versiōne"
+msgstr "Ostende infōrmātiōnem dē versiōne"
 
 #: src/xfdesktop-application.c:279
 msgid "Reload all settings"
@@ -859,19 +863,19 @@ msgstr "Trānsī ad prōximam imāginem mēnsae in praesentī āreā labōris"
 
 #: src/xfdesktop-application.c:281
 msgid "Pop up the menu (at the current mouse position)"
-msgstr "Monstrā indicem (in locō ubi mūs nunc est)."
+msgstr "Ostende indicem (in locō ubi mūs nunc est)."
 
 #: src/xfdesktop-application.c:282
 msgid "Pop up the window list (at the current mouse position)"
-msgstr "Monstrā indicem fenestrārum (in locō ubi mūs nunc est)"
+msgstr "Ostende indicem fenestrārum (in locō ubi mūs nunc est)"
 
 #: src/xfdesktop-application.c:284
 msgid "Automatically arrange all the icons on the desktop"
-msgstr "Automāticē ōrdinā omnēs īcōnēs in mēnsā"
+msgstr "Automāticē ōrdinā omnēs īconēs in mēnsā"
 
 #: src/xfdesktop-application.c:287
 msgid "Disable debug messages"
-msgstr "Supprime nūntiōs ad vitia investiganda"
+msgstr "Vetā nūntiōs ad menda investiganda"
 
 #: src/xfdesktop-application.c:289
 msgid "Do not wait for a window manager on startup"
@@ -879,12 +883,12 @@ msgstr "Nōlī in initiō administrātōrem fenestrārum exspectāre"
 
 #: src/xfdesktop-application.c:291
 msgid "Cause xfdesktop to quit"
-msgstr "Fac xfdesktop exīre"
+msgstr "Fac ut xfdesktop exeat"
 
 #: src/xfdesktop-application.c:1263
 #, c-format
 msgid "This is %s version %s, running on Xfce %s.\n"
-msgstr "Hoc est %s, versiō %s, in Xfce %s currit.\n"
+msgstr "Hoc est %s, versiō %s. In Xfce %s currit.\n"
 
 #: src/xfdesktop-application.c:1265
 #, c-format
@@ -903,205 +907,205 @@ msgstr "    Index Mēnsae:        %s\n"
 #: src/xfdesktop-application.c:1276 src/xfdesktop-application.c:1283
 #: src/xfdesktop-application.c:1290
 msgid "enabled"
-msgstr "in ūsū"
+msgstr "permissum"
 
 #: src/xfdesktop-application.c:1278 src/xfdesktop-application.c:1285
 #: src/xfdesktop-application.c:1292
 msgid "disabled"
-msgstr "nōn in ūsū"
+msgstr "vetitum"
 
 #: src/xfdesktop-application.c:1281
 #, c-format
 msgid "    Desktop Icons:       %s\n"
-msgstr "     Īconēs Mēnsae:       %s\n"
+msgstr "    Īconēs mēnsae:       %s\n"
 
 #: src/xfdesktop-application.c:1288
 #, c-format
 msgid "    Desktop File Icons:  %s\n"
-msgstr "    Īcōnēs plicārum mēnsae:  %s\n"
+msgstr "    Īconēs plicārum mēnsae:  %s\n"
 
 #: src/xfdesktop-application.c:1355
 #, c-format
 msgid "%s is already running"
 msgstr "%s iam currit"
 
-#: src/xfdesktop-file-icon-manager.c:757 src/xfdesktop-file-utils.c:749
+#: src/xfdesktop-file-icon-manager.c:758 src/xfdesktop-file-utils.c:749
 #: src/xfdesktop-file-utils.c:813
 msgid "Rename Error"
-msgstr "Error mūtātiōnis nōminis"
+msgstr "Error trānsnōminātiōnis"
 
-#: src/xfdesktop-file-icon-manager.c:758 src/xfdesktop-file-utils.c:814
+#: src/xfdesktop-file-icon-manager.c:759 src/xfdesktop-file-utils.c:814
 msgid "The files could not be renamed"
-msgstr "Nōmina plicārum mūtārī nōn potuērunt"
+msgstr "Plicae trānsnōminārī nōn potuērunt"
 
-#: src/xfdesktop-file-icon-manager.c:759
+#: src/xfdesktop-file-icon-manager.c:760
 msgid "None of the icons selected support being renamed."
-msgstr "Nōmina īconum sēlēctārum mūtārī nōn possunt."
+msgstr "Nūlla īcōn sēlēcta trānsnōminārī potest."
 
-#: src/xfdesktop-file-icon-manager.c:1017
+#: src/xfdesktop-file-icon-manager.c:1018
 #, c-format
 msgid "_Open With \"%s\""
-msgstr "_Aperī Cum \"%s\""
+msgstr "_Aperī cum \"%s\""
 
-#: src/xfdesktop-file-icon-manager.c:1020
+#: src/xfdesktop-file-icon-manager.c:1021
 #, c-format
 msgid "Open With \"%s\""
-msgstr "Aperī Cum \"%s\""
+msgstr "Aperī cum \"%s\""
 
-#: src/xfdesktop-file-icon-manager.c:1069
-#: src/xfdesktop-file-icon-manager.c:1117
+#: src/xfdesktop-file-icon-manager.c:1070
+#: src/xfdesktop-file-icon-manager.c:1118
 msgid ""
 "Unable to launch \"xfce-desktop-item-edit\", which is required to create and"
 " edit launchers and links on the desktop."
 msgstr "Programma \"xfce-desktop-item-edit\" incipī nōn potuit. Sine hōc programmā iaculātōrēs et vincula in mēnsā creāre aut mūtāre nōn potes."
 
-#: src/xfdesktop-file-icon-manager.c:1655
+#: src/xfdesktop-file-icon-manager.c:1672
 msgid "Choose Monitor Configuration"
-msgstr "Sēlige cōnfigūrātiōnem monitōriōrum"
+msgstr "Sēlige dispositiōnem monitōriōrum"
 
-#: src/xfdesktop-file-icon-manager.c:1658
+#: src/xfdesktop-file-icon-manager.c:1674
 #, c-format
 msgid ""
 "Would you like to assign an existing desktop icon layout to monitor "
 "<b>%s</b>?"
-msgstr "Vīsne ōrdinātiōnem īcōnum mēnsae iam exsistentem mōnitōriō <b>%s</b> attribuere?"
+msgstr "Vīsne ōrdinātiōnem īconum mēnsae iam exsistentem monitōriō <b>%s</b> attribuere?"
 
-#: src/xfdesktop-file-icon-manager.c:1666
+#: src/xfdesktop-file-icon-manager.c:1682
 msgid "Monitors"
-msgstr "Mōnitōria"
+msgstr "Monitōria"
 
-#: src/xfdesktop-file-icon-manager.c:1940
+#: src/xfdesktop-file-icon-manager.c:1962
 msgid "_Open all"
 msgstr "_Aperī omnia"
 
-#: src/xfdesktop-file-icon-manager.c:1952
+#: src/xfdesktop-file-icon-manager.c:1974
 msgid "Create _Launcher..."
 msgstr "Creā iacu_lātōrem..."
 
-#: src/xfdesktop-file-icon-manager.c:1962
+#: src/xfdesktop-file-icon-manager.c:1984
 msgid "Create _URL Link..."
 msgstr "Creā vinculum ad _URL..."
 
-#: src/xfdesktop-file-icon-manager.c:1972
+#: src/xfdesktop-file-icon-manager.c:1994
 msgid "Create _Folder..."
-msgstr "Creā _Directōrium..."
+msgstr "Creā _directōrium..."
 
-#: src/xfdesktop-file-icon-manager.c:2011
+#: src/xfdesktop-file-icon-manager.c:2033
 msgid "No templates installed"
 msgstr "Nūlla exemplāria īnstallāta sunt"
 
-#: src/xfdesktop-file-icon-manager.c:2029
+#: src/xfdesktop-file-icon-manager.c:2051
 msgid "_Empty File"
 msgstr "_Vacua plica"
 
-#: src/xfdesktop-file-icon-manager.c:2038
+#: src/xfdesktop-file-icon-manager.c:2060
 msgid "_Open All"
 msgstr "_Aperī omnia"
 
-#: src/xfdesktop-file-icon-manager.c:2051
+#: src/xfdesktop-file-icon-manager.c:2073
 msgid "_Execute"
 msgstr "_Exsequere"
 
-#: src/xfdesktop-file-icon-manager.c:2064
+#: src/xfdesktop-file-icon-manager.c:2086
 msgid "Edit _Launcher"
 msgstr "Mūtā iacu_lātōrem"
 
-#: src/xfdesktop-file-icon-manager.c:2112
+#: src/xfdesktop-file-icon-manager.c:2134
 msgid "Ope_n With"
-msgstr "Aperī _Cum"
+msgstr "Aperī _cum"
 
-#: src/xfdesktop-file-icon-manager.c:2140
-#: src/xfdesktop-file-icon-manager.c:2157
+#: src/xfdesktop-file-icon-manager.c:2162
+#: src/xfdesktop-file-icon-manager.c:2179
 msgid "Ope_n With Other Application..."
-msgstr "Aperī Cum Aliā Applicātiō_ne…"
+msgstr "Aperī cum aliā applicātiō_ne…"
 
-#: src/xfdesktop-file-icon-manager.c:2148
+#: src/xfdesktop-file-icon-manager.c:2170
 msgid "Set Defa_ult Application..."
-msgstr "Cōnstitue Applicātiōnem _Praedēsignātam..."
+msgstr "Cōnstitue applicātiōnem _praedēsignātam..."
 
-#: src/xfdesktop-file-icon-manager.c:2204
+#: src/xfdesktop-file-icon-manager.c:2226
 msgid "Paste Into Folder"
-msgstr "Īnsere in dīrēctōrium"
+msgstr "Īnsere in directōrium"
 
-#: src/xfdesktop-file-icon-manager.c:2235
+#: src/xfdesktop-file-icon-manager.c:2257
 msgid "_Rename..."
-msgstr "_Mūtā nōmen..."
+msgstr "_Trānsnōminā..."
 
-#: src/xfdesktop-file-icon-manager.c:2286
+#: src/xfdesktop-file-icon-manager.c:2308
 msgid "_Open in New Window"
 msgstr "_Aperī in Novā Fenestrā"
 
-#: src/xfdesktop-file-icon-manager.c:2293
+#: src/xfdesktop-file-icon-manager.c:2315
 #: src/xfdesktop-window-icon-manager.c:305
 msgid "Arrange Desktop _Icons"
 msgstr "Ōrd_inā Īconēs mēnsae"
 
-#: src/xfdesktop-file-icon-manager.c:2308
+#: src/xfdesktop-file-icon-manager.c:2330
 #: src/xfdesktop-window-icon-manager.c:319
 msgid "_Next Background"
 msgstr "_Prōximus Fundus"
 
-#: src/xfdesktop-file-icon-manager.c:2318
+#: src/xfdesktop-file-icon-manager.c:2340
 #: src/xfdesktop-window-icon-manager.c:332
 msgid "Desktop _Settings..."
 msgstr "_Optiōnēs Mēnsae..."
 
-#: src/xfdesktop-file-icon-manager.c:2325 src/xfdesktop-volume-icon.c:808
+#: src/xfdesktop-file-icon-manager.c:2347 src/xfdesktop-volume-icon.c:808
 msgid "_Properties..."
 msgstr "_Proprietātēs..."
 
-#: src/xfdesktop-file-icon-manager.c:3387
+#: src/xfdesktop-file-icon-manager.c:3409
 #, c-format
 msgid "Failed to save dropped file to '%s'"
 msgstr "Plica dēmissa in '%s' servārī nōn potuit."
 
-#: src/xfdesktop-file-icon-manager.c:3389
+#: src/xfdesktop-file-icon-manager.c:3411
 msgid "Drop Failure"
-msgstr "Dēmissiō dēfēcit"
+msgstr "Error in dēmittendō"
 
-#: src/xfdesktop-file-icon-manager.c:3393
+#: src/xfdesktop-file-icon-manager.c:3415
 #: src/xfdesktop-icon-view-manager.c:489
 msgid "_OK"
 msgstr "_Satis"
 
-#: src/xfdesktop-file-icon-manager.c:3835
+#: src/xfdesktop-file-icon-manager.c:3857
 msgid "Copy _Here"
 msgstr "_Duplicā hīc"
 
-#: src/xfdesktop-file-icon-manager.c:3836
+#: src/xfdesktop-file-icon-manager.c:3858
 msgid "_Move Here"
 msgstr "_Movē hīc"
 
-#: src/xfdesktop-file-icon-manager.c:3837
+#: src/xfdesktop-file-icon-manager.c:3859
 msgid "_Link Here"
 msgstr "Creā vincu_lum hīc"
 
-#: src/xfdesktop-file-icon-manager.c:3862 src/xfdesktop-file-utils.c:1148
+#: src/xfdesktop-file-icon-manager.c:3884 src/xfdesktop-file-utils.c:1148
 #: src/xfdesktop-icon-view-manager.c:488
 msgid "_Cancel"
-msgstr "_Abrogā"
+msgstr "_Rescinde"
 
-#: src/xfdesktop-file-icon-manager.c:3959
+#: src/xfdesktop-file-icon-manager.c:3981
 #, c-format
 msgid "Could not create the desktop folder \"%s\""
 msgstr "Directōrium mēnsae \"%s\" creārī nōn potuit"
 
-#: src/xfdesktop-file-icon-manager.c:3967
+#: src/xfdesktop-file-icon-manager.c:3989
 msgid "Failed to load the desktop folder"
 msgstr "Directōrium mēnsae legī nōn potuit"
 
-#: src/xfdesktop-file-icon-manager.c:3976
+#: src/xfdesktop-file-icon-manager.c:3998
 msgid "A desktop file icon error occurred"
-msgstr "Error in īcōne plicae mēnsae accidit"
+msgstr "Error in īcone plicae mēnsae accidit"
 
-#: src/xfdesktop-file-icon-manager.c:3980
+#: src/xfdesktop-file-icon-manager.c:4002
 msgid "Desktop Folder Error"
 msgstr "Error directōriī mēnsae"
 
 #: src/xfdesktop-file-icon-model.c:605
 msgid ""
 "A normal file with the same name already exists. Please delete or rename it."
-msgstr "Plica ōrdināria eōdem nōmine iam exstat. Quaesō eam dēlē aut eī nōmen mūtā."
+msgstr "Plica ōrdināria eōdem nōmine iam exstat. Quaesō eam dēlē aut trānsnōminā."
 
 #. TRANSLATORS: file was modified less than one day ago
 #: src/xfdesktop-file-utils.c:178
@@ -1151,7 +1155,7 @@ msgstr "Operātiō petīta complērī nōn potuit"
 
 #: src/xfdesktop-file-utils.c:750
 msgid "The file could not be renamed"
-msgstr "Nōmen plicae mūtārī nōn potuit"
+msgstr "Plica trānsnōminārī nōn potuit"
 
 #: src/xfdesktop-file-utils.c:751 src/xfdesktop-file-utils.c:815
 #: src/xfdesktop-file-utils.c:876 src/xfdesktop-file-utils.c:1402
@@ -1172,7 +1176,7 @@ msgstr "Plicae sēlēctae dēlērī nōn potuērunt"
 
 #: src/xfdesktop-file-utils.c:935 src/xfdesktop-file-utils.c:983
 msgid "Trash Error"
-msgstr "Error purgāmentōrum"
+msgstr "Error cistae purgāmentōrum"
 
 #: src/xfdesktop-file-utils.c:936
 msgid "The selected files could not be moved to the trash"
@@ -1182,11 +1186,11 @@ msgstr "Plicae sēlēctae in cistam purgāmentōrum mōvērī nōn potuērunt"
 msgid ""
 "This feature requires a trash service to be present (such as the one "
 "supplied by Thunar)."
-msgstr "Ad hoc opus est ministeriō purgāmentōrum. Thunar, exemplī grātiā, hoc ministerium praebet."
+msgstr "Ad hoc opus est ministeriō cistae purgāmentōrum. Thunar, exemplī grātiā, hoc ministerium praebet."
 
 #: src/xfdesktop-file-utils.c:984
 msgid "Could not empty the trash"
-msgstr "Cista purgāmentōrum vacuārī nōn potuit"
+msgstr "Cista purgāmentōrum evacuārī nōn potuit"
 
 #: src/xfdesktop-file-utils.c:994
 #, c-format
@@ -1196,7 +1200,7 @@ msgstr "Nova plica \"%1$s\" ex exemplārī \"%2$s\" creārī nōn potuit: %3$s"
 #: src/xfdesktop-file-utils.c:1000 src/xfdesktop-file-utils.c:1114
 #: src/xfdesktop-file-utils.c:1210
 msgid "Create File Error"
-msgstr "Errōr in plicā creandā"
+msgstr "Error in plicā creandā"
 
 #: src/xfdesktop-file-utils.c:1002 src/xfdesktop-file-utils.c:1276
 msgid "Could not create a new file"
@@ -1209,11 +1213,11 @@ msgstr "Nova plica vacua"
 #: src/xfdesktop-file-utils.c:1110
 #, c-format
 msgid "Unable to create new folder \"%1$s\": %2$s"
-msgstr "Novum dīrēctōrium \"%1$s\" creārī nōn potuit: %2$s"
+msgstr "Novum directōrium \"%1$s\" creārī nōn potuit: %2$s"
 
 #: src/xfdesktop-file-utils.c:1116 src/xfdesktop-file-utils.c:1309
 msgid "Could not create a new folder"
-msgstr "Novum dīrēctōrium creārī nōn potuit"
+msgstr "Novum directōrium creārī nōn potuit"
 
 #: src/xfdesktop-file-utils.c:1150
 msgid "C_reate"
@@ -1278,7 +1282,7 @@ msgstr "Ōrdinā īconēs"
 msgid ""
 "This will reorder all desktop items and place them on different screen positions.\n"
 "Are you sure?"
-msgstr "Xfce omnēs rēs mēnsae iterum ōrdinābit et ad alia loca movēbit. Certusne es?"
+msgstr "Xfce omnēs rēs mēnsae iterum ōrdinābit et ad alia loca movēbit.\nCertusne es?"
 
 #: src/xfdesktop-icon-view-manager.c:510
 msgid "Do _not ask me again"
@@ -1290,7 +1294,7 @@ msgstr "Permitte ut Xfce dispositionem aptissimam automāticē attribuat"
 
 #: src/xfdesktop-monitor-chooser-ui.glade:93
 msgid "Select from existing monitor configurations:"
-msgstr "Sēlige ex cōnfigūrātiōnibus monitōriōrum exstantibus:"
+msgstr "Sēlige ex dispositiōnibus monitōriōrum exstantibus:"
 
 #: src/xfdesktop-monitor-chooser-ui.glade:127
 msgid "Always auto-assign"
@@ -1312,7 +1316,7 @@ msgstr "Apparātus \"%s\" ā systēmate solvitur. Nōlī medium datōrum removē
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: src/xfdesktop-notify.c:132 src/xfdesktop-notify.c:229
 msgid "Writing data to device"
-msgstr "Dāta ad apparātum scrībuntur"
+msgstr "Data ad apparātum scrībuntur"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: src/xfdesktop-notify.c:135 src/xfdesktop-notify.c:232
@@ -1320,7 +1324,7 @@ msgstr "Dāta ad apparātum scrībuntur"
 msgid ""
 "There is data that needs to be written to the device \"%s\" before it can be"
 " removed. Please do not remove the media or disconnect the drive"
-msgstr "Xfce adhūc dāta in apparātum \"%s\" scrībere debet. Nōlī medium datōrum removēre neque apparātum disiungere."
+msgstr "Data quaedam in apparātum \"%s\" adhūc scrībenda sunt, antequam is removērī possit. Nōlī medium datōrum removēre neque apparātum disiungere."
 
 #: src/xfdesktop-notify.c:199
 msgid "Unmount Finished"
@@ -1329,7 +1333,7 @@ msgstr "Solūtiō fīnīta est"
 #: src/xfdesktop-notify.c:200 src/xfdesktop-notify.c:386
 #, c-format
 msgid "The device \"%s\" has been safely removed from the system. "
-msgstr "Apparātus \"%s\" tūtē ē systemate remōtus est. "
+msgstr "Apparātus \"%s\" tūtē ē systēmate remōtus est. "
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: src/xfdesktop-notify.c:222
@@ -1380,7 +1384,7 @@ msgstr "(nōn colligātum)"
 
 #: src/xfdesktop-volume-icon.c:325 src/xfdesktop-volume-icon.c:326
 msgid "(unknown)"
-msgstr "(Ignōtus)"
+msgstr "(ignōtum)"
 
 #: src/xfdesktop-volume-icon.c:330
 #, c-format
@@ -1390,11 +1394,11 @@ msgid ""
 "Mounted at: %s\n"
 "Size: %s\n"
 "Free Space: %s"
-msgstr "Nōmen: %s\nGenus: %s\nColligātum apud: %s\nMagnitūdō: %s\nSpatium līberum: %s"
+msgstr "Nōmen: %s\nGenus: %s\nLocus colligātiōnis: %s\nMagnitūdō: %s\nSpatium līberum: %s"
 
 #: src/xfdesktop-volume-icon.c:332
 msgid "Removable Volume"
-msgstr "Volūmen removibile"
+msgstr "Volūmen removēbile"
 
 #: src/xfdesktop-volume-icon.c:379 src/xfdesktop-volume-icon.c:426
 #, c-format
@@ -1403,7 +1407,7 @@ msgstr "\"%s\" ēicī nōn potuit"
 
 #: src/xfdesktop-volume-icon.c:383 src/xfdesktop-volume-icon.c:431
 msgid "Eject Failed"
-msgstr "Ēiectiō dēfēcit"
+msgstr "Ēiectiō nōn successit"
 
 #: src/xfdesktop-volume-icon.c:510
 #, c-format
@@ -1412,15 +1416,15 @@ msgstr "\"%s\" colligārī nōn potuit"
 
 #: src/xfdesktop-volume-icon.c:513
 msgid "Mount Failed"
-msgstr "Colligātiō dēfēcit"
+msgstr "Colligātiō nōn successit"
 
 #: src/xfdesktop-volume-icon.c:770
 msgid "Safely _Remove Volume"
-msgstr "Tūtē _Removē Volūmen"
+msgstr "Tūtē _removē volūmen"
 
 #: src/xfdesktop-volume-icon.c:773
 msgid "_Disconnect Volume"
-msgstr "_Dīsconiunge volūmen"
+msgstr "_Disiunge volūmen"
 
 #: src/xfdesktop-volume-icon.c:776
 msgid "Stop the _Multi-Disk Drive"
@@ -1448,11 +1452,11 @@ msgstr "Exsequere p_rogramma…"
 
 #: src/xfdesktop.desktop.in:4
 msgid "Xfce Desktop Manager"
-msgstr "Moderātor mēnsae Xfce"
+msgstr "Administrātor mēnsae Xfce"
 
 #: src/xfdesktop.desktop.in:5
 msgid "Displays desktop background, menu, and icons"
-msgstr "Fundum mēnsae, indicem et īconēs mōnstrat"
+msgstr "Fundum mēnsae, indicem et īconēs ostendit"
 
 #: src/xfdesktop.desktop.in:12
 msgid "desktop;background;wallpaper;xfce;"
