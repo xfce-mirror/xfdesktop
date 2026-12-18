@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfdesktop\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-12-07 01:02+0100\n"
+"POT-Creation-Date: 2026-12-07 13:07+0100\n"
 "PO-Revision-Date: 2013-07-02 20:50+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2013-2024,2026\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfdesktop/language/kk/)\n"
@@ -24,15 +24,15 @@ msgstr "Қа_йта жүктеу"
 
 #: common/xfdesktop-keyboard-shortcuts.c:74
 msgid "Activate _Primary Menu"
-msgstr "_Негізгі мәзірді белсендіру"
+msgstr "_Негізгі мәзірді ашу"
 
 #: common/xfdesktop-keyboard-shortcuts.c:76
 msgid "Activate _Secondary Menu"
-msgstr "Қ_осымша мәзірді белсендіру"
+msgstr "Қ_осымша мәзірді ашу"
 
 #: common/xfdesktop-keyboard-shortcuts.c:78
 msgid "Cycle Next Background"
-msgstr "Келесі фон суретіне ауысу"
+msgstr "Келесі тұсқағазға ауысу"
 
 #: common/xfdesktop-keyboard-shortcuts.c:84
 msgid "_Activate Icon"
@@ -48,7 +48,7 @@ msgstr "Барл_ығын таңдау"
 
 #: common/xfdesktop-keyboard-shortcuts.c:92
 msgid "U_nselect All"
-msgstr "Таңдауды а_лып тастау"
+msgstr "Таңдауды то_лық алып тастау"
 
 #: common/xfdesktop-keyboard-shortcuts.c:93
 msgid "A_rrange Icons"
@@ -56,7 +56,7 @@ msgstr "Таңбашаларды _реттеу"
 
 #: common/xfdesktop-keyboard-shortcuts.c:97
 msgid "Un_minimize Window"
-msgstr "Терезені қа_йырудан қайтару"
+msgstr "Қа_йырылған терезені қалпына келтіру"
 
 #: common/xfdesktop-keyboard-shortcuts.c:98
 msgid "_Close Window"
@@ -64,18 +64,18 @@ msgstr "_Терезені жабу"
 
 #: common/xfdesktop-keyboard-shortcuts.c:103
 msgid "Create _Folder"
-msgstr "Бу_маны жасау"
+msgstr "Б_ума жасау"
 
 #: common/xfdesktop-keyboard-shortcuts.c:104
-#: src/xfdesktop-file-icon-manager.c:1980
+#: src/xfdesktop-file-icon-manager.c:2002
 msgid "Create _Document"
-msgstr "Құжат_ты жасау"
+msgstr "Құжа_т жасау"
 
 #: common/xfdesktop-keyboard-shortcuts.c:105
-#: src/xfdesktop-file-icon-manager.c:2038
+#: src/xfdesktop-file-icon-manager.c:2060
 #: src/xfdesktop-special-file-icon.c:372 src/xfdesktop-volume-icon.c:746
 msgid "_Open"
-msgstr "А_шу"
+msgstr "_Ашу"
 
 #: common/xfdesktop-keyboard-shortcuts.c:106
 msgid "Ope_n With Other Application"
@@ -95,29 +95,29 @@ msgstr "Қ_оқыс шелегін ашу"
 
 #: common/xfdesktop-keyboard-shortcuts.c:110
 msgid "_Rename"
-msgstr "Атын ауысты_ру"
+msgstr "Атын өзге_рту"
 
 #: common/xfdesktop-keyboard-shortcuts.c:111
-#: src/xfdesktop-file-icon-manager.c:2184
+#: src/xfdesktop-file-icon-manager.c:2206
 msgid "Cu_t"
 msgstr "Қ_иып алу"
 
 #: common/xfdesktop-keyboard-shortcuts.c:113
-#: src/xfdesktop-file-icon-manager.c:2192
+#: src/xfdesktop-file-icon-manager.c:2214
 msgid "_Copy"
-msgstr "_Көшіріп алу"
+msgstr "_Көшіру"
 
 #: common/xfdesktop-keyboard-shortcuts.c:115
-#: src/xfdesktop-file-icon-manager.c:2171
+#: src/xfdesktop-file-icon-manager.c:2193
 msgid "_Paste"
-msgstr "Кіріс_тіру"
+msgstr "Кірі_стіру"
 
 #: common/xfdesktop-keyboard-shortcuts.c:117
 msgid "Paste _Into Folder"
 msgstr "Бума і_шіне кірістіру"
 
 #: common/xfdesktop-keyboard-shortcuts.c:118
-#: src/xfdesktop-file-icon-manager.c:2215
+#: src/xfdesktop-file-icon-manager.c:2237
 msgid "Mo_ve to Trash"
 msgstr "Қ_оқыс шелегіне тастау"
 
@@ -127,7 +127,7 @@ msgid "_Empty Trash"
 msgstr "Қоқыс шел_егін тазарту"
 
 #: common/xfdesktop-keyboard-shortcuts.c:122
-#: src/xfdesktop-file-icon-manager.c:2224
+#: src/xfdesktop-file-icon-manager.c:2246
 msgid "_Delete"
 msgstr "Ө_шіру"
 
@@ -145,37 +145,37 @@ msgstr "Баптаулар басқарушысының сокеті"
 
 #: settings/main.c:95
 msgid "SOCKET ID"
-msgstr "SOCKET ID"
+msgstr "СОКЕТ ИДЕНТИФИКАТОРЫ"
 
 #: settings/main.c:97
 msgid "Version information"
-msgstr "Нұсқа ақпараты"
+msgstr "Нұсқа туралы ақпарат"
 
 #: settings/main.c:98 src/xfdesktop-application.c:286
 msgid "Enable debug messages"
-msgstr "Жөндеуді хабарламаларын іске қосу"
+msgstr "Жөндеу хабарламаларын іске қосу"
 
 #: settings/main.c:110
 #, c-format
 msgid "Type '%s --help' for usage."
-msgstr "Көмек үшін '%s --help' енгізіңіз."
+msgstr "Пайдалану туралы ақпарат алу үшін «%s --help» командасын енгізіңіз."
 
 #: settings/main.c:122 src/xfdesktop-application.c:1270
 msgid "The Xfce development team. All rights reserved."
-msgstr "Xfce өндіру тобы. Барлық құқықтары қорғалған."
+msgstr "Xfce әзірлеушілер тобы. Барлық құқықтар қорғалған."
 
 #: settings/main.c:123 src/xfdesktop-application.c:1271
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr "Ақаулықтар жөнінде хабарласыңыз: <%s>."
+msgstr "Ақаулар туралы <%s> адресіне хабарлаңыз."
 
 #: settings/main.c:129
 msgid "Desktop Settings"
-msgstr "Жұмыс үстел баптаулары"
+msgstr "Жұмыс үстелінің баптаулары"
 
 #: settings/main.c:131
 msgid "Unable to contact settings server"
-msgstr "Баптаулар қызметімен байланыс орнату мүмкін емес"
+msgstr "Баптаулар серверіне қосылу мүмкін емес"
 
 #: settings/main.c:133
 msgid "Quit"
@@ -183,7 +183,7 @@ msgstr "Шығу"
 
 #: settings/xfdesktop-background-settings.c:246
 msgid "Choose the folder to select wallpapers from."
-msgstr "Түсқағаздарды алу үшін буманы көрсетіңіз."
+msgstr "Тұсқағаздар таңдалатын буманы көрсетіңіз."
 
 #: settings/xfdesktop-background-settings.c:463
 #, c-format
@@ -205,36 +205,36 @@ msgstr "\"%s\" бумасынан суреттерді жүктеу мүмкін
 #: settings/xfdesktop-background-settings.c:760
 #, c-format
 msgid "Wallpaper for %s"
-msgstr "%s үшін түсқағаз"
+msgstr "%s үшін тұсқағаз"
 
 #: settings/xfdesktop-background-settings.c:734
 msgid "Move this dialog to the display you want to edit the settings for."
-msgstr "Бұл сұхбат терезесін баптауларын өзгерту керек экранына тартып апарыңыз."
+msgstr "Осы сұхбат терезесін баптауларын өзгерткіңіз келетін экранға жылжытыңыз."
 
 #. Multi-monitor per workspace wallpaper
 #: settings/xfdesktop-background-settings.c:738
 #, c-format
 msgid "Wallpaper for %s on %s"
-msgstr ""
+msgstr "%s үшін тұсқағаз (монитор: %s)"
 
 #: settings/xfdesktop-background-settings.c:745
 msgid ""
 "Move this dialog to the display and workspace you want to edit the settings "
 "for."
-msgstr "Бұл сұхбат терезесін баптауларын өзгерту керек экраны және жұмыс орнына тартып апарыңыз."
+msgstr "Осы сұхбат терезесін баптауларын өзгерткіңіз келетін экран мен жұмыс орнына жылжытыңыз."
 
 #. Single monitor and single workspace
 #: settings/xfdesktop-background-settings.c:754
 msgid "Wallpaper for my desktop"
-msgstr "Менің жұмыс үстелім үшін түсқағаз"
+msgstr "Жұмыс үстелімнің тұсқағазы"
 
 #: settings/xfdesktop-background-settings.c:765
 msgid "Move this dialog to the workspace you want to edit the settings for."
-msgstr "Сіз бірден көп экран қолданып отырсыз, баптауларын өзгерту керек экраны және жұмыс орнына бұл сұхбат терезесін тартып апарыңыз."
+msgstr "Осы сұхбат терезесін баптауларын өзгерткіңіз келетін жұмыс орнына жылжытыңыз."
 
 #: settings/xfdesktop-background-settings.c:1069
 msgid "Image selection is unavailable while the image style is set to None."
-msgstr "Сурет стилі ешнәрсе болып тұрған кезінде суретті таңдау мүмкін емес."
+msgstr "Сурет стилі «Жоқ» деп орнатылғанда суретті таңдау мүмкін емес."
 
 #: settings/xfdesktop-background-settings.c:1514
 #, c-format
@@ -275,11 +275,11 @@ msgstr "Желілік ортақ бумалар"
 
 #: settings/xfdesktop-file-icon-settings.c:100
 msgid "Removable Disks and Drives"
-msgstr "Ауыстырмалы дисктер мен жетектер"
+msgstr "Алынбалы дискілер мен жетектер"
 
 #: settings/xfdesktop-file-icon-settings.c:102
 msgid "Fixed Disks and Drives"
-msgstr "Бекітілген дисктер мен жетектер"
+msgstr "Тұрақты дискілер мен жетектер"
 
 #: settings/xfdesktop-file-icon-settings.c:104
 msgid "Other Devices"
@@ -291,35 +291,35 @@ msgstr "Басқа құрылғылар"
 msgid ""
 "Would you like to arrange all existing\n"
 "icons according to the selected orientation?"
-msgstr "Барлық бар болып тұрған таңбашаларды\nтаңдалған бағытқа сай реттеуді қалайсыз ба?"
+msgstr "Барлық таңбашаны таңдалған бағытқа\nсай реттегіңіз келе ме?"
 
 #: settings/xfdesktop-icon-settings.c:88
 msgid "Arrange icons"
 msgstr "Таңбашаларды реттеу"
 
 #. printf is to be translator-friendly
-#: settings/xfdesktop-icon-settings.c:92 src/xfdesktop-file-icon-manager.c:822
-#: src/xfdesktop-file-icon-manager.c:1382
+#: settings/xfdesktop-icon-settings.c:92 src/xfdesktop-file-icon-manager.c:823
+#: src/xfdesktop-file-icon-manager.c:1383
 #, c-format
 msgid "Unable to launch \"%s\":"
-msgstr "\"%s\" жөнелту қатесі:"
+msgstr "«%s» іске қосу мүмкін емес:"
 
-#: settings/xfdesktop-icon-settings.c:93 src/xfdesktop-file-icon-manager.c:824
-#: src/xfdesktop-file-icon-manager.c:1067
-#: src/xfdesktop-file-icon-manager.c:1115
-#: src/xfdesktop-file-icon-manager.c:1384 src/xfdesktop-file-utils.c:578
+#: settings/xfdesktop-icon-settings.c:93 src/xfdesktop-file-icon-manager.c:825
+#: src/xfdesktop-file-icon-manager.c:1068
+#: src/xfdesktop-file-icon-manager.c:1116
+#: src/xfdesktop-file-icon-manager.c:1385 src/xfdesktop-file-utils.c:578
 #: src/xfdesktop-file-utils.c:1461 src/xfdesktop-file-utils.c:1486
 #: src/xfdesktop-file-utils.c:1596 src/xfdesktop-file-utils.c:1660
 msgid "Launch Error"
-msgstr "Жөнелту қатесі"
+msgstr "Іске қосу қатесі"
 
 #: settings/xfdesktop-icon-settings.c:95
 #: settings/xfdesktop-settings-ui.glade:198
-#: src/xfdesktop-file-icon-manager.c:760 src/xfdesktop-file-icon-manager.c:826
-#: src/xfdesktop-file-icon-manager.c:1071
-#: src/xfdesktop-file-icon-manager.c:1119
-#: src/xfdesktop-file-icon-manager.c:1386
-#: src/xfdesktop-file-icon-manager.c:3986 src/xfdesktop-file-utils.c:581
+#: src/xfdesktop-file-icon-manager.c:761 src/xfdesktop-file-icon-manager.c:827
+#: src/xfdesktop-file-icon-manager.c:1072
+#: src/xfdesktop-file-icon-manager.c:1120
+#: src/xfdesktop-file-icon-manager.c:1387
+#: src/xfdesktop-file-icon-manager.c:4008 src/xfdesktop-file-utils.c:581
 #: src/xfdesktop-file-utils.c:698 src/xfdesktop-file-utils.c:753
 #: src/xfdesktop-file-utils.c:817 src/xfdesktop-file-utils.c:878
 #: src/xfdesktop-file-utils.c:939 src/xfdesktop-file-utils.c:987
@@ -345,15 +345,15 @@ msgstr "Таңбашалар"
 
 #: settings/xfdesktop-keyboard-shortcuts-settings.c:57
 msgid "Window Icons"
-msgstr "Терезелер таңбашалары"
+msgstr "Терезе таңбашалары"
 
 #: settings/xfdesktop-keyboard-shortcuts-settings.c:67
 msgid "File Icons"
-msgstr "Файлдар таңбашалары"
+msgstr "Файл таңбашалары"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:19
 msgid "Solid color"
-msgstr "Бүтін түс"
+msgstr "Тұтас түс"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:22
 msgid "Horizontal gradient"
@@ -376,11 +376,11 @@ msgstr "Жоқ"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:45
 msgid "Centered"
-msgstr "Ортасына қарай"
+msgstr "Орталанған"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:49
 msgid "Tiled"
-msgstr "Қатар-қатар"
+msgstr "Тайлды"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:53
 msgid "Stretched"
@@ -396,44 +396,44 @@ msgstr "Үлкейтілген"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:65
 msgid "Spanning Screens"
-msgstr "Біріккен экрандар"
+msgstr "Барлық экранға жаю"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:172
 #: src/xfdesktop-monitor-chooser-ui.glade:34
 msgid "Apply"
-msgstr "Іске асыру"
+msgstr "Қолдану"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:187
 msgid "St_yle:"
-msgstr "Ст_илі:"
+msgstr "Ст_иль:"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:202
 msgid "Specify how the image will be resized to fit the screen."
-msgstr "Экран өлшемдеріне дейін сурет қалай өзгертілетінін көрсетіңіз."
+msgstr "Суретті экранға сыйғызу үшін оның өлшемін қалай өзгерту керектігін көрсетіңіз."
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:223
 msgid "Specify the style of the color drawn behind the backdrop image."
-msgstr "Фон суреті астындағы түс стилін көрсетіңіз."
+msgstr "Фон суретінің артындағы түстің берілу тәсілін таңдаңыз."
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:245
 msgid "Specifies the solid color, or the \"left\" or \"top\" color of the gradient."
-msgstr "Градиент үшін бүтін түсті, не \"сол\" мен \"үстіңгі\" түстерін анықтайды."
+msgstr "Тұтас түсті немесе градиенттің сол жақ не жоғарғы шетіндегі түсті анықтайды."
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:246
 msgid "Select First Color"
-msgstr "Бірінші түсі"
+msgstr "Бірінші түсті таңдау"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:259
 msgid "Specifies the \"right\" or \"bottom\" color of the gradient."
-msgstr "Градиент үшін \"оң\" мен \"төменгі\" түстерін анықтайды."
+msgstr "Градиенттің оң жақ не төменгі шетіндегі түсті анықтайды."
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:260
 msgid "Select Second Color"
-msgstr "Екінші түсі"
+msgstr "Екінші түсті таңдау"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:269
 msgid "Apply to all _workspaces"
-msgstr "Барлық _жұмыс үстелдері үшін іске асыру"
+msgstr "Барлық _жұмыс орындарына қолдану"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:287
 msgid "_Folder:"
@@ -445,16 +445,16 @@ msgstr "Тү_с:"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:370
 msgid "Change the _background "
-msgstr "Фо_нды ауыстыру"
+msgstr "_Тұсқағазды ауыстыру "
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:375
 msgid ""
 "Automatically select a different background from the current directory."
-msgstr "Ағымдағы бумадан автоматты түрде басқа фонды алу."
+msgstr "Ағымдағы бумадан басқа тұсқағазды автоматты түрде таңдау."
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:391
 msgid "Specify how often the background will change."
-msgstr "Фонның ауысу жиілігін көрсетеді."
+msgstr "Тұсқағаздың қаншалықты жиі ауысатынын көрсетіңіз."
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:393
 msgid "in seconds:"
@@ -482,11 +482,11 @@ msgstr "күн сайын"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:399
 msgid "chronologically"
-msgstr "уақытымен"
+msgstr "хронологиялық ретпен"
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:414
 msgid "Amount of time before a different background is selected."
-msgstr "Басқа фон таңдалғанның алдында өтетін уақыт шамасы."
+msgstr "Келесі тұсқағаз таңдалғанға дейінгі уақыт."
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:425
 msgid "_Random Order"
@@ -496,11 +496,11 @@ msgstr "_Кездейсоқ ретпен"
 msgid ""
 "Randomly selects another image from the same directory when the wallpaper is"
 " to cycle."
-msgstr "Түсқағаздар автоауысу орнатылған кезде көрсетілген бумадан басқа кездейсоқ суретті таңдайды."
+msgstr "Тұсқағаз автоматты түрде ауысқанда сол бумадан басқа суретті кездейсоқ таңдайды."
 
 #: settings/xfdesktop-settings-appearance-frame-ui.glade:450
 msgid "_Pause video if window overlaps desktop"
-msgstr "Терезе жұмыс үстелінің үстін басса, видеоны а_ялдату"
+msgstr "Терезе жұмыс үстелін жауып тұрса, видеоны кі_дірту"
 
 #: settings/xfdesktop-settings-ui.glade:43
 #: settings/xfdesktop-settings-ui.glade:80
@@ -510,7 +510,7 @@ msgstr "Сол жақ"
 #: settings/xfdesktop-settings-ui.glade:46
 #: settings/xfdesktop-settings-ui.glade:83
 msgid "Middle"
-msgstr "Ортасы"
+msgstr "Ортаңғы"
 
 #: settings/xfdesktop-settings-ui.glade:49
 #: settings/xfdesktop-settings-ui.glade:86
@@ -534,43 +534,43 @@ msgstr "Control"
 
 #: settings/xfdesktop-settings-ui.glade:120
 msgid "Minimized application icons"
-msgstr "Қайырылған қолданбалар таңбашалары"
+msgstr "Қайырылған қолданбалардың таңбашалары"
 
 #: settings/xfdesktop-settings-ui.glade:123
 msgid "File/launcher icons"
-msgstr "Файл/жөнелткіштер таңбашалары"
+msgstr "Файлдар мен іске қосқыштардың таңбашалары"
 
 #: settings/xfdesktop-settings-ui.glade:134
 msgid "Top Left Vertical"
-msgstr "Сол жақ жоғары, вертикалды"
+msgstr "Жоғарғы сол жақтан, вертикалды"
 
 #: settings/xfdesktop-settings-ui.glade:137
 msgid "Top Left Horizontal"
-msgstr "Сол жақ жоғары, горизонталды"
+msgstr "Жоғарғы сол жақтан, горизонталды"
 
 #: settings/xfdesktop-settings-ui.glade:140
 msgid "Top Right Vertical"
-msgstr "Оң жақ жоғары, вертикалды"
+msgstr "Жоғарғы оң жақтан, вертикалды"
 
 #: settings/xfdesktop-settings-ui.glade:143
 msgid "Top Right Horizontal"
-msgstr "Оң жақ жоғары, горизонталды"
+msgstr "Жоғарғы оң жақтан, горизонталды"
 
 #: settings/xfdesktop-settings-ui.glade:146
 msgid "Bottom Left Vertical"
-msgstr "Сол жақ төменгі, вертикалды"
+msgstr "Төменгі сол жақтан, вертикалды"
 
 #: settings/xfdesktop-settings-ui.glade:149
 msgid "Bottom Left Horizontal"
-msgstr "Сол жақ төменгі, горизонталды"
+msgstr "Төменгі сол жақтан, горизонталды"
 
 #: settings/xfdesktop-settings-ui.glade:152
 msgid "Bottom Right Vertical"
-msgstr "Оң жақ төменгі, вертикалды"
+msgstr "Төменгі оң жақтан, вертикалды"
 
 #: settings/xfdesktop-settings-ui.glade:155
 msgid "Bottom Right Horizontal"
-msgstr "Оң жақ төменгі, горизонталды"
+msgstr "Төменгі оң жақтан, горизонталды"
 
 #: settings/xfdesktop-settings-ui.glade:182
 msgid "_Help"
@@ -582,7 +582,7 @@ msgstr "_Фон"
 
 #: settings/xfdesktop-settings-ui.glade:271
 msgid "Include applications menu on _desktop right click"
-msgstr "_Жұмыс үстелінде оң жақпен шерткенде қолданбалар мәзірін қоса көрсету"
+msgstr "Жұмыс үстелі_н оң жақ батырмамен шерткенде ашылатын мәзірге қолданбалар мәзірін қосу"
 
 #: settings/xfdesktop-settings-ui.glade:304
 msgid "_Button:"
@@ -594,19 +594,19 @@ msgstr "Мо_дификатор:"
 
 #: settings/xfdesktop-settings-ui.glade:376
 msgid "Show _application icons in menu"
-msgstr "Мә_зір ішінде қолданбалар таңбашаларын көрсету"
+msgstr "Мәзірде қ_олданба таңбашаларын көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:398
 msgid "_Edit desktop menu"
-msgstr "Жұмыс үст_ел мәзірін түзету"
+msgstr "Жұмыс үст_елінің мәзірін түзету"
 
 #: settings/xfdesktop-settings-ui.glade:432
 msgid "<b>Desktop Menu</b>"
-msgstr "<b>Жұмыс үстел мәзірі</b>"
+msgstr "<b>Жұмыс үстелінің мәзірі</b>"
 
 #: settings/xfdesktop-settings-ui.glade:461
 msgid "Show _window list menu on desktop middle click"
-msgstr "Жұмыс үс_телінде ортасымен шерткенде терезелер тізімін көрсету"
+msgstr "Жұмыс үстелін ортаңғы батырмамен шерткенде _терезелер тізімінің мәзірін көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:494
 msgid "B_utton:"
@@ -618,35 +618,35 @@ msgstr "Моди_фикатор:"
 
 #: settings/xfdesktop-settings-ui.glade:566
 msgid "Sh_ow application icons in menu"
-msgstr "Мәзір і_шінде қолданбалар таңбашаларын көрсету"
+msgstr "Мә_зірде қолданба таңбашаларын көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:583
 msgid "List windows on a_ll workspaces"
-msgstr "Бар_лық жұмыс орындар терезелерін тізіп шығару"
+msgstr "Бар_лық жұмыс орындарындағы терезелерді тізімдеу"
 
 #: settings/xfdesktop-settings-ui.glade:600
 msgid "Show workspace _names in list"
-msgstr "Тізімде жұмыс оры_н атауын көрсету"
+msgstr "Тізімде жұмыс орындары_ның атауларын көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:623
 msgid "Use _submenus for the windows in each workspace"
-msgstr "Әр жұм_ыс орны үшін ішкі мәзірді көрсету"
+msgstr "Әр жұмыс орнының терезелерін бөлек іш_кі мәзірде көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:646
 msgid "Show s_ticky windows only in active workspace"
-msgstr "Жабысқ_ақ терезелерді тек белсенді жұмыс орнында көрсету"
+msgstr "Барлық жұмыс орында_рына бекітілген терезелерді тек белсенді жұмыс орнында көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:662
 msgid "Show a section listing all _urgent windows on other workspaces"
-msgstr "Басқа жұмыс орындардағы барлық _шұғыл терезелер тізімі бар секцияны көрсету"
+msgstr "Басқа жұмыс орындарындағы барлық _шұғыл терезелер тізімін бөлек бөлімде көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:678
 msgid "Show a_dd and remove workspace options in list"
-msgstr "Тізімде жұмыс орны_н қосу және өшіру опцияларын көрсету"
+msgstr "Тізімде жұмыс орнын қ_осу және өшіру тармақтарын көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:707
 msgid "<b>Window List Menu</b>"
-msgstr "<b>Терезелер тізімі мәзірі</b>"
+msgstr "<b>Терезелер тізімінің мәзірі</b>"
 
 #: settings/xfdesktop-settings-ui.glade:728
 msgid "_Menus"
@@ -658,7 +658,7 @@ msgstr "Таңбаш_а түрі:"
 
 #: settings/xfdesktop-settings-ui.glade:813
 msgid "Icon _size:"
-msgstr "Таңбаш_а өлшемі:"
+msgstr "Таңбаша өл_шемі:"
 
 #: settings/xfdesktop-settings-ui.glade:829
 msgid "48"
@@ -674,11 +674,11 @@ msgstr "12"
 
 #: settings/xfdesktop-settings-ui.glade:871
 msgid "Show icon toolt_ips. Size:"
-msgstr "Таңбашаның қалқ_ымалы көмегін көрсету. Өлшемі:"
+msgstr "Таңбашалардың қалқымалы кеңестерін көрсет_у. Өлшемі:"
 
 #: settings/xfdesktop-settings-ui.glade:890
 msgid "Size of the tooltip preview image."
-msgstr "Қалқымалы көмектің кіші сурет көрінісінің өлшемі."
+msgstr "Қалқымалы кеңестегі алдын ала қарау суретінің өлшемі."
 
 #: settings/xfdesktop-settings-ui.glade:892
 msgid "64"
@@ -694,141 +694,145 @@ msgstr "Жазудың _фон түсі:"
 
 #: settings/xfdesktop-settings-ui.glade:984
 msgid "<b>Appearance</b>"
-msgstr "<b>Сыртқы түрі</b>"
+msgstr "<b>Сыртқы көрініс</b>"
 
 #: settings/xfdesktop-settings-ui.glade:1019
 msgid "Placement _direction:"
-msgstr "Орналасудың бағ_дары:"
+msgstr "Орналастыру бағ_ыты:"
 
 #: settings/xfdesktop-settings-ui.glade:1059
 msgid "Show icons only on _primary display"
-msgstr "Таңбашаларды тек _біріншілік экранда көрсету"
+msgstr "Таңбашаларды тек _негізгі экранда көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:1074
 msgid "Single click to _activate items"
-msgstr "Элементерді белсендіру үшін бір _шертуді қолдану"
+msgstr "Элементтерді бір рет шертіп бе_лсендіру"
 
 #: settings/xfdesktop-settings-ui.glade:1090
 msgid "_Underline text on hover"
-msgstr "Курсор үстінен өткенде мәтін аст_ын сызу"
+msgstr "Курсорды апарғанда мәтіннің астын сы_зу"
 
 #: settings/xfdesktop-settings-ui.glade:1106
 msgid "Show confirmation dialog before arran_ging icons"
-msgstr "Таңбашаларды ре_ттеу алдында растау сұхбатын көрсету"
+msgstr "Таңбашаларды р_еттемес бұрын растау сұхбат терезесін көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:1127
 msgid "Behavior"
-msgstr "Мінез-құлығы"
+msgstr "Мінез-құлқы"
 
 #: settings/xfdesktop-settings-ui.glade:1150
 msgid "Desktop _Icons"
-msgstr "Жұмыс үстел _таңбашалары"
+msgstr "Жұмыс үстелінің _таңбашалары"
 
 #: settings/xfdesktop-settings-ui.glade:1204
 msgid ""
 "File/Launcher icons are not enabled. You can enable them from the \"Desktop "
 "Icons\" tab."
-msgstr "Файл/жөнелткіш таңбашалары іске қосылмаған. Сіз оларды \"Жұмыс үстел таңбашалары\" бетінде іске қоса аласыз."
+msgstr "Файлдар мен іске қосқыштардың таңбашалары сөндірулі. Оларды «Жұмыс үстелінің таңбашалары» бетінде іске қосуға болады."
 
 #: settings/xfdesktop-settings-ui.glade:1250
 msgid "Show hidden files on the desktop"
-msgstr "Жұмыс үстелде жасырын файлдарды көрсету"
+msgstr "Жұмыс үстелінде жасырын файлдарды көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:1266
 msgid "Show t_humbnails"
-msgstr "Кіші көрі_ністерді көрсету"
+msgstr "_Нобайларды көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:1271
 msgid ""
 "Select this option to display preview-able files on the desktop as "
 "automatically generated thumbnail icons."
-msgstr "Алдын-ала көрінісі мүмкін болатын файлдарды олардың автоматты түрде жасалған кіші көріністері ретінде көрсету үшін бұл опцияны таңдаңыз."
+msgstr "Алдын ала қарауға болатын файлдарды жұмыс үстелінде автоматты түрде жасалған нобайлар ретінде көрсету үшін осы опцияны таңдаңыз."
 
 #: settings/xfdesktop-settings-ui.glade:1283
 msgid "Show \"Delete\" option in file context menu"
-msgstr "Файлдың контекст мәзірінде \"Өшіру\" опциясын көрсету"
+msgstr "Файлдың контекстік мәзірінде «Өшіру» тармағын көрсету"
 
 #: settings/xfdesktop-settings-ui.glade:1300
 msgid "_Arrange folders before files"
 msgstr "Бумаларды файлдардың _алдына қою"
 
-#: settings/xfdesktop-settings-ui.glade:1321
+#: settings/xfdesktop-settings-ui.glade:1317
+msgid "Always auto-assign icon _layouts to new monitors"
+msgstr "Жаңа мониторларға таңбашалар _жаймасын әрқашан автоматты түрде тағайындау"
+
+#: settings/xfdesktop-settings-ui.glade:1338
 msgid "General"
 msgstr "Жалпы"
 
-#: settings/xfdesktop-settings-ui.glade:1350
+#: settings/xfdesktop-settings-ui.glade:1367
 msgid "Show _emblems on file icons"
 msgstr "Файл таңбашаларында _эмблемаларды көрсету"
 
-#: settings/xfdesktop-settings-ui.glade:1355
+#: settings/xfdesktop-settings-ui.glade:1372
 msgid ""
 "Unchecking this hides all of the emblems below, without changing their "
 "individual settings."
-msgstr "Бұдан белгіні алып тастау олардың жеке баптауларын өзгертпей, төмендегі барлық эмблемаларды жасырады."
+msgstr "Бұл белгіні алып тастасаңыз, төмендегі эмблемалардың барлығы жасырылады. Олардың жеке баптаулары өзгермейді."
 
-#: settings/xfdesktop-settings-ui.glade:1368
+#: settings/xfdesktop-settings-ui.glade:1385
 msgid "Show user-assi_gned emblems"
-msgstr "Пайдаланушы _тағайындаған эмблемаларды көрсету"
+msgstr "Пайдаланушы тағайы_ндаған эмблемаларды көрсету"
 
-#: settings/xfdesktop-settings-ui.glade:1373
+#: settings/xfdesktop-settings-ui.glade:1390
 msgid ""
 "Select this option to show emblems that were manually assigned to a file, "
 "e.g. via Thunar's Properties dialog."
-msgstr "Файлға қолмен тағайындалған эмблемаларды көрсету үшін осы опцияны таңдаңыз, мысалы, Thunar «Қасиеттер» сұхбат терезесі арқылы."
+msgstr "Файлға қолмен тағайындалған эмблемаларды көрсету үшін осы опцияны таңдаңыз. Мысалы, эмблемаларды Thunar файл басқарушысындағы «Қасиеттері» сұхбат терезесінде тағайындауға болады."
 
-#: settings/xfdesktop-settings-ui.glade:1387
+#: settings/xfdesktop-settings-ui.glade:1404
 msgid "Show _symlink emblem"
 msgstr "Символдық _сілтеме эмблемасын көрсету"
 
-#: settings/xfdesktop-settings-ui.glade:1392
+#: settings/xfdesktop-settings-ui.glade:1409
 msgid ""
 "Select this option to overlay an emblem on desktop icons that are symbolic "
 "links."
-msgstr "Символдық сілтеме болып табылатын жұмыс үстелі таңбашаларына эмблеманы қабаттастыру үшін осы опцияны таңдаңыз."
+msgstr "Жұмыс үстеліндегі символдық сілтемелердің таңбашаларына эмблема қосу үшін осы опцияны таңдаңыз."
 
-#: settings/xfdesktop-settings-ui.glade:1406
+#: settings/xfdesktop-settings-ui.glade:1423
 msgid "Show _read-only emblem"
-msgstr "_Тек оқуға арналған эмблеманы көрсету"
+msgstr "Тек _оқуға болатын файлдардың эмблемасын көрсету"
 
-#: settings/xfdesktop-settings-ui.glade:1411
+#: settings/xfdesktop-settings-ui.glade:1428
 msgid ""
 "Select this option to overlay an emblem on desktop icons for files you don't"
 " have permission to write to."
-msgstr "Жазуға рұқсатыңыз жоқ файлдардың жұмыс үстелі таңбашаларына эмблеманы қабаттастыру үшін осы опцияны таңдаңыз."
+msgstr "Жазуға рұқсатыңыз жоқ файлдардың жұмыс үстеліндегі таңбашаларына эмблема қосу үшін осы опцияны таңдаңыз."
 
-#: settings/xfdesktop-settings-ui.glade:1425
+#: settings/xfdesktop-settings-ui.glade:1442
 msgid "Show _unreadable emblem"
-msgstr "_Оқылмайтын эмблеманы көрсету"
+msgstr "Оқ_уға рұқсат жоқ файлдардың эмблемасын көрсету"
 
-#: settings/xfdesktop-settings-ui.glade:1430
+#: settings/xfdesktop-settings-ui.glade:1447
 msgid ""
 "Select this option to overlay an emblem on desktop icons for files you don't"
 " have permission to read."
-msgstr "Оқуға рұқсатыңыз жоқ файлдардың жұмыс үстелі таңбашаларына эмблеманы қабаттастыру үшін осы опцияны таңдаңыз."
+msgstr "Оқуға рұқсатыңыз жоқ файлдардың жұмыс үстеліндегі таңбашаларына эмблема қосу үшін осы опцияны таңдаңыз."
 
-#: settings/xfdesktop-settings-ui.glade:1448
+#: settings/xfdesktop-settings-ui.glade:1465
 msgid "Emblems"
 msgstr "Эмблемалар"
 
-#: settings/xfdesktop-settings-ui.glade:1492
+#: settings/xfdesktop-settings-ui.glade:1509
 msgid "Default Icons"
-msgstr "Үнсіз келісім таңбашалары"
+msgstr "Бастапқы таңбашалар"
 
-#: settings/xfdesktop-settings-ui.glade:1522
+#: settings/xfdesktop-settings-ui.glade:1539
 msgid "_File/Launcher Icons"
-msgstr "_Файл/жөнелткіштер таңбашалары"
+msgstr "_Файлдар мен іске қосқыштардың таңбашалары"
 
-#: settings/xfdesktop-settings-ui.glade:1548
+#: settings/xfdesktop-settings-ui.glade:1565
 msgid "_Keyboard Shortcuts"
-msgstr "_Пернетақта жарлықтары"
+msgstr "_Пернелер тіркесімдері"
 
 #: settings/xfdesktop-settings.desktop.in:5
 msgid "Set desktop background and menu and icon behavior"
-msgstr "Жұмыс үстел суреті, мәзір мен таңбашалардың әрекеттерін баптау"
+msgstr "Жұмыс үстелінің фонын, мәзір мен таңбашалардың жұмысын баптау"
 
 #: settings/xfdesktop-settings.desktop.in:17
 msgid "desktop;background;wallpaper;settings;xfce;"
-msgstr "desktop;background;wallpaper;settings;xfce;жұмыс үстелі;фон;түсқағаз;баптаулар;"
+msgstr "desktop;background;wallpaper;settings;xfce;жұмыс үстелі;фон;тұсқағаз;баптаулар;"
 
 #: src/menu.c:82
 msgid "_Applications"
@@ -840,57 +844,57 @@ msgstr "Терезелер тізімі"
 
 #: src/xfce-desktop.c:1276
 msgid "The \"gtk\" plugin for gstreamer required for video playback was not found"
-msgstr "Видеоны ойнату үшін қажет gstreamer-дің «gtk» плагині табылмады."
+msgstr "Видеоны ойнатуға қажетті GStreamer «gtk» плагині табылмады"
 
 #: src/xfce-desktop.c:1340
 msgid "Unable to create gstreamer video player"
-msgstr "gstreamer видео плеерін жасау сәтсіз аяқталды"
+msgstr "GStreamer видео плеерін жасау мүмкін емес"
 
 #: src/xfdesktop-application.c:278
 msgid "Display version information"
-msgstr "Нұсқа ақпаратын көрсету"
+msgstr "Нұсқа туралы ақпаратты көрсету"
 
 #: src/xfdesktop-application.c:279
 msgid "Reload all settings"
-msgstr "Баптауларды қайта жүктеу"
+msgstr "Барлық баптауды қайта жүктеу"
 
 #: src/xfdesktop-application.c:280
 msgid "Advance to the next wallpaper on the current workspace"
-msgstr "Ағымдағы жұмыс ортасында келесі түсқағазға өту"
+msgstr "Ағымдағы жұмыс орнында келесі тұсқағазға ауысу"
 
 #: src/xfdesktop-application.c:281
 msgid "Pop up the menu (at the current mouse position)"
-msgstr "Мәзірді көрсету (тышқанның ағымдағы орнында)"
+msgstr "Мәзірді тышқан курсоры тұрған жерде ашу"
 
 #: src/xfdesktop-application.c:282
 msgid "Pop up the window list (at the current mouse position)"
-msgstr "Терезелер тізімін шығару (тышқанның ағымдағы орнында)"
+msgstr "Терезелер тізімін тышқан курсоры тұрған жерде көрсету"
 
 #: src/xfdesktop-application.c:284
 msgid "Automatically arrange all the icons on the desktop"
-msgstr "Жұмыс үстеліндегі барлық таңбашаларды автореттеу"
+msgstr "Жұмыс үстеліндегі барлық таңбашаны автоматты түрде реттеу"
 
 #: src/xfdesktop-application.c:287
 msgid "Disable debug messages"
-msgstr "Жөндеуді хабарламаларын сөндіру"
+msgstr "Жөндеу хабарламаларын сөндіру"
 
 #: src/xfdesktop-application.c:289
 msgid "Do not wait for a window manager on startup"
-msgstr "Іске қосылғанда, терезелер басқарушысын күтпеу"
+msgstr "Іске қосылғанда терезелер басқарушысын күтпеу"
 
 #: src/xfdesktop-application.c:291
 msgid "Cause xfdesktop to quit"
-msgstr "Xfdesktop жұмысын аяқтау"
+msgstr "xfdesktop жұмысын аяқтау"
 
 #: src/xfdesktop-application.c:1263
 #, c-format
 msgid "This is %s version %s, running on Xfce %s.\n"
-msgstr "Бұл %s, нұсқасы %s, Xfce %s қосылған.\n"
+msgstr "%s бағдарламасының %s нұсқасы Xfce %s ортасында жұмыс істеп тұр.\n"
 
 #: src/xfdesktop-application.c:1265
 #, c-format
 msgid "Built with GTK+ %d.%d.%d, linked with GTK+ %d.%d.%d."
-msgstr "Жиналған GTK+ %d.%d.%d нұсқасымен, байланысқан GTK+ %d.%d.%d."
+msgstr "GTK+ %d.%d.%d нұсқасымен жиналған, GTK+ %d.%d.%d нұсқасымен байланыстырылған."
 
 #: src/xfdesktop-application.c:1273
 msgid "Build options:\n"
@@ -899,7 +903,7 @@ msgstr "Жинау опциялары:\n"
 #: src/xfdesktop-application.c:1274
 #, c-format
 msgid "    Desktop Menu:        %s\n"
-msgstr "    Жұмыс үстел мәзірі:        %s\n"
+msgstr "    Жұмыс үстелінің мәзірі:              %s\n"
 
 #: src/xfdesktop-application.c:1276 src/xfdesktop-application.c:1283
 #: src/xfdesktop-application.c:1290
@@ -914,195 +918,195 @@ msgstr "сөндірулі"
 #: src/xfdesktop-application.c:1281
 #, c-format
 msgid "    Desktop Icons:       %s\n"
-msgstr "    Жұмыс үстел таңбашалары:       %s\n"
+msgstr "    Жұмыс үстелінің таңбашалары:         %s\n"
 
 #: src/xfdesktop-application.c:1288
 #, c-format
 msgid "    Desktop File Icons:  %s\n"
-msgstr "    Жұмыс үстел файл таңбашалары:  %s\n"
+msgstr "    Жұмыс үстелінің файл таңбашалары:    %s\n"
 
 #: src/xfdesktop-application.c:1355
 #, c-format
 msgid "%s is already running"
-msgstr "%s орындалып тұр"
+msgstr "%s іске қосылған"
 
-#: src/xfdesktop-file-icon-manager.c:757 src/xfdesktop-file-utils.c:749
+#: src/xfdesktop-file-icon-manager.c:758 src/xfdesktop-file-utils.c:749
 #: src/xfdesktop-file-utils.c:813
 msgid "Rename Error"
-msgstr "Атын ауыстыру қатесі"
+msgstr "Атын өзгерту қатесі"
 
-#: src/xfdesktop-file-icon-manager.c:758 src/xfdesktop-file-utils.c:814
+#: src/xfdesktop-file-icon-manager.c:759 src/xfdesktop-file-utils.c:814
 msgid "The files could not be renamed"
-msgstr "Файлдар аттарын ауыстыру мүмкін емес"
+msgstr "Файлдардың аттарын өзгерту мүмкін болмады"
 
-#: src/xfdesktop-file-icon-manager.c:759
+#: src/xfdesktop-file-icon-manager.c:760
 msgid "None of the icons selected support being renamed."
-msgstr "Таңдалған таңбашалардың ешбірі де атын ауыстыруды қолдамайды."
+msgstr "Таңдалған таңбашалардың ешқайсысының атын өзгерту мүмкін емес."
 
-#: src/xfdesktop-file-icon-manager.c:1017
+#: src/xfdesktop-file-icon-manager.c:1018
 #, c-format
 msgid "_Open With \"%s\""
-msgstr "\"%s\" _көмегімен ашу"
+msgstr "«%s» _көмегімен ашу"
 
-#: src/xfdesktop-file-icon-manager.c:1020
+#: src/xfdesktop-file-icon-manager.c:1021
 #, c-format
 msgid "Open With \"%s\""
-msgstr "\"%s\" көмегімен ашу"
+msgstr "«%s» көмегімен ашу"
 
-#: src/xfdesktop-file-icon-manager.c:1069
-#: src/xfdesktop-file-icon-manager.c:1117
+#: src/xfdesktop-file-icon-manager.c:1070
+#: src/xfdesktop-file-icon-manager.c:1118
 msgid ""
 "Unable to launch \"xfce-desktop-item-edit\", which is required to create and"
 " edit launchers and links on the desktop."
-msgstr "\"xfce-desktop-item-edit\" жөнелту қатесі, ол жұмыс үстелінде жөнелткіштерді мен сілтемелерді жасау үшін керек."
+msgstr "Жұмыс үстелінде іске қосқыштар мен сілтемелерді жасауға және түзетуге қажетті «xfce-desktop-item-edit» бағдарламасын іске қосу мүмкін емес."
 
-#: src/xfdesktop-file-icon-manager.c:1655
+#: src/xfdesktop-file-icon-manager.c:1672
 msgid "Choose Monitor Configuration"
 msgstr "Монитор конфигурациясын таңдау"
 
-#: src/xfdesktop-file-icon-manager.c:1658
+#: src/xfdesktop-file-icon-manager.c:1674
 #, c-format
 msgid ""
 "Would you like to assign an existing desktop icon layout to monitor "
 "<b>%s</b>?"
-msgstr "<b>%s</b> мониторына бар болып тұрған жұмыс үстелі таңбашалары жаймасын іске асыруды қалайсыз ба?"
+msgstr "<b>%s</b> мониторына жұмыс үстелі таңбашаларының қолданыстағы жаймаларының бірін тағайындағыңыз келе ме?"
 
-#: src/xfdesktop-file-icon-manager.c:1666
+#: src/xfdesktop-file-icon-manager.c:1682
 msgid "Monitors"
 msgstr "Мониторлар"
 
-#: src/xfdesktop-file-icon-manager.c:1940
+#: src/xfdesktop-file-icon-manager.c:1962
 msgid "_Open all"
 msgstr "Б_арлығын ашу"
 
-#: src/xfdesktop-file-icon-manager.c:1952
+#: src/xfdesktop-file-icon-manager.c:1974
 msgid "Create _Launcher..."
-msgstr "Жөне_лткішті жасау..."
+msgstr "Іске қ_осқыш жасау..."
 
-#: src/xfdesktop-file-icon-manager.c:1962
+#: src/xfdesktop-file-icon-manager.c:1984
 msgid "Create _URL Link..."
 msgstr "URL сіл_темесін жасау..."
 
-#: src/xfdesktop-file-icon-manager.c:1972
+#: src/xfdesktop-file-icon-manager.c:1994
 msgid "Create _Folder..."
-msgstr "_Буманы жасау..."
+msgstr "Б_ума жасау..."
 
-#: src/xfdesktop-file-icon-manager.c:2011
+#: src/xfdesktop-file-icon-manager.c:2033
 msgid "No templates installed"
 msgstr "Үлгілер орнатылмаған"
 
-#: src/xfdesktop-file-icon-manager.c:2029
+#: src/xfdesktop-file-icon-manager.c:2051
 msgid "_Empty File"
-msgstr "Б_ос файл"
+msgstr "_Бос файл"
 
-#: src/xfdesktop-file-icon-manager.c:2038
+#: src/xfdesktop-file-icon-manager.c:2060
 msgid "_Open All"
 msgstr "Б_арлығын ашу"
 
-#: src/xfdesktop-file-icon-manager.c:2051
+#: src/xfdesktop-file-icon-manager.c:2073
 msgid "_Execute"
-msgstr "О_рындау"
+msgstr "Оры_ндау"
 
-#: src/xfdesktop-file-icon-manager.c:2064
+#: src/xfdesktop-file-icon-manager.c:2086
 msgid "Edit _Launcher"
-msgstr "Жөнелткішті тү_зету"
+msgstr "Іске қосқышты түз_ету"
 
-#: src/xfdesktop-file-icon-manager.c:2112
+#: src/xfdesktop-file-icon-manager.c:2134
 msgid "Ope_n With"
 msgstr "Көмегімен а_шу"
 
-#: src/xfdesktop-file-icon-manager.c:2140
-#: src/xfdesktop-file-icon-manager.c:2157
+#: src/xfdesktop-file-icon-manager.c:2162
+#: src/xfdesktop-file-icon-manager.c:2179
 msgid "Ope_n With Other Application..."
 msgstr "Басқа қолданбамен а_шу..."
 
-#: src/xfdesktop-file-icon-manager.c:2148
+#: src/xfdesktop-file-icon-manager.c:2170
 msgid "Set Defa_ult Application..."
 msgstr "Баста_пқы қолданбаны орнату..."
 
-#: src/xfdesktop-file-icon-manager.c:2204
+#: src/xfdesktop-file-icon-manager.c:2226
 msgid "Paste Into Folder"
 msgstr "Бума ішіне кірістіру"
 
-#: src/xfdesktop-file-icon-manager.c:2235
+#: src/xfdesktop-file-icon-manager.c:2257
 msgid "_Rename..."
-msgstr "Атын ау_ыстыру..."
+msgstr "Атын өзге_рту..."
 
-#: src/xfdesktop-file-icon-manager.c:2286
+#: src/xfdesktop-file-icon-manager.c:2308
 msgid "_Open in New Window"
 msgstr "_Жаңа терезеде ашу"
 
-#: src/xfdesktop-file-icon-manager.c:2293
+#: src/xfdesktop-file-icon-manager.c:2315
 #: src/xfdesktop-window-icon-manager.c:305
 msgid "Arrange Desktop _Icons"
-msgstr "Жұ_мыс үстел таңбашаларын реттеу"
+msgstr "Жұмыс үстелінің _таңбашаларын реттеу"
 
-#: src/xfdesktop-file-icon-manager.c:2308
+#: src/xfdesktop-file-icon-manager.c:2330
 #: src/xfdesktop-window-icon-manager.c:319
 msgid "_Next Background"
-msgstr "_Келесі фон суреті"
+msgstr "_Келесі тұсқағаз"
 
-#: src/xfdesktop-file-icon-manager.c:2318
+#: src/xfdesktop-file-icon-manager.c:2340
 #: src/xfdesktop-window-icon-manager.c:332
 msgid "Desktop _Settings..."
 msgstr "Жұмыс ү_стелінің баптаулары..."
 
-#: src/xfdesktop-file-icon-manager.c:2325 src/xfdesktop-volume-icon.c:808
+#: src/xfdesktop-file-icon-manager.c:2347 src/xfdesktop-volume-icon.c:808
 msgid "_Properties..."
 msgstr "Қас_иеттері..."
 
-#: src/xfdesktop-file-icon-manager.c:3387
+#: src/xfdesktop-file-icon-manager.c:3409
 #, c-format
 msgid "Failed to save dropped file to '%s'"
-msgstr "Ұстап әкелінген файлды '%s' ішіне сақтау сәтсіз аяқталды"
+msgstr "Сүйреп әкелінген файлды «%s» ішіне сақтау сәтсіз аяқталды"
 
-#: src/xfdesktop-file-icon-manager.c:3389
+#: src/xfdesktop-file-icon-manager.c:3411
 msgid "Drop Failure"
-msgstr "Ұстап әкелу сәтсіз аяқталды"
+msgstr "Сүйреп апарып тастау қатесі"
 
-#: src/xfdesktop-file-icon-manager.c:3393
+#: src/xfdesktop-file-icon-manager.c:3415
 #: src/xfdesktop-icon-view-manager.c:489
 msgid "_OK"
 msgstr "_ОК"
 
-#: src/xfdesktop-file-icon-manager.c:3835
+#: src/xfdesktop-file-icon-manager.c:3857
 msgid "Copy _Here"
 msgstr "Ос_ында көшіру"
 
-#: src/xfdesktop-file-icon-manager.c:3836
+#: src/xfdesktop-file-icon-manager.c:3858
 msgid "_Move Here"
 msgstr "Осында жы_лжыту"
 
-#: src/xfdesktop-file-icon-manager.c:3837
+#: src/xfdesktop-file-icon-manager.c:3859
 msgid "_Link Here"
 msgstr "Осында _сілтеме жасау"
 
-#: src/xfdesktop-file-icon-manager.c:3862 src/xfdesktop-file-utils.c:1148
+#: src/xfdesktop-file-icon-manager.c:3884 src/xfdesktop-file-utils.c:1148
 #: src/xfdesktop-icon-view-manager.c:488
 msgid "_Cancel"
 msgstr "Ба_с тарту"
 
-#: src/xfdesktop-file-icon-manager.c:3959
+#: src/xfdesktop-file-icon-manager.c:3981
 #, c-format
 msgid "Could not create the desktop folder \"%s\""
-msgstr "\"%s\" жұмыс үстел бумасын жасау мүмкін емес"
+msgstr "«%s» жұмыс үстелі бумасын жасау мүмкін болмады"
 
-#: src/xfdesktop-file-icon-manager.c:3967
+#: src/xfdesktop-file-icon-manager.c:3989
 msgid "Failed to load the desktop folder"
-msgstr "Жұмыс үстел бумасын жүктеу сәтсіз"
+msgstr "Жұмыс үстелі бумасын жүктеу сәтсіз аяқталды"
 
-#: src/xfdesktop-file-icon-manager.c:3976
+#: src/xfdesktop-file-icon-manager.c:3998
 msgid "A desktop file icon error occurred"
-msgstr "Жұмыс үстелі таңбашасының қатесі орын алды"
+msgstr "Жұмыс үстеліндегі файл таңбашасына қатысты қате орын алды"
 
-#: src/xfdesktop-file-icon-manager.c:3980
+#: src/xfdesktop-file-icon-manager.c:4002
 msgid "Desktop Folder Error"
-msgstr "Жұмыс үстел бумасының қатесі"
+msgstr "Жұмыс үстелі бумасының қатесі"
 
 #: src/xfdesktop-file-icon-model.c:605
 msgid ""
 "A normal file with the same name already exists. Please delete or rename it."
-msgstr "Ондай атауы бар файл бар болып тұр. Алдымен оны өшіріңіз не атын өзгертіңіз."
+msgstr "Осындай атауы бар кәдімгі файл бұрыннан бар. Оны өшіріңіз немесе атын өзгертіңіз."
 
 #. TRANSLATORS: file was modified less than one day ago
 #: src/xfdesktop-file-utils.c:178
@@ -1152,7 +1156,7 @@ msgstr "Сұралған әрекетті аяқтау мүмкін емес"
 
 #: src/xfdesktop-file-utils.c:750
 msgid "The file could not be renamed"
-msgstr "Файл атын ауыстыру мүмкін емес"
+msgstr "Файлдың атын өзгерту мүмкін болмады"
 
 #: src/xfdesktop-file-utils.c:751 src/xfdesktop-file-utils.c:815
 #: src/xfdesktop-file-utils.c:876 src/xfdesktop-file-utils.c:1402
@@ -1161,7 +1165,7 @@ msgstr "Файл атын ауыстыру мүмкін емес"
 msgid ""
 "This feature requires a file manager service to be present (such as the one "
 "supplied by Thunar)."
-msgstr "Бұл мүмкіндік бар болып тұрған файлдар басқарушы қызметін талап етеді (Thunar ұсынатын қызмет сияқты)."
+msgstr "Бұл мүмкіндік үшін файл басқарушысының қызметі қажет. Мысалы, мұндай қызметті Thunar ұсынады."
 
 #: src/xfdesktop-file-utils.c:874
 msgid "Delete Error"
@@ -1173,7 +1177,7 @@ msgstr "Таңдалған файлдарды өшіру мүмкін емес"
 
 #: src/xfdesktop-file-utils.c:935 src/xfdesktop-file-utils.c:983
 msgid "Trash Error"
-msgstr "Қоқыс шелек қатесі"
+msgstr "Қоқыс шелегінің қатесі"
 
 #: src/xfdesktop-file-utils.c:936
 msgid "The selected files could not be moved to the trash"
@@ -1183,7 +1187,7 @@ msgstr "Таңдалған файлдарды қоқыс шелегіне тас
 msgid ""
 "This feature requires a trash service to be present (such as the one "
 "supplied by Thunar)."
-msgstr "Бұл мүмкіндік бар болып тұрған қоқыс шелегі қызметін талап етеді (Thunar ұсынатын қызмет сияқты)."
+msgstr "Бұл мүмкіндік үшін қоқыс шелегі қызметі қажет. Мысалы, мұндай қызметті Thunar ұсынады."
 
 #: src/xfdesktop-file-utils.c:984
 msgid "Could not empty the trash"
@@ -1192,7 +1196,7 @@ msgstr "Қоқыс шелегін тазарту мүмкін емес"
 #: src/xfdesktop-file-utils.c:994
 #, c-format
 msgid "Unable to create new file \"%1$s\" from template file \"%2$s\": %3$s"
-msgstr "\"%2$s\" үлгісінен жаңа \"%1$s\" файлын жасау мүмкін емес: %3$s"
+msgstr "«%1$s» атты жаңа файлды «%2$s» үлгісінен жасау мүмкін емес: %3$s"
 
 #: src/xfdesktop-file-utils.c:1000 src/xfdesktop-file-utils.c:1114
 #: src/xfdesktop-file-utils.c:1210
@@ -1218,12 +1222,12 @@ msgstr "Жаңа буманы жасау мүмкін емес"
 
 #: src/xfdesktop-file-utils.c:1150
 msgid "C_reate"
-msgstr "Ж_асау"
+msgstr "Жаса_у"
 
 #: src/xfdesktop-file-utils.c:1208
 #, c-format
 msgid "Cannot convert filename \"%s\" to the local encoding"
-msgstr "\"%s\" файл атын жергілікті кодталуға айналдыру мүмкін емес"
+msgstr "«%s» файл атауын жергілікті кодтамаға түрлендіру мүмкін емес"
 
 #: src/xfdesktop-file-utils.c:1270
 #, c-format
@@ -1244,11 +1248,11 @@ msgstr "Жаңа буманы жасау"
 
 #: src/xfdesktop-file-utils.c:1400
 msgid "File Properties Error"
-msgstr "Файл қасиеттер қатесі"
+msgstr "Файл қасиеттеріне қатысты қате"
 
 #: src/xfdesktop-file-utils.c:1401
 msgid "The file properties dialog could not be opened"
-msgstr "Файл қасиеттері сұхбатын ашу мүмкін емес"
+msgstr "Файл қасиеттері сұхбат терезесін ашу мүмкін болмады"
 
 #: src/xfdesktop-file-utils.c:1462
 msgid "The file could not be opened"
@@ -1257,19 +1261,19 @@ msgstr "Файлды ашу мүмкін емес"
 #: src/xfdesktop-file-utils.c:1483 src/xfdesktop-file-utils.c:1593
 #, c-format
 msgid "Failed to run \"%s\""
-msgstr "\"%s\" жөнелту сәтсіз"
+msgstr "«%s» іске қосу сәтсіз аяқталды"
 
 #: src/xfdesktop-file-utils.c:1661
 msgid "The application chooser could not be opened"
-msgstr "Қолданбаларды таңдаушысын ашу мүмкін емес"
+msgstr "Қолданбаны таңдау терезесін ашу мүмкін болмады"
 
 #: src/xfdesktop-file-utils.c:1732 src/xfdesktop-file-utils.c:1801
 msgid "Transfer Error"
-msgstr "Алмасу қатесі"
+msgstr "Тасымалдау қатесі"
 
 #: src/xfdesktop-file-utils.c:1733 src/xfdesktop-file-utils.c:1802
 msgid "The file transfer could not be performed"
-msgstr "Файлдар алмасу үрдісін орындау мүмкін емес"
+msgstr "Файлды тасымалдау мүмкін болмады"
 
 #: src/xfdesktop-icon-view-manager.c:485
 msgid "Arrange Icons"
@@ -1279,28 +1283,28 @@ msgstr "Таңбашаларды реттеу"
 msgid ""
 "This will reorder all desktop items and place them on different screen positions.\n"
 "Are you sure?"
-msgstr "Бұның нәтижесінде жұмыс үстел нәрселердің реті өзгеріп, экранда әр түрлі орындарды алады.\nЖалғастыру керек пе?"
+msgstr "Жұмыс үстеліндегі барлық элементтің реті мен экрандағы орны өзгереді.\nЖалғастыру керек пе?"
 
 #: src/xfdesktop-icon-view-manager.c:510
 msgid "Do _not ask me again"
-msgstr "М_ені қайта сұрамау"
+msgstr "Қ_айта сұрамау"
 
 #: src/xfdesktop-monitor-chooser-ui.glade:78
 msgid "Allow Xfce to auto-assign the best match"
-msgstr "Xfce үшін ең жақсы сәйкестікті тағайындауды рұқсат ету"
+msgstr "Xfce-ге ең қолайлы жайманы автоматты түрде тағайындауға рұқсат ету"
 
 #: src/xfdesktop-monitor-chooser-ui.glade:93
 msgid "Select from existing monitor configurations:"
-msgstr "Бар болып тұрған монитор конфигурацияларынан таңдау:"
+msgstr "Монитордың қолданыстағы конфигурацияларының бірін таңдаңыз:"
 
 #: src/xfdesktop-monitor-chooser-ui.glade:127
 msgid "Always auto-assign"
-msgstr "Әрқашан автотағайындау"
+msgstr "Әрқашан автоматты түрде тағайындау"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: src/xfdesktop-notify.c:125
 msgid "Unmounting device"
-msgstr "Құрылғыны тіркеуден босату"
+msgstr "Құрылғы тіркеуден шығарылуда"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: src/xfdesktop-notify.c:128
@@ -1308,12 +1312,12 @@ msgstr "Құрылғыны тіркеуден босату"
 msgid ""
 "The device \"%s\" is being unmounted by the system. Please do not remove the"
 " media or disconnect the drive"
-msgstr "\"%s\" құрылғысын жүйе тіркеуден босатуда. Дискті не тасушыны әзірше алып тастамаңыз."
+msgstr "Жүйе «%s» құрылғысын тіркеуден шығарып жатыр. Тасымалдағышты шығармаңыз және жетекті ажыратпаңыз"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: src/xfdesktop-notify.c:132 src/xfdesktop-notify.c:229
 msgid "Writing data to device"
-msgstr "Құрылғыға ақпаратты жазу"
+msgstr "Құрылғыға деректер жазылуда"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: src/xfdesktop-notify.c:135 src/xfdesktop-notify.c:232
@@ -1321,16 +1325,16 @@ msgstr "Құрылғыға ақпаратты жазу"
 msgid ""
 "There is data that needs to be written to the device \"%s\" before it can be"
 " removed. Please do not remove the media or disconnect the drive"
-msgstr "\"%s\" құрылғысы алынғанша дейін, оған жазылу керек ақпарат бар. Дискті не тасушыны әзірше алып тастамаңыз."
+msgstr "«%s» құрылғысын шығармас бұрын оған деректер жазылуы керек. Тасымалдағышты шығармаңыз және жетекті ажыратпаңыз"
 
 #: src/xfdesktop-notify.c:199
 msgid "Unmount Finished"
-msgstr "Тіркеуден босату аяқталды"
+msgstr "Тіркеуден шығару аяқталды"
 
 #: src/xfdesktop-notify.c:200 src/xfdesktop-notify.c:386
 #, c-format
 msgid "The device \"%s\" has been safely removed from the system. "
-msgstr "\"%s\" құрылғысы жүйеден қауіпсіз шығарылды."
+msgstr "«%s» құрылғысы жүйеден қауіпсіз шығарылды. "
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: src/xfdesktop-notify.c:222
@@ -1341,7 +1345,7 @@ msgstr "Құрылғы шығарылуда"
 #: src/xfdesktop-notify.c:225
 #, c-format
 msgid "The device \"%s\" is being ejected. This may take some time"
-msgstr "\"%s\" құрылғысы шығарылуда. Бұл біраз уақытты алуы мүмкін"
+msgstr "«%s» құрылғысы шығарылуда. Бұл біраз уақыт алуы мүмкін"
 
 #: src/xfdesktop-notify.c:385
 msgid "Eject Finished"
@@ -1354,7 +1358,7 @@ msgid ""
 "Type: %s\n"
 "Size: %s\n"
 "Last modified: %s"
-msgstr "Аты: %s\nТүрі: %s\nӨлшемі: %s\nСоңғы өзгертілген: %s"
+msgstr "Аты: %s\nТүрі: %s\nӨлшемі: %s\nСоңғы өзгертілген уақыты: %s"
 
 #: src/xfdesktop-special-file-icon.c:291
 msgid "Trash is empty"
@@ -1364,8 +1368,8 @@ msgstr "Қоқыс шелегі бос"
 #, c-format
 msgid "Trash contains %d item"
 msgid_plural "Trash contains %d items"
-msgstr[0] "Қоқыс шелегінде %d нәрсе бар"
-msgstr[1] "Қоқыс шелегінде %d нәрсе бар"
+msgstr[0] "Қоқыс шелегінде %d элемент бар"
+msgstr[1] "Қоқыс шелегінде %d элемент бар"
 
 #: src/xfdesktop-special-file-icon.c:323
 #, c-format
@@ -1373,7 +1377,7 @@ msgid ""
 "%s\n"
 "Size: %s\n"
 "Last modified: %s"
-msgstr "%s\nӨлшемі: %s\nСоңғы өзгертілген: %s"
+msgstr "%s\nӨлшемі: %s\nСоңғы өзгертілген уақыты: %s"
 
 #: src/xfdesktop-volume-icon.c:324
 msgid "(not mounted)"
@@ -1391,16 +1395,16 @@ msgid ""
 "Mounted at: %s\n"
 "Size: %s\n"
 "Free Space: %s"
-msgstr "Аты: %s\nТүрі: %s\nТіркелген жері: %s\nӨлшемі: %s\nБос орны: %s"
+msgstr "Аты: %s\nТүрі: %s\nТіркеу нүктесі: %s\nӨлшемі: %s\nБос орын: %s"
 
 #: src/xfdesktop-volume-icon.c:332
 msgid "Removable Volume"
-msgstr "Ауыстырмалы том"
+msgstr "Алынбалы том"
 
 #: src/xfdesktop-volume-icon.c:379 src/xfdesktop-volume-icon.c:426
 #, c-format
 msgid "Failed to eject \"%s\""
-msgstr "\"%s\" шығару мүмкін емес"
+msgstr "«%s» құрылғысын шығару сәтсіз аяқталды"
 
 #: src/xfdesktop-volume-icon.c:383 src/xfdesktop-volume-icon.c:431
 msgid "Eject Failed"
@@ -1409,7 +1413,7 @@ msgstr "Шығару сәтсіз аяқталды"
 #: src/xfdesktop-volume-icon.c:510
 #, c-format
 msgid "Failed to mount \"%s\""
-msgstr "\"%s\" тіркеу сәтсіз"
+msgstr "«%s» құрылғысын тіркеу сәтсіз аяқталды"
 
 #: src/xfdesktop-volume-icon.c:513
 msgid "Mount Failed"
@@ -1417,31 +1421,31 @@ msgstr "Тіркеу сәтсіз аяқталды"
 
 #: src/xfdesktop-volume-icon.c:770
 msgid "Safely _Remove Volume"
-msgstr "Бөлімді қауіпсіз шыға_ру"
+msgstr "Томды қауіпсіз шыға_ру"
 
 #: src/xfdesktop-volume-icon.c:773
 msgid "_Disconnect Volume"
-msgstr "Бөлім байланысын а_жырату"
+msgstr "Томды а_жырату"
 
 #: src/xfdesktop-volume-icon.c:776
 msgid "Stop the _Multi-Disk Drive"
-msgstr "Кө_пдискті жетекті тоқтату"
+msgstr "_Көп дискілі құрылғыны тоқтату"
 
 #: src/xfdesktop-volume-icon.c:779
 msgid "_Lock Volume"
-msgstr "Бөлімді құ_лыптау"
+msgstr "Томды құ_лыптау"
 
 #: src/xfdesktop-volume-icon.c:782
 msgid "_Eject Volume"
-msgstr "Бөлімді _шығару"
+msgstr "Томды _шығару"
 
 #: src/xfdesktop-volume-icon.c:791
 msgid "_Unmount Volume"
-msgstr "_Бөлімді тіркеуден босату"
+msgstr "_Томды тіркеуден шығару"
 
 #: src/xfdesktop-volume-icon.c:798
 msgid "_Mount Volume"
-msgstr "Бө_лімді тіркеу"
+msgstr "То_мды тіркеу"
 
 #: src/xfdesktop-window-icon-manager.c:293
 msgid "_Run Program..."
@@ -1453,8 +1457,8 @@ msgstr "Xfce жұмыс үстелі басқарушысы"
 
 #: src/xfdesktop.desktop.in:5
 msgid "Displays desktop background, menu, and icons"
-msgstr "Жұмыс үстел фоны, мәзірді және таңбашаларды көрсетеді"
+msgstr "Жұмыс үстелінің фонын, мәзірін және таңбашаларын көрсетеді"
 
 #: src/xfdesktop.desktop.in:12
 msgid "desktop;background;wallpaper;xfce;"
-msgstr "desktop;background;wallpaper;xfce;жұмыс үстелі;фон;түсқағаз;"
+msgstr "desktop;background;wallpaper;xfce;жұмыс үстелі;фон;тұсқағаз;"
