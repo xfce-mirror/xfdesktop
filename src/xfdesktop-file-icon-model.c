@@ -916,10 +916,7 @@ file_monitor_changed(GFileMonitor *monitor,
 
             if (icon != NULL) {
                 /* Get the old position so we can use it for the new icon */
-                if(!xfdesktop_icon_get_position(XFDESKTOP_ICON(icon), &row, &col)) {
-                    /* Failed to get position... not supported? */
-                    row = col = 0;
-                }
+                xfdesktop_icon_get_position(XFDESKTOP_ICON(icon), &row, &col);
                 XF_DEBUG("row %d, col %d", row, col);
 
                 /* Remove the old icon */
@@ -937,10 +934,7 @@ file_monitor_changed(GFileMonitor *monitor,
                 if (moved_icon != NULL) {
                     /* Since we're replacing an existing icon, get that location
                      * to use instead */
-                    if (!xfdesktop_icon_get_position(XFDESKTOP_ICON(moved_icon), &row, &col)) {
-                        /* Failed to get position... not supported? */
-                        row = col = 0;
-                    }
+                    xfdesktop_icon_get_position(XFDESKTOP_ICON(moved_icon), &row, &col);
                     XF_DEBUG("row %d, col %d", row, col);
 
                     remove_icon(fmodel, moved_icon, TRUE);
