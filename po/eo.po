@@ -1,1727 +1,1466 @@
-# Esperanto translations for the xfdesktop package.
-# Copyright (C) 2003-2006 The Xfce development team.
-# This file is distributed under the same license as the xfdesktop package.
-# Sylvain Vedrenne <sylvain.vedrenne@free.fr>, 2005.
-#
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfdesktop.master package.
+# 
+# Translators:
+# Robin van der Vliet <info@robinvandervliet.com>, 2016,2020
+# Sylvain Vedrenne <sylvain.vedrenne@free.fr>, 2005
+# Warut Bunprasert <warut.b@disroot.org>, 2025
 msgid ""
 msgstr ""
-"Project-Id-Version: xfdesktop 4.4.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-01-16 17:44+0100\n"
-"PO-Revision-Date: 2005-10-10 07:28+0900\n"
-"Last-Translator: Sylvain Vedrenne <sylvain.vedrenne@free.fr>\n"
-"Language-Team: Esperanto <translation-team-eo@lists.sourceforge.net>\n"
-"Language: eo\n"
+"Project-Id-Version: Xfdesktop\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-07 13:07+0100\n"
+"PO-Revision-Date: 2013-07-02 20:50+0000\n"
+"Last-Translator: Warut Bunprasert <warut.b@disroot.org>, 2025\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/xfdesktop/language/eo/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"nplurals=2; plural=(n != 1);\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../common/xfdesktop-common.c:96 ../common/xfdesktop-common.c:200
-#, fuzzy, c-format
-msgid "Backdrop list file is not valid"
-msgstr "Elektu dosiernomon de fonbilda listo"
+#: common/xfdesktop-keyboard-shortcuts.c:71
+msgid "_Reload"
+msgstr "_Renovigi"
 
-#. no need to escape markup; it's already done for us
-#: ../settings/main.c:162
+#: common/xfdesktop-keyboard-shortcuts.c:74
+msgid "Activate _Primary Menu"
+msgstr "Aktivigi la _ĉefan menuon"
+
+#: common/xfdesktop-keyboard-shortcuts.c:76
+msgid "Activate _Secondary Menu"
+msgstr "Aktivigi la _duan menuon"
+
+#: common/xfdesktop-keyboard-shortcuts.c:78
+msgid "Cycle Next Background"
+msgstr "Ŝalti al la sekva fonbildo"
+
+#: common/xfdesktop-keyboard-shortcuts.c:84
+msgid "_Activate Icon"
+msgstr "_Aktivigi bildsimbolon"
+
+#: common/xfdesktop-keyboard-shortcuts.c:89
+msgid "_Toggle Cursor Icon"
+msgstr "_Baskuligi la kursoran bildsimbolon"
+
+#: common/xfdesktop-keyboard-shortcuts.c:91
+msgid "Select _All"
+msgstr "Elekti ĉi_on"
+
+#: common/xfdesktop-keyboard-shortcuts.c:92
+msgid "U_nselect All"
+msgstr "Ma_lelekti ĉion"
+
+#: common/xfdesktop-keyboard-shortcuts.c:93
+msgid "A_rrange Icons"
+msgstr "A_ranĝi bildsimbolojn"
+
+#: common/xfdesktop-keyboard-shortcuts.c:97
+msgid "Un_minimize Window"
+msgstr "Malmini_mumigi fenestron"
+
+#: common/xfdesktop-keyboard-shortcuts.c:98
+msgid "_Close Window"
+msgstr "_Fermi fenestron"
+
+#: common/xfdesktop-keyboard-shortcuts.c:103
+msgid "Create _Folder"
+msgstr "Krei _dosierujon"
+
+#: common/xfdesktop-keyboard-shortcuts.c:104
+#: src/xfdesktop-file-icon-manager.c:2002
+msgid "Create _Document"
+msgstr "Krei _dokumenton"
+
+#: common/xfdesktop-keyboard-shortcuts.c:105
+#: src/xfdesktop-file-icon-manager.c:2060
+#: src/xfdesktop-special-file-icon.c:372 src/xfdesktop-volume-icon.c:746
+msgid "_Open"
+msgstr "_Malfermi"
+
+#: common/xfdesktop-keyboard-shortcuts.c:106
+msgid "Ope_n With Other Application"
+msgstr "Malfermi _per alia aplikaĵo"
+
+#: common/xfdesktop-keyboard-shortcuts.c:107
+msgid "Open _Filesystem"
+msgstr "Malfermi _dosiersistemon"
+
+#: common/xfdesktop-keyboard-shortcuts.c:108
+msgid "Open _Home"
+msgstr "Malfermi _hejmon"
+
+#: common/xfdesktop-keyboard-shortcuts.c:109
+msgid "Open _Trash"
+msgstr "Malfermi _rubujon"
+
+#: common/xfdesktop-keyboard-shortcuts.c:110
+msgid "_Rename"
+msgstr "_Alinomi"
+
+#: common/xfdesktop-keyboard-shortcuts.c:111
+#: src/xfdesktop-file-icon-manager.c:2206
+msgid "Cu_t"
+msgstr "_Eltondi"
+
+#: common/xfdesktop-keyboard-shortcuts.c:113
+#: src/xfdesktop-file-icon-manager.c:2214
+msgid "_Copy"
+msgstr "_Kopii"
+
+#: common/xfdesktop-keyboard-shortcuts.c:115
+#: src/xfdesktop-file-icon-manager.c:2193
+msgid "_Paste"
+msgstr "_Enmeti"
+
+#: common/xfdesktop-keyboard-shortcuts.c:117
+msgid "Paste _Into Folder"
+msgstr "Enmeti _en dosierujon"
+
+#: common/xfdesktop-keyboard-shortcuts.c:118
+#: src/xfdesktop-file-icon-manager.c:2237
+msgid "Mo_ve to Trash"
+msgstr "Mo_vi al la rubujo"
+
+#: common/xfdesktop-keyboard-shortcuts.c:121
+#: src/xfdesktop-special-file-icon.c:388
+msgid "_Empty Trash"
+msgstr "_Malplenigi la rubujon"
+
+#: common/xfdesktop-keyboard-shortcuts.c:122
+#: src/xfdesktop-file-icon-manager.c:2246
+msgid "_Delete"
+msgstr "_Forigi"
+
+#: common/xfdesktop-keyboard-shortcuts.c:125
+msgid "Show _Hidden Files"
+msgstr "Montri _kaŝitajn dosierojn"
+
+#: common/xfdesktop-keyboard-shortcuts.c:126
+msgid "_Properties"
+msgstr "_Ecoj"
+
+#: settings/main.c:95
+msgid "Settings manager socket"
+msgstr "Agordo-administrila konekt-interfaco"
+
+#: settings/main.c:95
+msgid "SOCKET ID"
+msgstr "ID de konekt-interfaco"
+
+#: settings/main.c:97
+msgid "Version information"
+msgstr "Versiaj informoj"
+
+#: settings/main.c:98 src/xfdesktop-application.c:286
+msgid "Enable debug messages"
+msgstr "Ebligi sencimigajn mesaĝojn"
+
+#: settings/main.c:110
+#, c-format
+msgid "Type '%s --help' for usage."
+msgstr "Tajpu '%s --help' por vidi la uzadon."
+
+#: settings/main.c:122 src/xfdesktop-application.c:1270
+msgid "The Xfce development team. All rights reserved."
+msgstr "La programada skipo de Xfce. Ĉiuj rajtoj rezervitaj."
+
+#: settings/main.c:123 src/xfdesktop-application.c:1271
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr "Bonvolu raporti cimojn al <%s>."
+
+#: settings/main.c:129
+msgid "Desktop Settings"
+msgstr "Labortablaj agordoj"
+
+#: settings/main.c:131
+msgid "Unable to contact settings server"
+msgstr "Ne eblas kontakti agordajn servilojn"
+
+#: settings/main.c:133
+msgid "Quit"
+msgstr "Ĉesi"
+
+#: settings/xfdesktop-background-settings.c:246
+msgid "Choose the folder to select wallpapers from."
+msgstr "Elektu la dosierujon, el kiu elekti fonbildojn."
+
+#: settings/xfdesktop-background-settings.c:463
 #, c-format
 msgid ""
-"%s\n"
-"<i>Size: %dx%d</i>"
-msgstr ""
+"<b>%s</b>\n"
+"Type: %s\n"
+"Size: %s"
+msgstr "<b>%s</b>\nTipo: %s\nGrandeco: %s"
 
-#: ../settings/main.c:272 ../src/xfdesktop-special-file-icon.c:247
-#: ../src/xfdesktop-special-file-icon.c:413
-msgid "Home"
-msgstr ""
-
-#: ../settings/main.c:274
-#, fuzzy
-msgid "Filesystem"
-msgstr "sistemo"
-
-#: ../settings/main.c:276
-#, fuzzy
-msgid "Trash"
-msgstr "Eraro"
-
-#: ../settings/main.c:278
-msgid "Removable Devices"
-msgstr ""
-
-#: ../settings/main.c:458
-#, fuzzy, c-format
-msgid "Cannot create backdrop list \"%s\""
-msgstr "Kreu fonbildan liston"
-
-#: ../settings/main.c:462 ../settings/main.c:779
-#, fuzzy
-msgid "Backdrop List Error"
-msgstr "Fonbilda Listo"
-
-#: ../settings/main.c:487
-#, fuzzy
-msgid "Create/Load Backdrop List"
-msgstr "Kreu fonbildan liston"
-
-#: ../settings/main.c:511
+#: settings/xfdesktop-background-settings.c:547
+#: settings/xfdesktop-background-settings.c:627
 #, c-format
+msgid "Unable to load images from folder \"%s\""
+msgstr "Ne eblas ŝargi bildojn el la dosierujo \"%s\""
+
+#. Multi-monitor single workspace
+#. Single monitor and per workspace wallpaper
+#: settings/xfdesktop-background-settings.c:729
+#: settings/xfdesktop-background-settings.c:760
+#, c-format
+msgid "Wallpaper for %s"
+msgstr "Fonbildo por %s"
+
+#: settings/xfdesktop-background-settings.c:734
+msgid "Move this dialog to the display you want to edit the settings for."
+msgstr "Movu tiun ĉi dialogon al la ekrano, por kiu vi volas redakti la agordojn."
+
+#. Multi-monitor per workspace wallpaper
+#: settings/xfdesktop-background-settings.c:738
+#, c-format
+msgid "Wallpaper for %s on %s"
+msgstr "Fonbildo por %s sur %s"
+
+#: settings/xfdesktop-background-settings.c:745
 msgid ""
-"File \"%s\" is not a valid backdrop list file.  Do you wish to overwrite it?"
-msgstr ""
+"Move this dialog to the display and workspace you want to edit the settings "
+"for."
+msgstr "Movu tiun ĉi dialogon al la ekrano kaj laborspaco, por kiuj vi volas redakti la agordojn."
 
-#: ../settings/main.c:516
-#, fuzzy
-msgid "Invalid List File"
-msgstr "Listaj Dosieroj"
+#. Single monitor and single workspace
+#: settings/xfdesktop-background-settings.c:754
+msgid "Wallpaper for my desktop"
+msgstr "Fonbildo por mia labortablo"
 
-#: ../settings/main.c:519
-msgid "Overwriting the file will cause its contents to be lost."
-msgstr ""
+#: settings/xfdesktop-background-settings.c:765
+msgid "Move this dialog to the workspace you want to edit the settings for."
+msgstr "Movu tiun ĉi dialogon al la laborspaco, por kiu vi volas redakti la agordojn."
 
-#: ../settings/main.c:521
-#, fuzzy
-msgid "Replace"
-msgstr "Laŭskaligita"
+#: settings/xfdesktop-background-settings.c:1069
+msgid "Image selection is unavailable while the image style is set to None."
+msgstr "Elekto de bildo ne disponeblas dum la bilda stilo estas agordita al Nenio."
 
-#: ../settings/main.c:775
-#, fuzzy, c-format
-msgid "Failed to write backdrop list to \"%s\""
-msgstr "Modifiu fonbildan liston"
+#: settings/xfdesktop-background-settings.c:1514
+#, c-format
+msgid "Monitor %d"
+msgstr "Ekrano %d"
 
-#: ../settings/main.c:802
-#, fuzzy
-msgid "Add Image File(s)"
-msgstr "Bildajn Dosierojn"
-
-#: ../settings/main.c:811
+#: settings/xfdesktop-background-settings.c:2005
 msgid "Image files"
 msgstr "Bildaj dosieroj"
 
-#: ../settings/main.c:816
-#, fuzzy
-msgid "All files"
-msgstr "Ĉiujn dosierojn"
+#. Change the title of the file chooser dialog
+#: settings/xfdesktop-background-settings.c:2013
+msgid "Select a Directory"
+msgstr "Elektu dosierujon"
 
-#: ../settings/main.c:1248
-#, fuzzy, c-format
-msgid "Screen %d, Monitor %d (%s)"
-msgstr "Ekrano %d, Monitoro %d"
+#: settings/xfdesktop-file-icon-settings.c:90
+#: src/xfdesktop-special-file-icon.c:269 src/xfdesktop-special-file-icon.c:307
+msgid "Home"
+msgstr "Hejmo"
 
-#: ../settings/main.c:1252
-#, c-format
-msgid "Screen %d, Monitor %d"
-msgstr "Ekrano %d, Monitoro %d"
+#: settings/xfdesktop-file-icon-settings.c:92
+#: src/xfdesktop-special-file-icon.c:271 src/xfdesktop-special-file-icon.c:305
+msgid "File System"
+msgstr "Dosiersistemo"
 
-#: ../settings/main.c:1255
-#, c-format
-msgid "Screen %d"
-msgstr "Ekrano %d"
+#: settings/xfdesktop-file-icon-settings.c:94
+#: src/xfdesktop-special-file-icon.c:273
+msgid "Trash"
+msgstr "Rubujo"
 
-#: ../settings/main.c:1260
-#, c-format
-msgid "Monitor %d (%s)"
-msgstr ""
+#: settings/xfdesktop-file-icon-settings.c:96
+msgid "Devices"
+msgstr "Aparatoj"
 
-#: ../settings/main.c:1264
-#, fuzzy, c-format
-msgid "Monitor %d"
-msgstr "Ekrano %d, Monitoro %d"
+#: settings/xfdesktop-file-icon-settings.c:98
+msgid "Network Shares"
+msgstr "Retaj komunaĵoj"
 
-#: ../settings/main.c:1477
-msgid "Settings manager socket"
-msgstr ""
+#: settings/xfdesktop-file-icon-settings.c:100
+msgid "Removable Disks and Drives"
+msgstr "Demeteblaj diskoj kaj diskingoj"
 
-#: ../settings/main.c:1477
-msgid "SOCKET ID"
-msgstr ""
+#: settings/xfdesktop-file-icon-settings.c:102
+msgid "Fixed Disks and Drives"
+msgstr "Fiksaj diskoj kaj diskingoj"
 
-#: ../settings/main.c:1478
-#, fuzzy
-msgid "Version information"
-msgstr "Informo"
+#: settings/xfdesktop-file-icon-settings.c:104
+msgid "Other Devices"
+msgstr "Aliaj aparatoj"
 
-#: ../settings/main.c:1498
-#, c-format
-msgid "Type '%s --help' for usage."
-msgstr ""
-
-#: ../settings/main.c:1510
-msgid "The Xfce development team. All rights reserved."
-msgstr ""
-
-#: ../settings/main.c:1511
-#, c-format
-msgid "Please report bugs to <%s>."
-msgstr ""
-
-#: ../settings/main.c:1518
-msgid "Desktop Settings"
-msgstr "Labortablaj Parametroj"
-
-#: ../settings/main.c:1520
-#, fuzzy
-msgid "Unable to contact settings server"
-msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#: ../settings/xfce-backdrop-settings.desktop.in.h:1
-#, fuzzy
-msgid "Desktop "
-msgstr "Labortablo"
-
-#: ../settings/xfce-backdrop-settings.desktop.in.h:2
-msgid "Set desktop background and menu and icon behaviour"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:1
-msgid "<b>Adjustments</b>"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:2
-#, fuzzy
-msgid "<b>Colors</b>"
-msgstr "<b>Laborspaco %d</b>"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:3
-#, fuzzy
-msgid "<b>Image</b>"
-msgstr "<b>Laborspaco %d</b>"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:4
-#, fuzzy
-msgid "<b>Images</b>"
-msgstr "<b>Laborspaco %d</b>"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:5
-msgid "Add an image to the list"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:6
-#: ../settings/xfdesktop-settings-ui.glade.h:6
-msgid "Auto"
-msgstr "Aŭtomate"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:7
-msgid "Automatically pick a random image from a list file"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:8
-#, fuzzy
-msgid "B_rightness:"
-msgstr "Agordu la _Luminancon:"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:9
-#: ../settings/xfdesktop-settings-ui.glade.h:8
-msgid "Centered"
-msgstr "Centrigita"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:10
-msgid "Create a new list, or load an existing one"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:11
-msgid "Don't display an image at all"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:12
-#: ../settings/xfdesktop-settings-ui.glade.h:12
-#, fuzzy
-msgid "Horizontal gradient"
-msgstr "Horizontala Gradiento"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:13
-#, fuzzy
-msgid "Image _list"
-msgstr "Bildajn Dosierojn"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:14
-msgid "Increase or decrease the brightness of the final image"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:15
-msgid "Increase or decrease the color saturation of the final image"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:16
-msgid "Remove the selected image(s) from the list"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:17
-msgid "Sa_turation:"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:18
-#: ../settings/xfdesktop-settings-ui.glade.h:23
-msgid "Scaled"
-msgstr "Laŭskaligita"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:19
-#, fuzzy
-msgid "Select First Color"
-msgstr "Un_uan Koloron:"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:20
-#, fuzzy
-msgid "Select Second Color"
-msgstr "_Duan Koloron:"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:21
-msgid "Select a single image as the backdrop"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:22
-#: ../settings/xfdesktop-settings-ui.glade.h:32
-#, fuzzy
-msgid "Solid color"
-msgstr "Solida Koloro"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:23
-msgid "Specifies the \"right\" or \"bottom\" color of the gradient"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:24
+#. TRANSLATORS: Please split the message in half with '\n' so the dialog will
+#. not be too wide.
+#: settings/xfdesktop-icon-settings.c:84
 msgid ""
-"Specifies the solid color, or the \"left\" or \"top\" color of the gradient"
-msgstr ""
+"Would you like to arrange all existing\n"
+"icons according to the selected orientation?"
+msgstr "Ĉu vi volas aranĝi ĉiujn ekzistantajn\nbildsimbolojn laŭ la elektita orientiĝo?"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:25
-msgid "Specify how the image will be resized to fit the screen"
-msgstr ""
+#: settings/xfdesktop-icon-settings.c:88
+msgid "Arrange icons"
+msgstr "Aranĝi bildsimbolojn"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:26
-msgid "Specify the style of the color drawn behind the backdrop image"
-msgstr ""
+#. printf is to be translator-friendly
+#: settings/xfdesktop-icon-settings.c:92 src/xfdesktop-file-icon-manager.c:823
+#: src/xfdesktop-file-icon-manager.c:1383
+#, c-format
+msgid "Unable to launch \"%s\":"
+msgstr "Ne eblas lanĉi \"%s\":"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:27
-#, fuzzy
-msgid "St_yle:"
-msgstr "Stilon:"
+#: settings/xfdesktop-icon-settings.c:93 src/xfdesktop-file-icon-manager.c:825
+#: src/xfdesktop-file-icon-manager.c:1068
+#: src/xfdesktop-file-icon-manager.c:1116
+#: src/xfdesktop-file-icon-manager.c:1385 src/xfdesktop-file-utils.c:578
+#: src/xfdesktop-file-utils.c:1461 src/xfdesktop-file-utils.c:1486
+#: src/xfdesktop-file-utils.c:1596 src/xfdesktop-file-utils.c:1660
+msgid "Launch Error"
+msgstr "Lanĉa eraro"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:28
-#: ../settings/xfdesktop-settings-ui.glade.h:34
-msgid "Stretched"
-msgstr "Elstreĉita"
+#: settings/xfdesktop-icon-settings.c:95
+#: settings/xfdesktop-settings-ui.glade:198
+#: src/xfdesktop-file-icon-manager.c:761 src/xfdesktop-file-icon-manager.c:827
+#: src/xfdesktop-file-icon-manager.c:1072
+#: src/xfdesktop-file-icon-manager.c:1120
+#: src/xfdesktop-file-icon-manager.c:1387
+#: src/xfdesktop-file-icon-manager.c:4008 src/xfdesktop-file-utils.c:581
+#: src/xfdesktop-file-utils.c:698 src/xfdesktop-file-utils.c:753
+#: src/xfdesktop-file-utils.c:817 src/xfdesktop-file-utils.c:878
+#: src/xfdesktop-file-utils.c:939 src/xfdesktop-file-utils.c:987
+#: src/xfdesktop-file-utils.c:1006 src/xfdesktop-file-utils.c:1120
+#: src/xfdesktop-file-utils.c:1216 src/xfdesktop-file-utils.c:1404
+#: src/xfdesktop-file-utils.c:1465 src/xfdesktop-file-utils.c:1488
+#: src/xfdesktop-file-utils.c:1600 src/xfdesktop-file-utils.c:1664
+#: src/xfdesktop-file-utils.c:1735 src/xfdesktop-file-utils.c:1805
+#: src/xfdesktop-volume-icon.c:385 src/xfdesktop-volume-icon.c:433
+#: src/xfdesktop-volume-icon.c:515
+msgid "_Close"
+msgstr "_Fermi"
 
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:29
-#: ../settings/xfdesktop-settings-ui.glade.h:35
-msgid "Tiled"
-msgstr "Kaheligita"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:30
-#: ../settings/xfdesktop-settings-ui.glade.h:36
-msgid "Transparent"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:31
-#: ../settings/xfdesktop-settings-ui.glade.h:39
-#, fuzzy
-msgid "Vertical gradient"
-msgstr "Vertikala Gradiento"
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:32
-#: ../settings/xfdesktop-settings-ui.glade.h:40
-msgid "Zoomed"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:33
-msgid "_None"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-appearance-frame-ui.glade.h:34
-msgid "_Single image"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:1
-#, fuzzy
-msgid "<b>Appearance</b>"
-msgstr "<b>Laborspaco %d</b>"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:2
-#, fuzzy
-msgid "<b>Default Icons</b>"
-msgstr "<b>Laborspaco %d</b>"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:3
-msgid "<b>Desktop Menu</b>"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:4
-msgid "<b>Window List Menu</b>"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:5
-msgid "Alt"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:7
-#, fuzzy
-msgid "B_utton:"
-msgstr "Butono"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:9
-#, fuzzy
-msgid "Control"
-msgstr "Partoprenanto"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:10 ../src/xfce-desktop.c:729
+#: settings/xfdesktop-keyboard-shortcuts-settings.c:38
+#: settings/xfdesktop-settings-ui.glade:162
+#: settings/xfdesktop-settings.desktop.in:4 src/xfce-desktop.c:640
 msgid "Desktop"
 msgstr "Labortablo"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:11
-msgid "File/launcher icons"
-msgstr ""
+#: settings/xfdesktop-keyboard-shortcuts-settings.c:48
+msgid "Icons"
+msgstr "Bildsimboloj"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:13
-#, fuzzy
-msgid "Icon _size:"
-msgstr "Piktograma redaktilo"
+#: settings/xfdesktop-keyboard-shortcuts-settings.c:57
+msgid "Window Icons"
+msgstr "Fenestraj bildsimboloj"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:14
-#, fuzzy
-msgid "Icon _type:"
-msgstr "Piktograma redaktilo"
+#: settings/xfdesktop-keyboard-shortcuts-settings.c:67
+msgid "File Icons"
+msgstr "Dosieraj bildsimboloj"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:15
-msgid "Label trans_parency:"
-msgstr ""
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:19
+msgid "Solid color"
+msgstr "Unu koloro"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:16
-msgid "Left"
-msgstr ""
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:22
+msgid "Horizontal gradient"
+msgstr "Horizontala gradiento"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:17
-msgid "Middle"
-msgstr ""
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:25
+msgid "Vertical gradient"
+msgstr "Vertikala gradiento"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:18
-#, fuzzy
-msgid "Minimized application icons"
-msgstr "Montru la _aplikaĵajn piktogramojn"
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:28
+msgid "Transparent"
+msgstr "Travidebla"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:19
-msgid "Mo_difier:"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:20
-msgid "Modi_fier:"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:21
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:41
+#: settings/xfdesktop-settings-ui.glade:60
+#: settings/xfdesktop-settings-ui.glade:97
+#: settings/xfdesktop-settings-ui.glade:117
 msgid "None"
-msgstr ""
+msgstr "Nenio"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:22
-msgid "Right"
-msgstr ""
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:45
+msgid "Centered"
+msgstr "Centrigita"
 
-#: ../settings/xfdesktop-settings-ui.glade.h:24
-msgid "Set desktop background and menu and icon behavior"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:25
-#, fuzzy
-msgid "Sh_ow application icons in menu"
-msgstr "Montru la _piktogramojn ĉe la menuo"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:26
-msgid "Shift"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:27
-#, fuzzy
-msgid "Show _application icons in menu"
-msgstr "Montru la _piktogramojn ĉe la menuo"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:28
-#, fuzzy
-msgid "Show _window list menu on desktop middle click"
-msgstr "Montru la fenestran _liston"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:29
-#, fuzzy
-msgid "Include applications menu on _desktop right click"
-msgstr "Montru la labortablan _menuon"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:30
-msgid "Show s_ticky windows only in active workspace"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:31
-msgid "Show workspace _names in list"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:33
-msgid ""
-"Specify the transparency level for the rounded label drawn behind the icon "
-"text"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:37
-msgid "Use _submenus for the windows in each workspace"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:38
-#, fuzzy
-msgid "Use custom _font size:"
-msgstr "Uzu _personan menuan dosieron:"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:41
-msgid "_Background"
-msgstr ""
-
-#: ../settings/xfdesktop-settings-ui.glade.h:42
-#, fuzzy
-msgid "_Button:"
-msgstr "Butono"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:43
-#, fuzzy
-msgid "_Edit desktop menu"
-msgstr "_Modifiu Menuon"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:44
-#, fuzzy
-msgid "_Icons"
-msgstr "Piktogramoj"
-
-#: ../settings/xfdesktop-settings-ui.glade.h:45
-#, fuzzy
-msgid "_Menus"
-msgstr "Menuaj Dosieroj"
-
-#: ../src/main.c:238
-#, fuzzy
-msgid "Display version information"
-msgstr "Informo"
-
-#: ../src/main.c:239
-#, fuzzy
-msgid "Reload all settings, refresh image list"
-msgstr ""
-"    -reload      Reŝargu ĉiujn parametrojn, refreŝigu la bildan liston\n"
-
-#: ../src/main.c:240
-#, fuzzy
-msgid "Pop up the menu (at the current mouse position)"
-msgstr "    -menu        Ŝprucigu la menuon (ĉe la kuranta muspozicio)\n"
-
-#: ../src/main.c:241
-#, fuzzy
-msgid "Pop up the window list (at the current mouse position)"
-msgstr ""
-"    -windowlist  Ŝprucigu la fenestran liston (ĉe la kuranta muspozicio)\n"
-
-#: ../src/main.c:242
-#, fuzzy
-msgid "Cause xfdesktop to quit"
-msgstr "    -quit        Faras ke xfdesktop adiaŭas\n"
-
-#: ../src/main.c:262
-#, fuzzy, c-format
-msgid "Failed to parse arguments: %s\n"
-msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#: ../src/main.c:270
-#, c-format
-msgid "This is %s version %s, running on Xfce %s.\n"
-msgstr ""
-
-#: ../src/main.c:272
-#, c-format
-msgid "Built with GTK+ %d.%d.%d, linked with GTK+ %d.%d.%d."
-msgstr ""
-
-#: ../src/main.c:276
-#, c-format
-msgid "Build options:\n"
-msgstr ""
-
-#: ../src/main.c:277
-#, c-format
-msgid "    Desktop Menu:        %s\n"
-msgstr ""
-
-#: ../src/main.c:279 ../src/main.c:286 ../src/main.c:293
-#, fuzzy
-msgid "enabled"
-msgstr "Laŭskaligita"
-
-#: ../src/main.c:281 ../src/main.c:288 ../src/main.c:295
-#, fuzzy
-msgid "disabled"
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:49
+msgid "Tiled"
 msgstr "Kaheligita"
 
-#: ../src/main.c:284
-#, fuzzy, c-format
-msgid "    Desktop Icons:       %s\n"
-msgstr "Labortabla Menuo"
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:53
+msgid "Stretched"
+msgstr "Elstreĉita"
 
-#: ../src/main.c:291
-#, fuzzy, c-format
-msgid "    Desktop File Icons:  %s\n"
-msgstr "Labortabla Menuo"
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:57
+msgid "Scaled"
+msgstr "Laŭskaligita"
 
-#: ../src/main.c:322
-#, c-format
-msgid "%s is not running.\n"
-msgstr ""
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:61
+msgid "Zoomed"
+msgstr "Zomita"
 
-#: ../src/menu.c:106
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:65
+msgid "Spanning Screens"
+msgstr "Sternita tra la ekranoj"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:172
+#: src/xfdesktop-monitor-chooser-ui.glade:34
+msgid "Apply"
+msgstr "Apliki"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:187
+msgid "St_yle:"
+msgstr "St_ilo:"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:202
+msgid "Specify how the image will be resized to fit the screen."
+msgstr "Difini kiel la bildo estos regrandigita por konveni al la ekrano."
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:223
+msgid "Specify the style of the color drawn behind the backdrop image."
+msgstr "Difini la stilon de la koloro desegnata malantaŭ la fonbildo."
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:245
+msgid "Specifies the solid color, or the \"left\" or \"top\" color of the gradient."
+msgstr "Difinas la solan koloron, aŭ la \"maldekstran\" aŭ \"supran\" koloron de la gradiento."
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:246
+msgid "Select First Color"
+msgstr "Elektu la unuan koloron"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:259
+msgid "Specifies the \"right\" or \"bottom\" color of the gradient."
+msgstr "Difinas la \"dekstran\" aŭ \"malsupran\" koloron de la gradiento."
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:260
+msgid "Select Second Color"
+msgstr "Elektu la duan koloron"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:269
+msgid "Apply to all _workspaces"
+msgstr "Apliki al ĉiuj labor_spacoj"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:287
+msgid "_Folder:"
+msgstr "_Dosierujo:"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:301
+msgid "C_olor:"
+msgstr "K_oloro:"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:370
+msgid "Change the _background "
+msgstr "Ŝanĝi la _fonbildon "
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:375
+msgid ""
+"Automatically select a different background from the current directory."
+msgstr "Aŭtomate elekti alian fonbildon el la nuna dosierujo."
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:391
+msgid "Specify how often the background will change."
+msgstr "Difini kiom ofte la fonbildo ŝanĝiĝos."
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:393
+msgid "in seconds:"
+msgstr "en sekundoj:"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:394
+msgid "in minutes:"
+msgstr "en minutoj:"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:395
+msgid "in hours:"
+msgstr "en horoj:"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:396
+msgid "at start up"
+msgstr "ĉe startigo"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:397
+msgid "every hour"
+msgstr "ĉiuhore"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:398
+msgid "every day"
+msgstr "ĉiutage"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:399
+msgid "chronologically"
+msgstr "kronologie"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:414
+msgid "Amount of time before a different background is selected."
+msgstr "Tempo antaŭ ol alia fonbildo estas elektata."
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:425
+msgid "_Random Order"
+msgstr "_Hazarda ordo"
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:431
+msgid ""
+"Randomly selects another image from the same directory when the wallpaper is"
+" to cycle."
+msgstr "Elektas hazarde alian bildon el la sama dosierujo, kiam la fonbildo devas ŝanĝiĝi."
+
+#: settings/xfdesktop-settings-appearance-frame-ui.glade:450
+msgid "_Pause video if window overlaps desktop"
+msgstr "_Paŭzigi la videon se fenestro kovras la labortablon"
+
+#: settings/xfdesktop-settings-ui.glade:43
+#: settings/xfdesktop-settings-ui.glade:80
+msgid "Left"
+msgstr "Maldekstra"
+
+#: settings/xfdesktop-settings-ui.glade:46
+#: settings/xfdesktop-settings-ui.glade:83
+msgid "Middle"
+msgstr "Meza"
+
+#: settings/xfdesktop-settings-ui.glade:49
+#: settings/xfdesktop-settings-ui.glade:86
+msgid "Right"
+msgstr "Dekstra"
+
+#: settings/xfdesktop-settings-ui.glade:63
+#: settings/xfdesktop-settings-ui.glade:100
+msgid "Shift"
+msgstr "Majuskliga klavo"
+
+#: settings/xfdesktop-settings-ui.glade:66
+#: settings/xfdesktop-settings-ui.glade:103
+msgid "Alt"
+msgstr "Alt"
+
+#: settings/xfdesktop-settings-ui.glade:69
+#: settings/xfdesktop-settings-ui.glade:106
+msgid "Control"
+msgstr "Stirklavo"
+
+#: settings/xfdesktop-settings-ui.glade:120
+msgid "Minimized application icons"
+msgstr "Bildsimboloj de minimumigitaj aplikaĵoj"
+
+#: settings/xfdesktop-settings-ui.glade:123
+msgid "File/launcher icons"
+msgstr "Bildsimboloj de dosieroj kaj lanĉiloj"
+
+#: settings/xfdesktop-settings-ui.glade:134
+msgid "Top Left Vertical"
+msgstr "Supre maldekstre, vertikale"
+
+#: settings/xfdesktop-settings-ui.glade:137
+msgid "Top Left Horizontal"
+msgstr "Supre maldekstre, horizontale"
+
+#: settings/xfdesktop-settings-ui.glade:140
+msgid "Top Right Vertical"
+msgstr "Supre dekstre, vertikale"
+
+#: settings/xfdesktop-settings-ui.glade:143
+msgid "Top Right Horizontal"
+msgstr "Supre dekstre, horizontale"
+
+#: settings/xfdesktop-settings-ui.glade:146
+msgid "Bottom Left Vertical"
+msgstr "Malsupre maldekstre, vertikale"
+
+#: settings/xfdesktop-settings-ui.glade:149
+msgid "Bottom Left Horizontal"
+msgstr "Malsupre maldekstre, horizontale"
+
+#: settings/xfdesktop-settings-ui.glade:152
+msgid "Bottom Right Vertical"
+msgstr "Malsupre dekstre, vertikale"
+
+#: settings/xfdesktop-settings-ui.glade:155
+msgid "Bottom Right Horizontal"
+msgstr "Malsupre dekstre, horizontale"
+
+#: settings/xfdesktop-settings-ui.glade:182
+msgid "_Help"
+msgstr "_Helpo"
+
+#: settings/xfdesktop-settings-ui.glade:238
+msgid "_Background"
+msgstr "_Fono"
+
+#: settings/xfdesktop-settings-ui.glade:271
+msgid "Include applications menu on _desktop right click"
+msgstr "Inkluzivi la menuon de aplikaĵoj ĉe _dekstra klako sur la labortablo"
+
+#: settings/xfdesktop-settings-ui.glade:304
+msgid "_Button:"
+msgstr "_Butono:"
+
+#: settings/xfdesktop-settings-ui.glade:338
+msgid "Mo_difier:"
+msgstr "Mo_difa klavo:"
+
+#: settings/xfdesktop-settings-ui.glade:376
+msgid "Show _application icons in menu"
+msgstr "Montri bildsimbolojn de _aplikaĵoj en la menuo"
+
+#: settings/xfdesktop-settings-ui.glade:398
+msgid "_Edit desktop menu"
+msgstr "_Redakti la labortablan menuon"
+
+#: settings/xfdesktop-settings-ui.glade:432
+msgid "<b>Desktop Menu</b>"
+msgstr "<b>Labortabla menuo</b>"
+
+#: settings/xfdesktop-settings-ui.glade:461
+msgid "Show _window list menu on desktop middle click"
+msgstr "Montri la menuon de _fenestroj ĉe meza klako sur la labortablo"
+
+#: settings/xfdesktop-settings-ui.glade:494
+msgid "B_utton:"
+msgstr "B_utono:"
+
+#: settings/xfdesktop-settings-ui.glade:528
+msgid "Modi_fier:"
+msgstr "Modi_fa klavo:"
+
+#: settings/xfdesktop-settings-ui.glade:566
+msgid "Sh_ow application icons in menu"
+msgstr "M_ontri bildsimbolojn de aplikaĵoj en la menuo"
+
+#: settings/xfdesktop-settings-ui.glade:583
+msgid "List windows on a_ll workspaces"
+msgstr "Listigi fenestrojn de ĉiuj _laborspacoj"
+
+#: settings/xfdesktop-settings-ui.glade:600
+msgid "Show workspace _names in list"
+msgstr "Montri _nomojn de laborspacoj en la listo"
+
+#: settings/xfdesktop-settings-ui.glade:623
+msgid "Use _submenus for the windows in each workspace"
+msgstr "Uzi _submenuojn por la fenestroj de ĉiu laborspaco"
+
+#: settings/xfdesktop-settings-ui.glade:646
+msgid "Show s_ticky windows only in active workspace"
+msgstr "Montri al_gluitajn fenestrojn nur en la aktiva laborspaco"
+
+#: settings/xfdesktop-settings-ui.glade:662
+msgid "Show a section listing all _urgent windows on other workspaces"
+msgstr "Montri sekcion kun ĉiuj _urĝaj fenestroj de aliaj laborspacoj"
+
+#: settings/xfdesktop-settings-ui.glade:678
+msgid "Show a_dd and remove workspace options in list"
+msgstr "Montri en la listo opciojn por al_doni kaj forigi laborspacojn"
+
+#: settings/xfdesktop-settings-ui.glade:707
+msgid "<b>Window List Menu</b>"
+msgstr "<b>Menuo de la fenestra listo</b>"
+
+#: settings/xfdesktop-settings-ui.glade:728
+msgid "_Menus"
+msgstr "_Menuoj"
+
+#: settings/xfdesktop-settings-ui.glade:753
+msgid "Icon _type:"
+msgstr "_Tipo de bildsimboloj:"
+
+#: settings/xfdesktop-settings-ui.glade:813
+msgid "Icon _size:"
+msgstr "Gran_do de bildsimboloj:"
+
+#: settings/xfdesktop-settings-ui.glade:829
+msgid "48"
+msgstr "48"
+
+#: settings/xfdesktop-settings-ui.glade:840
+msgid "Fo_nt size:"
+msgstr "Gran_do de tiparo:"
+
+#: settings/xfdesktop-settings-ui.glade:860
+msgid "12"
+msgstr "12"
+
+#: settings/xfdesktop-settings-ui.glade:871
+msgid "Show icon toolt_ips. Size:"
+msgstr "Montri ŝpru_chelpojn de bildsimboloj. Grando:"
+
+#: settings/xfdesktop-settings-ui.glade:890
+msgid "Size of the tooltip preview image."
+msgstr "Grando de la antaŭvida bildo en ŝpruchelpo."
+
+#: settings/xfdesktop-settings-ui.glade:892
+msgid "64"
+msgstr "64"
+
+#: settings/xfdesktop-settings-ui.glade:903
+msgid "Font co_lor:"
+msgstr "Ko_loro de tiparo:"
+
+#: settings/xfdesktop-settings-ui.glade:941
+msgid "Label bac_kground color:"
+msgstr "Fona koloro de eti_kedoj:"
+
+#: settings/xfdesktop-settings-ui.glade:984
+msgid "<b>Appearance</b>"
+msgstr "<b>Aspekto</b>"
+
+#: settings/xfdesktop-settings-ui.glade:1019
+msgid "Placement _direction:"
+msgstr "_Direkto de lokado:"
+
+#: settings/xfdesktop-settings-ui.glade:1059
+msgid "Show icons only on _primary display"
+msgstr "Montri bildsimbolojn nur sur la _ĉefa ekrano"
+
+#: settings/xfdesktop-settings-ui.glade:1074
+msgid "Single click to _activate items"
+msgstr "_Aktivigi erojn per unuopa klako"
+
+#: settings/xfdesktop-settings-ui.glade:1090
+msgid "_Underline text on hover"
+msgstr "_Substreki tekston kiam la muskursoro estas super ĝi"
+
+#: settings/xfdesktop-settings-ui.glade:1106
+msgid "Show confirmation dialog before arran_ging icons"
+msgstr "Montri konfirman dialogon antaŭ ol _aranĝi bildsimbolojn"
+
+#: settings/xfdesktop-settings-ui.glade:1127
+msgid "Behavior"
+msgstr "Konduto"
+
+#: settings/xfdesktop-settings-ui.glade:1150
+msgid "Desktop _Icons"
+msgstr "Labortablaj _bildsimboloj"
+
+#: settings/xfdesktop-settings-ui.glade:1204
+msgid ""
+"File/Launcher icons are not enabled. You can enable them from the \"Desktop "
+"Icons\" tab."
+msgstr "Bildsimboloj de dosieroj kaj lanĉiloj ne estas ebligitaj. Vi povas ebligi ilin en la langeto \"Labortablaj bildsimboloj\"."
+
+#: settings/xfdesktop-settings-ui.glade:1250
+msgid "Show hidden files on the desktop"
+msgstr "Montri kaŝitajn dosierojn sur la labortablo"
+
+#: settings/xfdesktop-settings-ui.glade:1266
+msgid "Show t_humbnails"
+msgstr "Montri _bildetojn"
+
+#: settings/xfdesktop-settings-ui.glade:1271
+msgid ""
+"Select this option to display preview-able files on the desktop as "
+"automatically generated thumbnail icons."
+msgstr "Elektu tiun ĉi opcion por montri antaŭvideblajn dosierojn sur la labortablo kiel aŭtomate kreitajn bildetojn."
+
+#: settings/xfdesktop-settings-ui.glade:1283
+msgid "Show \"Delete\" option in file context menu"
+msgstr "Montri la opcion \"Forigi\" en la kunteksta menuo de dosieroj"
+
+#: settings/xfdesktop-settings-ui.glade:1300
+msgid "_Arrange folders before files"
+msgstr "_Ordigi dosierujojn antaŭ dosieroj"
+
+#: settings/xfdesktop-settings-ui.glade:1317
+msgid "Always auto-assign icon _layouts to new monitors"
+msgstr "Ĉiam aŭtomate atribui _aranĝojn de bildsimboloj al novaj ekranoj"
+
+#: settings/xfdesktop-settings-ui.glade:1338
+msgid "General"
+msgstr "Ĝenerala"
+
+#: settings/xfdesktop-settings-ui.glade:1367
+msgid "Show _emblems on file icons"
+msgstr "Montri _emblemojn sur dosieraj bildsimboloj"
+
+#: settings/xfdesktop-settings-ui.glade:1372
+msgid ""
+"Unchecking this hides all of the emblems below, without changing their "
+"individual settings."
+msgstr "Malmarki tion kaŝas ĉiujn subajn emblemojn, sen ŝanĝi iliajn apartajn agordojn."
+
+#: settings/xfdesktop-settings-ui.glade:1385
+msgid "Show user-assi_gned emblems"
+msgstr "Montri emblemojn atribuitajn de la _uzanto"
+
+#: settings/xfdesktop-settings-ui.glade:1390
+msgid ""
+"Select this option to show emblems that were manually assigned to a file, "
+"e.g. via Thunar's Properties dialog."
+msgstr "Elektu tiun ĉi opcion por montri emblemojn permane atribuitajn al dosiero, ekz. per la dialogo de ecoj de Thunar."
+
+#: settings/xfdesktop-settings-ui.glade:1404
+msgid "Show _symlink emblem"
+msgstr "Montri la emblemon de _simbola ligilo"
+
+#: settings/xfdesktop-settings-ui.glade:1409
+msgid ""
+"Select this option to overlay an emblem on desktop icons that are symbolic "
+"links."
+msgstr "Elektu tiun ĉi opcion por surmeti emblemon sur labortablajn bildsimbolojn, kiuj estas simbolaj ligiloj."
+
+#: settings/xfdesktop-settings-ui.glade:1423
+msgid "Show _read-only emblem"
+msgstr "Montri la emblemon de _nurlegebla dosiero"
+
+#: settings/xfdesktop-settings-ui.glade:1428
+msgid ""
+"Select this option to overlay an emblem on desktop icons for files you don't"
+" have permission to write to."
+msgstr "Elektu tiun ĉi opcion por surmeti emblemon sur labortablajn bildsimbolojn de dosieroj, al kiuj vi ne rajtas skribi."
+
+#: settings/xfdesktop-settings-ui.glade:1442
+msgid "Show _unreadable emblem"
+msgstr "Montri la emblemon de ne_legebla dosiero"
+
+#: settings/xfdesktop-settings-ui.glade:1447
+msgid ""
+"Select this option to overlay an emblem on desktop icons for files you don't"
+" have permission to read."
+msgstr "Elektu tiun ĉi opcion por surmeti emblemon sur labortablajn bildsimbolojn de dosieroj, kiujn vi ne rajtas legi."
+
+#: settings/xfdesktop-settings-ui.glade:1465
+msgid "Emblems"
+msgstr "Emblemoj"
+
+#: settings/xfdesktop-settings-ui.glade:1509
+msgid "Default Icons"
+msgstr "Defaŭltaj bildsimboloj"
+
+#: settings/xfdesktop-settings-ui.glade:1539
+msgid "_File/Launcher Icons"
+msgstr "Bildsimboloj de _dosieroj kaj lanĉiloj"
+
+#: settings/xfdesktop-settings-ui.glade:1565
+msgid "_Keyboard Shortcuts"
+msgstr "_Fulmoklavoj"
+
+#: settings/xfdesktop-settings.desktop.in:5
+msgid "Set desktop background and menu and icon behavior"
+msgstr "Agordi la fonbildon de la labortablo kaj la konduton de menuo kaj bildsimboloj"
+
+#: settings/xfdesktop-settings.desktop.in:17
+msgid "desktop;background;wallpaper;settings;xfce;"
+msgstr "labortablo;fono;fonbildo;agordoj;xfce;desktop;background;wallpaper;settings;"
+
+#: src/menu.c:82
 msgid "_Applications"
-msgstr ""
+msgstr "_Aplikaĵoj"
 
-#: ../src/windowlist.c:235
+#: src/windowlist.c:78
 msgid "Window List"
-msgstr ""
+msgstr "Listo de fenestroj"
 
-#: ../src/windowlist.c:261
+#: src/xfce-desktop.c:1276
+msgid "The \"gtk\" plugin for gstreamer required for video playback was not found"
+msgstr "La kromprogramo \"gtk\" de gstreamer, necesa por ludi videon, ne troviĝis"
+
+#: src/xfce-desktop.c:1340
+msgid "Unable to create gstreamer video player"
+msgstr "Ne eblas krei videoludilon de gstreamer"
+
+#: src/xfdesktop-application.c:278
+msgid "Display version information"
+msgstr "Montri informojn pri versio"
+
+#: src/xfdesktop-application.c:279
+msgid "Reload all settings"
+msgstr "Reŝargi ĉiujn agordojn"
+
+#: src/xfdesktop-application.c:280
+msgid "Advance to the next wallpaper on the current workspace"
+msgstr "Iri al la sekva fonbildo sur la nuna laborspaco"
+
+#: src/xfdesktop-application.c:281
+msgid "Pop up the menu (at the current mouse position)"
+msgstr "Aperigi la menuon (ĉe la nuna pozicio de la muso)"
+
+#: src/xfdesktop-application.c:282
+msgid "Pop up the window list (at the current mouse position)"
+msgstr "Aperigi la liston de fenestroj (ĉe la nuna pozicio de la muso)"
+
+#: src/xfdesktop-application.c:284
+msgid "Automatically arrange all the icons on the desktop"
+msgstr "Aŭtomate aranĝi ĉiujn bildsimbolojn sur la labortablo"
+
+#: src/xfdesktop-application.c:287
+msgid "Disable debug messages"
+msgstr "Malebligi sencimigajn mesaĝojn"
+
+#: src/xfdesktop-application.c:289
+msgid "Do not wait for a window manager on startup"
+msgstr "Ne atendi fenestran administradilon ĉe startigo"
+
+#: src/xfdesktop-application.c:291
+msgid "Cause xfdesktop to quit"
+msgstr "Ĉesigi xfdesktop"
+
+#: src/xfdesktop-application.c:1263
 #, c-format
-msgid "<b>Workspace %d</b>"
-msgstr "<b>Laborspaco %d</b>"
+msgid "This is %s version %s, running on Xfce %s.\n"
+msgstr "Tio estas %s versio %s, rulanta sur Xfce %s.\n"
 
-#: ../src/windowlist.c:270
-#, fuzzy, c-format
-msgid "Workspace %d"
-msgstr "<b>Laborspaco %d</b>"
-
-#: ../src/windowlist.c:272
+#: src/xfdesktop-application.c:1265
 #, c-format
-msgid "<i>Workspace %d</i>"
-msgstr "<i>Laborspaco %d</i>"
+msgid "Built with GTK+ %d.%d.%d, linked with GTK+ %d.%d.%d."
+msgstr "Konstruita kun GTK+ %d.%d.%d, ligita kun GTK+ %d.%d.%d."
 
-#: ../src/windowlist.c:368 ../src/windowlist.c:371
-msgid "_Add Workspace"
-msgstr "_Aldonu Laborspacon"
+#: src/xfdesktop-application.c:1273
+msgid "Build options:\n"
+msgstr "Opcioj de konstruo:\n"
 
-#: ../src/windowlist.c:379
+#: src/xfdesktop-application.c:1274
 #, c-format
-msgid "_Remove Workspace %d"
-msgstr "_Forigu Laborspacon %d"
+msgid "    Desktop Menu:        %s\n"
+msgstr "    Labortabla menuo:    %s\n"
 
-#: ../src/windowlist.c:382
+#: src/xfdesktop-application.c:1276 src/xfdesktop-application.c:1283
+#: src/xfdesktop-application.c:1290
+msgid "enabled"
+msgstr "ebligita"
+
+#: src/xfdesktop-application.c:1278 src/xfdesktop-application.c:1285
+#: src/xfdesktop-application.c:1292
+msgid "disabled"
+msgstr "malebligita"
+
+#: src/xfdesktop-application.c:1281
 #, c-format
-msgid "_Remove Workspace '%s'"
-msgstr "_Forigu Laborspacon '%s'"
+msgid "    Desktop Icons:       %s\n"
+msgstr "    Labortablaj bildsimboloj:       %s\n"
 
-#: ../src/xfce-desktop.c:1006
-#, fuzzy, c-format
-msgid "Unable to load image from backdrop list file \"%s\""
-msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
+#: src/xfdesktop-application.c:1288
+#, c-format
+msgid "    Desktop File Icons:  %s\n"
+msgstr "    Dosieraj bildsimboloj de la labortablo:  %s\n"
 
-#: ../src/xfce-desktop.c:1008
-#, fuzzy
-msgid "Desktop Error"
-msgstr "Labortablo"
+#: src/xfdesktop-application.c:1355
+#, c-format
+msgid "%s is already running"
+msgstr "%s jam estas rulanta"
 
-#: ../src/xfdesktop-file-icon-manager.c:465
-#: ../src/xfdesktop-file-icon-manager.c:482
-#, fuzzy, c-format
+#: src/xfdesktop-file-icon-manager.c:758 src/xfdesktop-file-utils.c:749
+#: src/xfdesktop-file-utils.c:813
+msgid "Rename Error"
+msgstr "Eraro de alinomado"
+
+#: src/xfdesktop-file-icon-manager.c:759 src/xfdesktop-file-utils.c:814
+msgid "The files could not be renamed"
+msgstr "Ne eblis alinomi la dosierojn"
+
+#: src/xfdesktop-file-icon-manager.c:760
+msgid "None of the icons selected support being renamed."
+msgstr "Neniu el la elektitaj bildsimboloj subtenas alinomadon."
+
+#: src/xfdesktop-file-icon-manager.c:1018
+#, c-format
+msgid "_Open With \"%s\""
+msgstr "_Malfermi per \"%s\""
+
+#: src/xfdesktop-file-icon-manager.c:1021
+#, c-format
+msgid "Open With \"%s\""
+msgstr "Malfermi per \"%s\""
+
+#: src/xfdesktop-file-icon-manager.c:1070
+#: src/xfdesktop-file-icon-manager.c:1118
+msgid ""
+"Unable to launch \"xfce-desktop-item-edit\", which is required to create and"
+" edit launchers and links on the desktop."
+msgstr "Ne eblas lanĉi \"xfce-desktop-item-edit\", kiu estas necesa por krei kaj redakti lanĉilojn kaj ligilojn sur la labortablo."
+
+#: src/xfdesktop-file-icon-manager.c:1672
+msgid "Choose Monitor Configuration"
+msgstr "Elektu agordon de ekrano"
+
+#: src/xfdesktop-file-icon-manager.c:1674
+#, c-format
+msgid ""
+"Would you like to assign an existing desktop icon layout to monitor "
+"<b>%s</b>?"
+msgstr "Ĉu vi volas atribui ekzistantan aranĝon de labortablaj bildsimboloj al la ekrano <b>%s</b>?"
+
+#: src/xfdesktop-file-icon-manager.c:1682
+msgid "Monitors"
+msgstr "Ekranoj"
+
+#: src/xfdesktop-file-icon-manager.c:1962
+msgid "_Open all"
+msgstr "_Malfermi ĉiujn"
+
+#: src/xfdesktop-file-icon-manager.c:1974
+msgid "Create _Launcher..."
+msgstr "Krei _lanĉilon..."
+
+#: src/xfdesktop-file-icon-manager.c:1984
+msgid "Create _URL Link..."
+msgstr "Krei l_igilon..."
+
+#: src/xfdesktop-file-icon-manager.c:1994
+msgid "Create _Folder..."
+msgstr "Krei _dosierujon..."
+
+#: src/xfdesktop-file-icon-manager.c:2033
+msgid "No templates installed"
+msgstr "Neniuj ŝablonoj instalitaj"
+
+#: src/xfdesktop-file-icon-manager.c:2051
+msgid "_Empty File"
+msgstr "_Malplena dosiero"
+
+#: src/xfdesktop-file-icon-manager.c:2060
+msgid "_Open All"
+msgstr "_Malfermi ĉiujn"
+
+#: src/xfdesktop-file-icon-manager.c:2073
+msgid "_Execute"
+msgstr "_Lanĉi"
+
+#: src/xfdesktop-file-icon-manager.c:2086
+msgid "Edit _Launcher"
+msgstr "Redakti _lanĉilon"
+
+#: src/xfdesktop-file-icon-manager.c:2134
+msgid "Ope_n With"
+msgstr "Malfermi _per"
+
+#: src/xfdesktop-file-icon-manager.c:2162
+#: src/xfdesktop-file-icon-manager.c:2179
+msgid "Ope_n With Other Application..."
+msgstr "Malfermi _per alia aplikaĵo..."
+
+#: src/xfdesktop-file-icon-manager.c:2170
+msgid "Set Defa_ult Application..."
+msgstr "Agordi _defaŭltan aplikaĵon..."
+
+#: src/xfdesktop-file-icon-manager.c:2226
+msgid "Paste Into Folder"
+msgstr "Enmeti en dosierujon"
+
+#: src/xfdesktop-file-icon-manager.c:2257
+msgid "_Rename..."
+msgstr "_Alinomi..."
+
+#: src/xfdesktop-file-icon-manager.c:2308
+msgid "_Open in New Window"
+msgstr "_Malfermi en nova fenestro"
+
+#: src/xfdesktop-file-icon-manager.c:2315
+#: src/xfdesktop-window-icon-manager.c:305
+msgid "Arrange Desktop _Icons"
+msgstr "Aranĝi labortablajn _bildsimbolojn"
+
+#: src/xfdesktop-file-icon-manager.c:2330
+#: src/xfdesktop-window-icon-manager.c:319
+msgid "_Next Background"
+msgstr "_Sekva fonbildo"
+
+#: src/xfdesktop-file-icon-manager.c:2340
+#: src/xfdesktop-window-icon-manager.c:332
+msgid "Desktop _Settings..."
+msgstr "_Agordoj de la labortablo..."
+
+#: src/xfdesktop-file-icon-manager.c:2347 src/xfdesktop-volume-icon.c:808
+msgid "_Properties..."
+msgstr "_Ecoj..."
+
+#: src/xfdesktop-file-icon-manager.c:3409
+#, c-format
+msgid "Failed to save dropped file to '%s'"
+msgstr "Ne sukcesis konservi la demetitan dosieron al '%s'"
+
+#: src/xfdesktop-file-icon-manager.c:3411
+msgid "Drop Failure"
+msgstr "Malsukceso de demeto"
+
+#: src/xfdesktop-file-icon-manager.c:3415
+#: src/xfdesktop-icon-view-manager.c:489
+msgid "_OK"
+msgstr "_Bone"
+
+#: src/xfdesktop-file-icon-manager.c:3857
+msgid "Copy _Here"
+msgstr "Kopii ĉi _tien"
+
+#: src/xfdesktop-file-icon-manager.c:3858
+msgid "_Move Here"
+msgstr "_Movi ĉi tien"
+
+#: src/xfdesktop-file-icon-manager.c:3859
+msgid "_Link Here"
+msgstr "_Ligi ĉi tie"
+
+#: src/xfdesktop-file-icon-manager.c:3884 src/xfdesktop-file-utils.c:1148
+#: src/xfdesktop-icon-view-manager.c:488
+msgid "_Cancel"
+msgstr "_Nuligi"
+
+#: src/xfdesktop-file-icon-manager.c:3981
+#, c-format
 msgid "Could not create the desktop folder \"%s\""
-msgstr "Kreu fonbildan liston"
+msgstr "Ne eblis krei la labortablan dosierujon \"%s\""
 
-#: ../src/xfdesktop-file-icon-manager.c:470
-#: ../src/xfdesktop-file-icon-manager.c:487
-#, fuzzy
+#: src/xfdesktop-file-icon-manager.c:3989
+msgid "Failed to load the desktop folder"
+msgstr "Ne sukcesis ŝargi la labortablan dosierujon"
+
+#: src/xfdesktop-file-icon-manager.c:3998
+msgid "A desktop file icon error occurred"
+msgstr "Okazis eraro pri dosiera bildsimbolo de la labortablo"
+
+#: src/xfdesktop-file-icon-manager.c:4002
 msgid "Desktop Folder Error"
-msgstr "Labortablo"
+msgstr "Eraro de la labortabla dosierujo"
 
-#: ../src/xfdesktop-file-icon-manager.c:489
+#: src/xfdesktop-file-icon-model.c:605
 msgid ""
 "A normal file with the same name already exists. Please delete or rename it."
-msgstr ""
+msgstr "Normala dosiero kun la sama nomo jam ekzistas. Bonvolu forigi aŭ alinomi ĝin."
 
-#: ../src/xfdesktop-file-icon-manager.c:592
-#: ../src/xfdesktop-file-icon-manager.c:636 ../src/xfdesktop-file-utils.c:803
-#: ../src/xfdesktop-file-utils.c:818 ../src/xfdesktop-special-file-icon.c:447
-#, fuzzy
-msgid "Trash Error"
+#. TRANSLATORS: file was modified less than one day ago
+#: src/xfdesktop-file-utils.c:178
+#, c-format
+msgid "Today at %X"
+msgstr "Hodiaŭ je %X"
+
+#. TRANSLATORS: file was modified less than two days ago
+#: src/xfdesktop-file-utils.c:182
+#, c-format
+msgid "Yesterday at %X"
+msgstr "Hieraŭ je %X"
+
+#. Days from last week
+#: src/xfdesktop-file-utils.c:187
+#, c-format
+msgid "%A at %X"
+msgstr "%A je %X"
+
+#. Any other date
+#: src/xfdesktop-file-utils.c:190
+#, c-format
+msgid "%x at %X"
+msgstr "%x je %X"
+
+#. the file_time is invalid
+#: src/xfdesktop-file-utils.c:200 src/xfdesktop-file-utils.c:1730
+msgid "Unknown"
+msgstr "Nekonata"
+
+#: src/xfdesktop-file-utils.c:329
+#, c-format
+msgid "%.*s %u%s"
+msgstr "%.*s %u%s"
+
+#: src/xfdesktop-file-utils.c:579
+msgid "The folder could not be opened"
+msgstr "Ne eblis malfermi la dosierujon"
+
+#: src/xfdesktop-file-utils.c:695
+msgid "Error"
 msgstr "Eraro"
 
-#: ../src/xfdesktop-file-icon-manager.c:593
-#: ../src/xfdesktop-file-icon-manager.c:637
-msgid "The selected files could not be trashed"
-msgstr ""
+#: src/xfdesktop-file-utils.c:696
+msgid "The requested operation could not be completed"
+msgstr "Ne eblis plenumi la petitan operacion"
 
-#: ../src/xfdesktop-file-icon-manager.c:594
-#: ../src/xfdesktop-file-icon-manager.c:638 ../src/xfdesktop-file-utils.c:652
-#: ../src/xfdesktop-file-utils.c:702 ../src/xfdesktop-file-utils.c:761
-#: ../src/xfdesktop-file-utils.c:873 ../src/xfdesktop-file-utils.c:929
-#: ../src/xfdesktop-file-utils.c:979 ../src/xfdesktop-file-utils.c:1029
-#: ../src/xfdesktop-file-utils.c:1106 ../src/xfdesktop-file-utils.c:1167
-#: ../src/xfdesktop-file-utils.c:1240 ../src/xfdesktop-file-utils.c:1318
+#: src/xfdesktop-file-utils.c:750
+msgid "The file could not be renamed"
+msgstr "Ne eblis alinomi la dosieron"
+
+#: src/xfdesktop-file-utils.c:751 src/xfdesktop-file-utils.c:815
+#: src/xfdesktop-file-utils.c:876 src/xfdesktop-file-utils.c:1402
+#: src/xfdesktop-file-utils.c:1463 src/xfdesktop-file-utils.c:1598
+#: src/xfdesktop-file-utils.c:1662 src/xfdesktop-file-utils.c:1803
 msgid ""
 "This feature requires a file manager service to be present (such as the one "
 "supplied by Thunar)."
-msgstr ""
+msgstr "Tiu ĉi funkcio bezonas servon de dosiermastrumilo (kiel tiu provizata de Thunar)."
 
-#. printf is to be translator-friendly
-#: ../src/xfdesktop-file-icon-manager.c:738
-#: ../src/xfdesktop-file-icon-manager.c:1296
-#, fuzzy, c-format
-msgid "Unable to launch \"%s\":"
-msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#: ../src/xfdesktop-file-icon-manager.c:740
-#: ../src/xfdesktop-file-icon-manager.c:984
-#: ../src/xfdesktop-file-icon-manager.c:1297 ../src/xfdesktop-file-utils.c:635
-#: ../src/xfdesktop-file-utils.c:650 ../src/xfdesktop-file-utils.c:1012
-#: ../src/xfdesktop-file-utils.c:1027 ../src/xfdesktop-file-utils.c:1079
-#: ../src/xfdesktop-file-utils.c:1104 ../src/xfdesktop-file-utils.c:1150
-#: ../src/xfdesktop-file-utils.c:1165
-#, fuzzy
-msgid "Launch Error"
-msgstr "Eraro"
-
-#: ../src/xfdesktop-file-icon-manager.c:908
-#, c-format
-msgid "_Open With \"%s\""
-msgstr ""
-
-#: ../src/xfdesktop-file-icon-manager.c:911
-#, c-format
-msgid "Open With \"%s\""
-msgstr ""
-
-#: ../src/xfdesktop-file-icon-manager.c:986
-msgid ""
-"Unable to launch \"exo-desktop-item-edit\", which is required to create and "
-"edit launchers and links on the desktop."
-msgstr ""
-
-#: ../src/xfdesktop-file-icon-manager.c:1354
-msgid "_Open all"
-msgstr ""
-
-#: ../src/xfdesktop-file-icon-manager.c:1370
-msgid "_Open in New Window"
-msgstr ""
-
-#: ../src/xfdesktop-file-icon-manager.c:1372
-#: ../src/xfdesktop-special-file-icon.c:570 ../src/xfdesktop-volume-icon.c:653
-msgid "_Open"
-msgstr ""
-
-#. create launcher item
-#: ../src/xfdesktop-file-icon-manager.c:1391
-#, fuzzy
-msgid "Create _Launcher..."
-msgstr "Lanĉilo"
-
-#. create link item
-#: ../src/xfdesktop-file-icon-manager.c:1407
-msgid "Create _URL Link..."
-msgstr ""
-
-#. create folder item
-#: ../src/xfdesktop-file-icon-manager.c:1423
-#, fuzzy
-msgid "Create _Folder..."
-msgstr "Modifiu fonbildan liston"
-
-#. create from template submenu
-#: ../src/xfdesktop-file-icon-manager.c:1438
-msgid "Create From _Template"
-msgstr ""
-
-#: ../src/xfdesktop-file-icon-manager.c:1464
-#, fuzzy
-msgid "_Empty File"
-msgstr "_Dosiero"
-
-#: ../src/xfdesktop-file-icon-manager.c:1480
-msgid "_Execute"
-msgstr ""
-
-#: ../src/xfdesktop-file-icon-manager.c:1500
-#, fuzzy
-msgid "_Edit Launcher"
-msgstr "Lanĉilo"
-
-#: ../src/xfdesktop-file-icon-manager.c:1535
-msgid "Open With"
-msgstr ""
-
-#: ../src/xfdesktop-file-icon-manager.c:1561
-msgid "Open With Other _Application..."
-msgstr ""
-
-#: ../src/xfdesktop-file-icon-manager.c:1649
-msgid "_Rename..."
-msgstr ""
-
-#: ../src/xfdesktop-file-icon-manager.c:1667
-#, fuzzy
-msgid "Desktop _Settings..."
-msgstr "Labortablaj Parametroj"
-
-#: ../src/xfdesktop-file-icon-manager.c:1677
-#: ../src/xfdesktop-volume-icon.c:701
-#, fuzzy
-msgid "P_roperties..."
-msgstr "Modifiu fonbildan liston"
-
-#: ../src/xfdesktop-file-icon-manager.c:2231
-#, fuzzy
-msgid "Load Error"
-msgstr "Eraro"
-
-#: ../src/xfdesktop-file-icon-manager.c:2233
-#, fuzzy
-msgid "Failed to load the desktop folder"
-msgstr "Kreu fonbildan liston"
-
-#. TRANSLATORS: file was modified less than one day ago
-#: ../src/xfdesktop-file-utils.c:137
-#, c-format
-msgid "Today at %X"
-msgstr ""
-
-#. TRANSLATORS: file was modified less than two days ago
-#: ../src/xfdesktop-file-utils.c:141
-#, c-format
-msgid "Yesterday at %X"
-msgstr ""
-
-#. Days from last week
-#: ../src/xfdesktop-file-utils.c:146
-#, c-format
-msgid "%A at %X"
-msgstr ""
-
-#. Any other date
-#: ../src/xfdesktop-file-utils.c:149
-#, c-format
-msgid "%x at %X"
-msgstr ""
-
-#. the file_time is invalid
-#: ../src/xfdesktop-file-utils.c:159
-#, fuzzy
-msgid "Unknown"
-msgstr "Nekonata Eraro"
-
-#: ../src/xfdesktop-file-utils.c:636 ../src/xfdesktop-file-utils.c:651
-msgid "The folder could not be opened"
-msgstr ""
-
-#: ../src/xfdesktop-file-utils.c:685 ../src/xfdesktop-file-utils.c:700
-#, fuzzy
-msgid "Rename Error"
-msgstr "Eraro"
-
-#: ../src/xfdesktop-file-utils.c:686 ../src/xfdesktop-file-utils.c:701
-msgid "The file could not be renamed"
-msgstr ""
-
-#: ../src/xfdesktop-file-utils.c:744 ../src/xfdesktop-file-utils.c:759
-#, fuzzy
+#: src/xfdesktop-file-utils.c:874
 msgid "Delete Error"
-msgstr "Modifiu fonbildan liston"
+msgstr "Eraro de forigo"
 
-#: ../src/xfdesktop-file-utils.c:745 ../src/xfdesktop-file-utils.c:760
+#: src/xfdesktop-file-utils.c:875
 msgid "The selected files could not be deleted"
-msgstr ""
+msgstr "Ne eblis forigi la elektitajn dosierojn"
 
-#: ../src/xfdesktop-file-utils.c:804 ../src/xfdesktop-file-utils.c:819
+#: src/xfdesktop-file-utils.c:935 src/xfdesktop-file-utils.c:983
+msgid "Trash Error"
+msgstr "Eraro de la rubujo"
+
+#: src/xfdesktop-file-utils.c:936
 msgid "The selected files could not be moved to the trash"
-msgstr ""
+msgstr "Ne eblis movi la elektitajn dosierojn al la rubujo"
 
-#: ../src/xfdesktop-file-utils.c:820
+#: src/xfdesktop-file-utils.c:937 src/xfdesktop-file-utils.c:985
 msgid ""
 "This feature requires a trash service to be present (such as the one "
 "supplied by Thunar)."
-msgstr ""
+msgstr "Tiu ĉi funkcio bezonas servon de rubujo (kiel tiu provizata de Thunar)."
 
-#: ../src/xfdesktop-file-utils.c:856 ../src/xfdesktop-file-utils.c:871
-#, fuzzy
+#: src/xfdesktop-file-utils.c:984
+msgid "Could not empty the trash"
+msgstr "Ne eblis malplenigi la rubujon"
+
+#: src/xfdesktop-file-utils.c:994
+#, c-format
+msgid "Unable to create new file \"%1$s\" from template file \"%2$s\": %3$s"
+msgstr "Ne eblas krei novan dosieron \"%1$s\" el la ŝablona dosiero \"%2$s\": %3$s"
+
+#: src/xfdesktop-file-utils.c:1000 src/xfdesktop-file-utils.c:1114
+#: src/xfdesktop-file-utils.c:1210
 msgid "Create File Error"
-msgstr "Modifiu fonbildan liston"
+msgstr "Eraro de kreado de dosiero"
 
-#: ../src/xfdesktop-file-utils.c:857 ../src/xfdesktop-file-utils.c:872
-#, fuzzy
+#: src/xfdesktop-file-utils.c:1002 src/xfdesktop-file-utils.c:1276
 msgid "Could not create a new file"
-msgstr "Kreu fonbildan liston"
+msgstr "Ne eblis krei novan dosieron"
 
-#: ../src/xfdesktop-file-utils.c:912 ../src/xfdesktop-file-utils.c:927
-#, fuzzy
-msgid "Create Document Error"
-msgstr "Modifiu fonbildan liston"
+#: src/xfdesktop-file-utils.c:1015
+msgid "New Empty File"
+msgstr "Nova malplena dosiero"
 
-#: ../src/xfdesktop-file-utils.c:913 ../src/xfdesktop-file-utils.c:928
-#, fuzzy
-msgid "Could not create a new document from the template"
-msgstr "Kreu fonbildan liston"
+#: src/xfdesktop-file-utils.c:1110
+#, c-format
+msgid "Unable to create new folder \"%1$s\": %2$s"
+msgstr "Ne eblas krei novan dosierujon \"%1$s\": %2$s"
 
-#: ../src/xfdesktop-file-utils.c:962 ../src/xfdesktop-file-utils.c:977
-#, fuzzy
+#: src/xfdesktop-file-utils.c:1116 src/xfdesktop-file-utils.c:1309
+msgid "Could not create a new folder"
+msgstr "Ne eblis krei novan dosierujon"
+
+#: src/xfdesktop-file-utils.c:1150
+msgid "C_reate"
+msgstr "K_rei"
+
+#: src/xfdesktop-file-utils.c:1208
+#, c-format
+msgid "Cannot convert filename \"%s\" to the local encoding"
+msgstr "Ne eblas konverti dosiernomon \"%s\" al la loka kodoprezento"
+
+#: src/xfdesktop-file-utils.c:1270
+#, c-format
+msgid "Create Document from template \"%s\""
+msgstr "Krei dokumenton el ŝablono \"%s\""
+
+#: src/xfdesktop-file-utils.c:1273 src/xfdesktop-file-utils.c:1306
+msgid "Enter the name:"
+msgstr "Enigu la nomon:"
+
+#: src/xfdesktop-file-utils.c:1298
+msgid "New Folder"
+msgstr "Nova dosierujo"
+
+#: src/xfdesktop-file-utils.c:1304
+msgid "Create New Folder"
+msgstr "Krei novan dosierujon"
+
+#: src/xfdesktop-file-utils.c:1400
 msgid "File Properties Error"
-msgstr "Modifiu fonbildan liston"
+msgstr "Eraro pri ecoj de dosiero"
 
-#: ../src/xfdesktop-file-utils.c:963 ../src/xfdesktop-file-utils.c:978
+#: src/xfdesktop-file-utils.c:1401
 msgid "The file properties dialog could not be opened"
-msgstr ""
+msgstr "Ne eblis malfermi la dialogon de ecoj de dosiero"
 
-#: ../src/xfdesktop-file-utils.c:1013 ../src/xfdesktop-file-utils.c:1028
+#: src/xfdesktop-file-utils.c:1462
 msgid "The file could not be opened"
-msgstr ""
+msgstr "Ne eblis malfermi la dosieron"
 
-#: ../src/xfdesktop-file-utils.c:1076 ../src/xfdesktop-file-utils.c:1101
-#, fuzzy, c-format
+#: src/xfdesktop-file-utils.c:1483 src/xfdesktop-file-utils.c:1593
+#, c-format
 msgid "Failed to run \"%s\""
-msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
+msgstr "Ne sukcesis ruli \"%s\""
 
-#: ../src/xfdesktop-file-utils.c:1151 ../src/xfdesktop-file-utils.c:1166
+#: src/xfdesktop-file-utils.c:1661
 msgid "The application chooser could not be opened"
-msgstr ""
+msgstr "Ne eblis malfermi la elektilon de aplikaĵo"
 
-#: ../src/xfdesktop-file-utils.c:1224 ../src/xfdesktop-file-utils.c:1238
-#: ../src/xfdesktop-file-utils.c:1300 ../src/xfdesktop-file-utils.c:1316
-#, fuzzy
+#: src/xfdesktop-file-utils.c:1732 src/xfdesktop-file-utils.c:1801
 msgid "Transfer Error"
-msgstr "Eraro"
+msgstr "Eraro de transigo"
 
-#: ../src/xfdesktop-file-utils.c:1225 ../src/xfdesktop-file-utils.c:1239
-#: ../src/xfdesktop-file-utils.c:1301 ../src/xfdesktop-file-utils.c:1317
+#: src/xfdesktop-file-utils.c:1733 src/xfdesktop-file-utils.c:1802
 msgid "The file transfer could not be performed"
-msgstr ""
+msgstr "Ne eblis plenumi la transigon de dosiero"
+
+#: src/xfdesktop-icon-view-manager.c:485
+msgid "Arrange Icons"
+msgstr "Aranĝi bildsimbolojn"
+
+#: src/xfdesktop-icon-view-manager.c:506
+msgid ""
+"This will reorder all desktop items and place them on different screen positions.\n"
+"Are you sure?"
+msgstr "Tio reordigos ĉiujn labortablajn erojn kaj metos ilin en aliajn poziciojn sur la ekrano.\nĈu vi certas?"
+
+#: src/xfdesktop-icon-view-manager.c:510
+msgid "Do _not ask me again"
+msgstr "_Ne demandi min plu"
+
+#: src/xfdesktop-monitor-chooser-ui.glade:78
+msgid "Allow Xfce to auto-assign the best match"
+msgstr "Permesi al Xfce aŭtomate atribui la plej taŭgan"
+
+#: src/xfdesktop-monitor-chooser-ui.glade:93
+msgid "Select from existing monitor configurations:"
+msgstr "Elektu el ekzistantaj agordoj de ekrano:"
+
+#: src/xfdesktop-monitor-chooser-ui.glade:127
+msgid "Always auto-assign"
+msgstr "Ĉiam aŭtomate atribui"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:128
-#, fuzzy
+#: src/xfdesktop-notify.c:125
 msgid "Unmounting device"
-msgstr "Menua Dosiero"
+msgstr "Malmuntado de aparato"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:131
+#: src/xfdesktop-notify.c:128
 #, c-format
 msgid ""
-"The device \"%s\" is being unmounted by the system. Please do not remove the "
-"media or disconnect the drive"
-msgstr ""
+"The device \"%s\" is being unmounted by the system. Please do not remove the"
+" media or disconnect the drive"
+msgstr "La aparato \"%s\" estas malmuntata de la sistemo. Bonvolu ne demeti la datumportilon nek malkonekti la diskingon"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:138 ../src/xfdesktop-notify.c:262
+#: src/xfdesktop-notify.c:132 src/xfdesktop-notify.c:229
 msgid "Writing data to device"
-msgstr ""
+msgstr "Skribado de datumoj al aparato"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:141 ../src/xfdesktop-notify.c:265
+#: src/xfdesktop-notify.c:135 src/xfdesktop-notify.c:232
 #, c-format
 msgid ""
-"There is data that needs to be written to the device \"%s\" before it can be "
-"removed. Please do not remove the media or disconnect the drive"
-msgstr ""
+"There is data that needs to be written to the device \"%s\" before it can be"
+" removed. Please do not remove the media or disconnect the drive"
+msgstr "Estas datumoj, kiuj devas esti skribitaj al la aparato \"%s\" antaŭ ol ĝi povas esti demetita. Bonvolu ne demeti la datumportilon nek malkonekti la diskingon"
+
+#: src/xfdesktop-notify.c:199
+msgid "Unmount Finished"
+msgstr "Malmuntado finita"
+
+#: src/xfdesktop-notify.c:200 src/xfdesktop-notify.c:386
+#, c-format
+msgid "The device \"%s\" has been safely removed from the system. "
+msgstr "La aparato \"%s\" estis sekure demetita el la sistemo. "
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:253
-#, fuzzy
+#: src/xfdesktop-notify.c:222
 msgid "Ejecting device"
-msgstr "Menua Dosiero"
+msgstr "Elŝovado de aparato"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
-#: ../src/xfdesktop-notify.c:256
+#: src/xfdesktop-notify.c:225
 #, c-format
 msgid "The device \"%s\" is being ejected. This may take some time"
-msgstr ""
+msgstr "La aparato \"%s\" estas elŝovata. Tio povas daŭri iom da tempo"
 
-#: ../src/xfdesktop-regular-file-icon.c:468
+#: src/xfdesktop-notify.c:385
+msgid "Eject Finished"
+msgstr "Elŝovado finita"
+
+#: src/xfdesktop-regular-file-icon.c:880
 #, c-format
 msgid ""
+"Name: %s\n"
 "Type: %s\n"
 "Size: %s\n"
 "Last modified: %s"
-msgstr ""
+msgstr "Nomo: %s\nTipo: %s\nGrandeco: %s\nLaste modifita: %s"
 
-#: ../src/xfdesktop-special-file-icon.c:249
-#: ../src/xfdesktop-special-file-icon.c:411
-#, fuzzy
-msgid "File System"
-msgstr "sistemo"
-
-#: ../src/xfdesktop-special-file-icon.c:396
+#: src/xfdesktop-special-file-icon.c:291
 msgid "Trash is empty"
-msgstr ""
+msgstr "La rubujo estas malplena"
 
-#: ../src/xfdesktop-special-file-icon.c:399
-msgid "Trash contains one item"
-msgstr ""
-
-#: ../src/xfdesktop-special-file-icon.c:400
+#: src/xfdesktop-special-file-icon.c:294
 #, c-format
-msgid "Trash contains %d items"
-msgstr ""
+msgid "Trash contains %d item"
+msgid_plural "Trash contains %d items"
+msgstr[0] "La rubujo enhavas %d eron"
+msgstr[1] "La rubujo enhavas %d erojn"
 
-#: ../src/xfdesktop-special-file-icon.c:428
+#: src/xfdesktop-special-file-icon.c:323
 #, c-format
 msgid ""
 "%s\n"
 "Size: %s\n"
 "Last modified: %s"
-msgstr ""
+msgstr "%s\nGrandeco: %s\nLaste modifita: %s"
 
-#: ../src/xfdesktop-special-file-icon.c:449
-#, fuzzy
-msgid "Unable to contact the Xfce Trash service."
-msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
+#: src/xfdesktop-volume-icon.c:324
+msgid "(not mounted)"
+msgstr "(ne muntita)"
 
-#: ../src/xfdesktop-special-file-icon.c:450
-msgid ""
-"Make sure you have a file manager installed that supports the Xfce Trash "
-"service, such as Thunar."
-msgstr ""
+#: src/xfdesktop-volume-icon.c:325 src/xfdesktop-volume-icon.c:326
+msgid "(unknown)"
+msgstr "(nekonata)"
 
-#: ../src/xfdesktop-special-file-icon.c:588
-#, fuzzy
-msgid "_Empty Trash"
-msgstr "_Dosiero"
-
-#: ../src/xfdesktop-volume-icon.c:413
+#: src/xfdesktop-volume-icon.c:330
 #, c-format
 msgid ""
-"Removable Volume\n"
-"Mounted in \"%s\"\n"
-"%s left (%s total)"
-msgstr ""
+"Name: %s\n"
+"Type: %s\n"
+"Mounted at: %s\n"
+"Size: %s\n"
+"Free Space: %s"
+msgstr "Nomo: %s\nTipo: %s\nMuntita ĉe: %s\nGrandeco: %s\nLibera spaco: %s"
 
-#: ../src/xfdesktop-volume-icon.c:420
-msgid ""
-"Removable Volume\n"
-"Not mounted yet"
-msgstr ""
+#: src/xfdesktop-volume-icon.c:332
+msgid "Removable Volume"
+msgstr "Demetebla volumo"
 
-#: ../src/xfdesktop-volume-icon.c:446 ../src/xfdesktop-volume-icon.c:488
-#, fuzzy, c-format
+#: src/xfdesktop-volume-icon.c:379 src/xfdesktop-volume-icon.c:426
+#, c-format
 msgid "Failed to eject \"%s\""
-msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
+msgstr "Ne eblas elŝovi \"%s\""
 
-#: ../src/xfdesktop-volume-icon.c:451 ../src/xfdesktop-volume-icon.c:493
+#: src/xfdesktop-volume-icon.c:383 src/xfdesktop-volume-icon.c:431
 msgid "Eject Failed"
-msgstr ""
+msgstr "Elŝovo malsukcesis"
 
-#: ../src/xfdesktop-volume-icon.c:525
-#, fuzzy, c-format
+#: src/xfdesktop-volume-icon.c:510
+#, c-format
 msgid "Failed to mount \"%s\""
-msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
+msgstr "Ne eblas munti \"%s\""
 
-#: ../src/xfdesktop-volume-icon.c:528
-#, fuzzy
+#: src/xfdesktop-volume-icon.c:513
 msgid "Mount Failed"
-msgstr "Menua Dosiero"
+msgstr "Muntado malsukcesis"
 
-#: ../src/xfdesktop-volume-icon.c:669 ../src/xfdesktop-volume-icon.c:672
-msgid "E_ject Volume"
-msgstr ""
+#: src/xfdesktop-volume-icon.c:770
+msgid "Safely _Remove Volume"
+msgstr "Sekure _forigi volumon"
 
-#: ../src/xfdesktop-volume-icon.c:679
+#: src/xfdesktop-volume-icon.c:773
+msgid "_Disconnect Volume"
+msgstr "_Malkonekti volumon"
+
+#: src/xfdesktop-volume-icon.c:776
+msgid "Stop the _Multi-Disk Drive"
+msgstr "Haltigi la _plurdiskan diskingon"
+
+#: src/xfdesktop-volume-icon.c:779
+msgid "_Lock Volume"
+msgstr "Ŝ_losi volumon"
+
+#: src/xfdesktop-volume-icon.c:782
+msgid "_Eject Volume"
+msgstr "_Elŝovi volumon"
+
+#: src/xfdesktop-volume-icon.c:791
+msgid "_Unmount Volume"
+msgstr "_Malmunti volumon"
+
+#: src/xfdesktop-volume-icon.c:798
 msgid "_Mount Volume"
-msgstr ""
-
-#, fuzzy
-#~ msgid "Needs terminal"
-#~ msgstr "Lanĉu en _terminalo"
-
-#~ msgid "Command"
-#~ msgstr "Komando"
-
-#, fuzzy
-#~ msgid "The command to run when the item is clicked"
-#~ msgstr "La komando ne ekzistas !"
-
-#, fuzzy
-#~ msgid "Icon name"
-#~ msgstr "Piktograma redaktilo"
-
-#, fuzzy
-#~ msgid "Startup notification"
-#~ msgstr "Uzu lanĉan _informigon"
-
-#~ msgid "Unable to launch xfce4-menueditor: %s"
-#~ msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#~ msgid "Select Icon"
-#~ msgstr "Elektu Piktogramon"
-
-#~ msgid "Select Menu File"
-#~ msgstr "Elektu Menuan Dosieron"
-
-#~ msgid "All Files"
-#~ msgstr "Ĉiujn dosierojn"
-
-#~ msgid "Image Files"
-#~ msgstr "Bildajn Dosierojn"
-
-#~ msgid "Menu Files"
-#~ msgstr "Menuaj Dosieroj"
-
-#~ msgid "Xfce Menu"
-#~ msgstr "Xfce-a Menuo"
-
-#~ msgid "Button"
-#~ msgstr "Butono"
-
-#~ msgid "Button _title:"
-#~ msgstr "Butonan _titolon:"
-
-#~ msgid "_Show title in button"
-#~ msgstr "_Montru la titolon en la butono"
-
-#~ msgid "Menu File"
-#~ msgstr "Menua Dosiero"
-
-#~ msgid "Use default _desktop menu file"
-#~ msgstr "Uzu la implican _labortablan menuan dosieron"
-
-#~ msgid "Use _custom menu file:"
-#~ msgstr "Uzu _personan menuan dosieron:"
-
-#~ msgid "_Edit Menu"
-#~ msgstr "_Modifiu Menuon"
-
-#~ msgid "Icons"
-#~ msgstr "Piktogramoj"
-
-#~ msgid "_Button icon:"
-#~ msgstr "_Butonan piktogramon:"
-
-#~ msgid "Show _icons in menu"
-#~ msgstr "Montru la _piktogramojn ĉe la menuo"
-
-#, fuzzy
-#~ msgid "Edit Menu"
-#~ msgstr "_Modifiu Menuon"
-
-#~ msgid "%s: Unknown option: %s\n"
-#~ msgstr "%s: Nekonata opcio: %s\n"
-
-#~ msgid "Options are:\n"
-#~ msgstr "La opcioj estas:\n"
-
-#, fuzzy
-#~ msgid "    --reload      Reload all settings, refresh image list\n"
-#~ msgstr ""
-#~ "    -reload      Reŝargu ĉiujn parametrojn, refreŝigu la bildan liston\n"
-
-#, fuzzy
-#~ msgid "    --menu        Pop up the menu (at the current mouse position)\n"
-#~ msgstr "    -menu        Ŝprucigu la menuon (ĉe la kuranta muspozicio)\n"
-
-#, fuzzy
-#~ msgid ""
-#~ "    --windowlist  Pop up the window list (at the current mouse position)\n"
-#~ msgstr ""
-#~ "    -windowlist  Ŝprucigu la fenestran liston (ĉe la kuranta muspozicio)\n"
-
-#, fuzzy
-#~ msgid "    --quit        Cause xfdesktop to quit\n"
-#~ msgstr "    -quit        Faras ke xfdesktop adiaŭas\n"
-
-#, fuzzy
-#~ msgid "Rename"
-#~ msgstr "Laŭskaligita"
-
-#, fuzzy
-#~ msgid "Are you sure that you want to delete \"%s\"?"
-#~ msgstr "Ĉu vi vere volas fermi la kurantan menuon?"
-
-#~ msgid "Question"
-#~ msgstr "Demando"
-
-#, fuzzy
-#~ msgid "Are you sure you want to delete the following %d files?"
-#~ msgstr "Ĉu vi vere volas fermi la kurantan menuon?"
-
-#, fuzzy
-#~ msgid "Delete Multiple Files"
-#~ msgstr "Elektu Menuan Dosieron"
-
-#, fuzzy
-#~ msgid "Unable to create folder named \"%s\":"
-#~ msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#, fuzzy
-#~ msgid "Unable to create file named \"%s\":"
-#~ msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#, fuzzy
-#~ msgid "Create File Failed"
-#~ msgstr "Elektu Menuan Dosieron"
-
-#, fuzzy
-#~ msgid "Unable to create file \"%s\":"
-#~ msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#, fuzzy
-#~ msgid "Create Error"
-#~ msgstr "Modifiu fonbildan liston"
-
-#, fuzzy
-#~ msgid "Failed to run \"%s\":"
-#~ msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#, fuzzy
-#~ msgid "Run Error"
-#~ msgstr "Eraro"
-
-#, fuzzy
-#~ msgid "Properties Error"
-#~ msgstr "Modifiu fonbildan liston"
-
-#~ msgid "Name:"
-#~ msgstr "Nomon:"
-
-#, fuzzy
-#~ msgid "Others:"
-#~ msgstr "/Alia"
-
-#, fuzzy
-#~ msgid "File Error"
-#~ msgstr "Eraro"
-
-#~ msgid "Error"
-#~ msgstr "Eraro"
-
-#, fuzzy
-#~ msgid "Unable to mount \"%s\":"
-#~ msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#, fuzzy
-#~ msgid "Unable to unmount \"%s\":"
-#~ msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#, fuzzy
-#~ msgid "Unmount Failed"
-#~ msgstr "Menua Dosiero"
-
-#, fuzzy
-#~ msgid "Unable to eject \"%s\":"
-#~ msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#, fuzzy
-#~ msgid "Software development tools"
-#~ msgstr "Ĉefa programisto"
-
-#, fuzzy
-#~ msgid "Games"
-#~ msgstr "Nomo"
-
-#, fuzzy
-#~ msgid "Multimedia"
-#~ msgstr "Plurnivela"
-
-#, fuzzy
-#~ msgid "Other"
-#~ msgstr "/Alia"
-
-#, fuzzy
-#~ msgid "Settings"
-#~ msgstr "Labortablaj Parametroj"
-
-#~ msgid "System"
-#~ msgstr "Sistemo"
-
-#, fuzzy
-#~ msgid "Help"
-#~ msgstr "_Helpu"
-
-#, fuzzy
-#~ msgid "Log out of the Xfce Desktop"
-#~ msgstr "Parametroj por la Xfce 4 Administrilo de Labortablo"
-
-#, fuzzy
-#~ msgid "Run Program..."
-#~ msgstr "Eraro"
-
-#, fuzzy
-#~ msgid "Run a program"
-#~ msgstr "Eraro"
-
-#, fuzzy
-#~ msgid ""
-#~ "None\n"
-#~ "Minimized application icons\n"
-#~ "File/launcher icons"
-#~ msgstr "Montru la _aplikaĵajn piktogramojn"
-
-#~ msgid "Use startup _notification"
-#~ msgstr "Uzu lanĉan _informigon"
-
-#~ msgid "Run in _terminal"
-#~ msgstr "Lanĉu en _terminalo"
-
-#~ msgid "Contributor"
-#~ msgstr "Partoprenanto"
-
-#~ msgid "Icon designer"
-#~ msgstr "Piktograma redaktilo"
-
-#~ msgid "Unknown Error"
-#~ msgstr "Nekonata Eraro"
-
-#~ msgid "Solid Color"
-#~ msgstr "Solida Koloro"
-
-#~ msgid "Horizontal Gradient"
-#~ msgstr "Horizontala Gradiento"
-
-#~ msgid "Vertical Gradient"
-#~ msgstr "Vertikala Gradiento"
-
-#~ msgid "The command doesn't exist !"
-#~ msgstr "La komando ne ekzistas !"
-
-#~ msgid "Add menu entry"
-#~ msgstr "Aldonu menuan elementon"
-
-#~ msgid "Type:"
-#~ msgstr "Specon:"
-
-#~ msgid "Title"
-#~ msgstr "Titolo"
-
-#~ msgid "Submenu"
-#~ msgstr "Submenuo"
-
-#~ msgid "Launcher"
-#~ msgstr "Lanĉilo"
-
-#~ msgid "Separator"
-#~ msgstr "Disigilo"
-
-#~ msgid "Quit"
-#~ msgstr "Adiaŭu"
-
-#~ msgid "Command:"
-#~ msgstr "Komandon:"
-
-#~ msgid "Icon:"
-#~ msgstr "Piktogramon:"
-
-#, fuzzy
-#~ msgid "No icon"
-#~ msgstr "_Butonan piktogramon:"
-
-#, fuzzy
-#~ msgid "Themed icon:"
-#~ msgstr "Elektu Piktogramon"
-
-#, fuzzy
-#~ msgid "Select icon"
-#~ msgstr "Elektu Piktogramon"
-
-#~ msgid "Select command"
-#~ msgstr "Elektu komandon"
-
-#, fuzzy
-#~ msgid "Executable Files"
-#~ msgstr "Elektu Menuan Dosieron"
-
-#, fuzzy
-#~ msgid "Add external menu entry"
-#~ msgstr "Aldonu eksteran menuon"
-
-#~ msgid "File"
-#~ msgstr "Dosiero"
-
-#~ msgid "Source:"
-#~ msgstr "Fonton:"
-
-#, fuzzy
-#~ msgid "Select external menu"
-#~ msgstr "Aldonu eksteran menuon"
-
-#~ msgid "Style:"
-#~ msgstr "Stilon:"
-
-#~ msgid "Simple"
-#~ msgstr "Simpla"
-
-#~ msgid "Multilevel"
-#~ msgstr "Plurnivela"
-
-#~ msgid "_Unique entries only"
-#~ msgstr "_Nur unikaj elementoj"
-
-#~ msgid "Edit menu entry"
-#~ msgstr "Modifiu menuan elementon"
-
-#, fuzzy
-#~ msgid "Edit external menu entry"
-#~ msgstr "Aldonu eksteran menuon"
-
-#, fuzzy
-#~ msgid "Xfce4-MenuEditor"
-#~ msgstr "Xfce 4 Menua Redaktilo"
-
-#, fuzzy
-#~ msgid "Menueditor Warning"
-#~ msgstr "Menua Radaktilo"
-
-#, fuzzy
-#~ msgid "Continue"
-#~ msgstr "Partoprenanto"
-
-#~ msgid "_File"
-#~ msgstr "_Dosiero"
-
-#, fuzzy
-#~ msgid "Create a new empty menu"
-#~ msgstr "Kreu Xfce4-an menuan dosieron"
-
-#, fuzzy
-#~ msgid "Open existing menu"
-#~ msgstr "Malfermu la implican menuon"
-
-#, fuzzy
-#~ msgid "Open _default menu"
-#~ msgstr "Malfermu la implican menuon"
-
-#~ msgid "Open default menu"
-#~ msgstr "Malfermu la implican menuon"
-
-#, fuzzy
-#~ msgid "Save modifications"
-#~ msgstr "Forgesu la ŝanĝojn"
-
-#, fuzzy
-#~ msgid "Save _as..."
-#~ msgstr "Konservu kiel..."
-
-#, fuzzy
-#~ msgid "Close menu"
-#~ msgstr "Fermu la kurantan menuon"
-
-#, fuzzy
-#~ msgid "_Quit"
-#~ msgstr "Adiaŭu"
-
-#, fuzzy
-#~ msgid "Quit Xfce4-Menueditor"
-#~ msgstr "Xfce 4 Menua Redaktilo"
-
-#~ msgid "_Edit"
-#~ msgstr "_Modifiu"
-
-#, fuzzy
-#~ msgid "_Edit entry"
-#~ msgstr "Modifiu menuan elementon"
-
-#, fuzzy
-#~ msgid "Edit selected entry"
-#~ msgstr "Modifiu menuan elementon"
-
-#, fuzzy
-#~ msgid "_Add entry"
-#~ msgstr "Aldonu menuan elementon"
-
-#, fuzzy
-#~ msgid "Add a new entry in the menu"
-#~ msgstr "Aldonu elementon al la menuo"
-
-#, fuzzy
-#~ msgid "Add _external"
-#~ msgstr "Aldonu eksteran menuon"
-
-#, fuzzy
-#~ msgid "Add an external entry"
-#~ msgstr "Aldonu eksteran menuon"
-
-#, fuzzy
-#~ msgid "Remove entry"
-#~ msgstr "Aldonu menuan elementon"
-
-#, fuzzy
-#~ msgid "Move entry up"
-#~ msgstr "Suprenmovu la kurantan elementon"
-
-#, fuzzy
-#~ msgid "Move entry down"
-#~ msgstr "Malsuprenmovu la kurantan elementon"
-
-#~ msgid "_Help"
-#~ msgstr "_Helpu"
-
-#~ msgid "_About..."
-#~ msgstr "_Pri..."
-
-#, fuzzy
-#~ msgid "Show informations about xfce4-menueditor"
-#~ msgstr "Malsukcesas lanĉi 'xfce4-menueditor': %s"
-
-#, fuzzy
-#~ msgid "Collapse all"
-#~ msgstr "Fermu la arbon"
-
-#, fuzzy
-#~ msgid "Collapse all menu entries"
-#~ msgstr "Fermu la arbon"
-
-#, fuzzy
-#~ msgid "Expand all menu entries"
-#~ msgstr "Disvastigu la arbon"
-
-#~ msgid "Name"
-#~ msgstr "Nomo"
-
-#~ msgid "Hidden"
-#~ msgstr "Kaŝita"
-
-#~ msgid "Are you sure you want to close the current menu?"
-#~ msgstr "Ĉu vi vere volas fermi la kurantan menuon?"
-
-#~ msgid "Do you want to save before closing the file?"
-#~ msgstr "Ĉu konservu antaŭ fermi la dosieron?"
-
-#~ msgid "Do you want to save before opening an other menu ?"
-#~ msgstr "Ĉu konservu antaŭ malfermi alian menuon ?"
-
-#~ msgid "Ignore modifications"
-#~ msgstr "Ignoru la ŝanĝojn"
-
-#~ msgid "Open menu file"
-#~ msgstr "Malfermu menuan dosieron"
-
-#~ msgid "Do you want to save before opening the default menu ?"
-#~ msgstr "Ĉu konservu antaŭ malfermi la implican menuon ?"
-
-#, fuzzy
-#~ msgid "Save menu file as"
-#~ msgstr "Malfermu menuan dosieron"
-
-#~ msgid "Do you want to save before closing the menu ?"
-#~ msgstr "Ĉu konservu antaŭ fermi la menuon ?"
-
-#~ msgid "quit"
-#~ msgstr "adiaŭu"
-
-#~ msgid "--- separator ---"
-#~ msgstr "--- disigilo ---"
-
-#~ msgid "--- include ---"
-#~ msgstr "--- inkluzivu ---"
-
-#~ msgid "system"
-#~ msgstr "sistemo"
-
-#~ msgid "Do you want to move the item into the submenu?"
-#~ msgstr "Ĉu movu la elementon en la submenuon ?"
-
-#~ msgid "A menu editor for Xfce4"
-#~ msgstr "Menua redaktilo por Xfce4"
-
-#~ msgid "You have modified the menu, do you want to save it before quitting ?"
-#~ msgstr "La menuo estis modifita de vi, ĉu konservu ĝin antaŭ adiaŭi ?"
-
-#, fuzzy
-#~ msgid "Forget modifications"
-#~ msgstr "Ignoru la ŝanĝojn"
-
-#~ msgid "Graphical tool for editing the Xfce 4 menu"
-#~ msgstr "Grafika ilo por modifii la Xfce 4 menuon"
-
-#~ msgid "Menu Editor"
-#~ msgstr "Menua Radaktilo"
-
-#~ msgid "Xfce 4 Menu Editor"
-#~ msgstr "Xfce 4 Menua Redaktilo"
-
-#~ msgid "Settings for the Xfce 4 Desktop Manager"
-#~ msgstr "Parametroj por la Xfce 4 Administrilo de Labortablo"
-
-#~ msgid "Xfce 4 Desktop Settings"
-#~ msgstr "Xfce 4 Labortablaj Parametroj"
-
-#, fuzzy
-#~ msgid "Use _Xfce to manage the desktop"
-#~ msgstr "Faru ke _Xfce administradas la labortablon"
-
-#~ msgid ""
-#~ "Could not save file %s: %s\n"
-#~ "\n"
-#~ "Please choose another location or press cancel in the dialog to discard "
-#~ "your changes"
-#~ msgstr ""
-#~ "Malsukcesis konservi la dosieron %s: %s\n"
-#~ "\n"
-#~ "Bonvolu elekti alian lokon aŭ premi la butonon por forigi viajn ŝanĝojn"
-
-#~ msgid "backdrops.list"
-#~ msgstr "backdrops.list"
-
-#~ msgid "Select backdrop image or list file"
-#~ msgstr "Elektu fonbildon aŭ listan dosieron"
-
-#~ msgid "List Files (*.list)"
-#~ msgstr "Listaj dosieroj (*.list)"
-
-#~ msgid "_Edit list..."
-#~ msgstr "_Modifiu liston..."
-
-#~ msgid "_New list..."
-#~ msgstr "_Novan liston..."
-
-#~ msgid "S_tyle:"
-#~ msgstr "S_tilon:"
-
-#~ msgid "Xfce will be unable to manage your desktop (%s)."
-#~ msgstr "Xfce ne povos administradi vian labortablon (%s)."
-
-#~ msgid "Unable to start xfdesktop"
-#~ msgstr "Malsukcesas lanĉi xfdesktop"
-
-#, fuzzy
-#~ msgid ""
-#~ "To ensure that this setting takes effect the next time you start Xfce, "
-#~ "please be sure to save your session when logging out.  If you are not "
-#~ "using the Xfce Session Manager (xfce4-session), you will need to manually "
-#~ "edit your ~/.config/xfce4/xinitrc file.  Details are available in the "
-#~ "documentation provided on http://xfce.org/."
-#~ msgstr ""
-#~ "Por esti certa ke Xfce ne administrados vian labortablon la venontan "
-#~ "fojon ke vi lanĉas\n"
-#~ "Xfce, bonvolu certigi ke vi konservas vian seancon kiam vi elsalutas. Se "
-#~ "vi ne\n"
-#~ "uzas la Xfce-an Seancadministradilon (xfce4-session), vi bezonos mane "
-#~ "modifii\n"
-#~ "vian ~/.config/xfce4/xinitrc dosieron. Detaloj estas disponeblaj en la\n"
-#~ "dokumentaro disdonita ĉe http://xfce.org/."
-
-#~ msgid ""
-#~ "To ensure that Xfce does not manage your desktop the next time you start "
-#~ "Xfce, please be sure to save your session when logging out.  If you are "
-#~ "not using the Xfce Session Manager (xfce4-session), you will need to "
-#~ "manually edit your ~/.config/xfce4/xinitrc file.  Details are available "
-#~ "in the documentation provided on http://xfce.org/."
-#~ msgstr ""
-#~ "Por esti certa ke Xfce ne administrados vian labortablon la venontan "
-#~ "fojon ke vi lanĉas\n"
-#~ "Xfce, bonvolu certigi ke vi konservas vian seancon kiam vi elsalutas. Se "
-#~ "vi ne\n"
-#~ "uzas la Xfce-an Seancadministradilon (xfce4-session), vi bezonos mane "
-#~ "modifii\n"
-#~ "vian ~/.config/xfce4/xinitrc dosieron. Detaloj estas disponeblaj en la\n"
-#~ "dokumentaro disdonita ĉe http://xfce.org/."
-
-#~ msgid "_Do not show this again"
-#~ msgstr "_Ne montru ĉi tiun denove"
-
-#, fuzzy
-#~ msgid "Desktop Preferences"
-#~ msgstr "Labortablaj Parametroj"
-
-#~ msgid "Color"
-#~ msgstr "Koloro"
-
-#~ msgid "_Color Style:"
-#~ msgstr "_Koloran Stilon:"
-
-#~ msgid "Image"
-#~ msgstr "Bildo"
-
-#~ msgid "Show _Image"
-#~ msgstr "Montru _Bildon"
-
-#~ msgid "_File:"
-#~ msgstr "_Dosieron:"
-
-#~ msgid "Select backdrop image file"
-#~ msgstr "Elektu fonbildan dosieron"
-
-#~ msgid "List file"
-#~ msgstr "Lista dosiero"
-
-#, fuzzy
-#~ msgid "Desktop Icons"
-#~ msgstr "Labortabla Menuo"
-
-#, fuzzy
-#~ msgid "Des_ktop"
-#~ msgstr "Labortablo"
-
-#, fuzzy
-#~ msgid "_Desktop Properties..."
-#~ msgstr "Modifiu fonbildan liston"
-
-#, fuzzy
-#~ msgid "Scientific applications and tools"
-#~ msgstr "Montru la _aplikaĵajn piktogramojn"
-
-#, fuzzy
-#~ msgid "Unable to quit session."
-#~ msgstr "Malsukcesas lanĉi xfdesktop"
-
-#, fuzzy
-#~ msgid "Edit Properties"
-#~ msgstr "Modifiu fonbildan liston"
-
-#, fuzzy
-#~ msgid "Unable to empty the trash."
-#~ msgstr "Malsukcesas lanĉi xfdesktop"
-
-#, fuzzy
-#~ msgid "Unknown error."
-#~ msgstr "Nekonata Eraro"
-
-#, fuzzy
-#~ msgid "_Copy Files"
-#~ msgstr "_Dosiero"
-
-#, fuzzy
-#~ msgid "_Copy File"
-#~ msgstr "_Dosiero"
-
-#, fuzzy
-#~ msgid "Cu_t Files"
-#~ msgstr "_Dosiero"
-
-#, fuzzy
-#~ msgid "Cu_t File"
-#~ msgstr "_Dosiero"
-
-#, fuzzy
-#~ msgid "_Delete Files"
-#~ msgstr "Elektu Menuan Dosieron"
-
-#, fuzzy
-#~ msgid "_Delete File"
-#~ msgstr "Elektu Menuan Dosieron"
-
-#, fuzzy
-#~ msgid "_Paste Files"
-#~ msgstr "Listaj Dosieroj"
-
-#, fuzzy
-#~ msgid "Are sure you want to quit?"
-#~ msgstr "Ĉu vi vere volas fermi la kurantan menuon?"
-
-#~ msgid "All fields must be filled to add an item."
-#~ msgstr "Aldoni elementon necesas ke ĉiuj kampoj estu enskribitaj."
-
-#~ msgid "The 'Name' field is required."
-#~ msgstr "La kampo 'Nomon' estas necesa."
-
-#~ msgid "The 'Source' field is required."
-#~ msgstr "La kampo 'Fonton' estas necesa."
-
-#~ msgid "Separators cannot be edited"
-#~ msgstr "Disigilojn oni ne povas modifii"
-
-#~ msgid "File %s doesn't exist !"
-#~ msgstr "Dosiero %s ne ekzistas !"
-
-#~ msgid "Do you want to move the item into the parent menu?"
-#~ msgstr "Ĉu movu la elementon en la patran menuon ?"
-
-#~ msgid "Edit"
-#~ msgstr "Modifiu"
-
-#~ msgid "Add an external menu..."
-#~ msgstr "Aldonu eksteran menuon..."
-
-#~ msgid "Open an Xfce4 menu file"
-#~ msgstr "Malfermu Xfce4-an menuan dosieron"
-
-#~ msgid "Save current menu"
-#~ msgstr "Konservu la kurantan menuon"
-
-#~ msgid "Delete the current entry"
-#~ msgstr "Forigu la kurantan elementon"
+msgstr "_Munti volumon"
+
+#: src/xfdesktop-window-icon-manager.c:293
+msgid "_Run Program..."
+msgstr "_Lanĉi programon..."
+
+#: src/xfdesktop.desktop.in:4
+msgid "Xfce Desktop Manager"
+msgstr "Labortabla administrilo de Xfce"
+
+#: src/xfdesktop.desktop.in:5
+msgid "Displays desktop background, menu, and icons"
+msgstr "Montras la fonbildon, menuon kaj bildsimbolojn de la labortablo"
+
+#: src/xfdesktop.desktop.in:12
+msgid "desktop;background;wallpaper;xfce;"
+msgstr "labortablo;fono;fonbildo;xfce;desktop;background;wallpaper;"
