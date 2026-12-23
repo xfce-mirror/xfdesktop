@@ -35,7 +35,11 @@ typedef enum {
     XFDESKTOP_ICON_POSITION_LEVEL_OTHER = 2,
 } XfdesktopIconPositionLevel;
 
-XfdesktopIconPositionConfigs *xfdesktop_icon_position_configs_new(GFile *file);
+typedef gboolean (*XfdesktopIconPositionConfigsSaveFilter)(const gchar *icon_id,
+                                                           gint64 last_seen);
+
+XfdesktopIconPositionConfigs *xfdesktop_icon_position_configs_new(GFile *file,
+                                                                  XfdesktopIconPositionConfigsSaveFilter save_filter);
 
 gboolean xfdesktop_icon_position_configs_load(XfdesktopIconPositionConfigs *configs,
                                               GError **error);

@@ -44,6 +44,10 @@
 #include <unistd.h>
 #endif
 
+#ifdef HAVE_ERRNO_H
+#include <errno.h>
+#endif
+
 #include <glib.h>
 #include <glib-object.h>
 #include <gio/gio.h>
@@ -81,7 +85,6 @@
 #include <libxfce4windowing/libxfce4windowing.h>
 #include <xfconf/xfconf.h>
 
-#define SAVE_DELAY  1000
 #define BORDER         8
 
 #define VOLUME_HASH_STR_PREFIX  "xfdesktop-volume-"
@@ -97,6 +100,8 @@
 #define NETSCAPE_URL_NAME "_NETSCAPE_URL"
 #define MOZ_FILE_PROMISE_URL_NAME "application/x-moz-file-promise-url"
 #define NAMED_DROP_TARGET_KEY "xfdesktop-named-drop-target"
+
+#define ICON_LAST_SEEN_MAX_AGE_USEC ((gint64)6 * 30 * 24 * 60 * 60 * 1000000)  // 6 months
 
 struct _XfdesktopFileIconManager
 {
@@ -360,6 +365,9 @@ static MonitorData *find_active_monitor_data(XfdesktopFileIconManager *fmanager)
 static void file_icon_manager_action_fixup(XfceGtkActionEntry *entry);
 static void accel_map_changed(XfdesktopFileIconManager *fmanager);
 
+static gboolean position_configs_save_filter(const gchar *icon_id,
+                                             gint64 last_seen);
+
 
 G_DEFINE_FINAL_TYPE(XfdesktopFileIconManager, xfdesktop_file_icon_manager, XFDESKTOP_TYPE_ICON_VIEW_MANAGER)
 
@@ -524,7 +532,8 @@ G_GNUC_END_IGNORE_DEPRECATIONS
     gchar *positions_file_relpath = g_strdup_printf("xfce4/desktop/icons.screen%d.yaml", screen_num);
     gchar *positions_file_path = xfce_resource_save_location(XFCE_RESOURCE_CONFIG, positions_file_relpath, TRUE);
     GFile *positions_file = g_file_new_for_path(positions_file_path);
-    fmanager->position_configs = xfdesktop_icon_position_configs_new(positions_file);
+    fmanager->position_configs = xfdesktop_icon_position_configs_new(positions_file,
+                                                                     position_configs_save_filter);
 
     GError *error = NULL;
     if (!xfdesktop_icon_position_configs_load(fmanager->position_configs, &error)) {
@@ -4058,10 +4067,12 @@ model_error(XfdesktopFileIconModel *fmodel, GError *error, XfdesktopFileIconMana
 
 static void
 model_icon_removed(XfdesktopFileIconModel *fmodel, XfdesktopFileIcon *icon, XfdesktopFileIconManager *fmanager) {
-    if (!XFDESKTOP_IS_VOLUME_ICON(icon)) {
-        const gchar *identifier = xfdesktop_icon_peek_identifier(XFDESKTOP_ICON(icon));
-        xfdesktop_icon_position_configs_remove_icon_from_all(fmanager->position_configs, identifier);
-    }
+    // We don't do anything here anymore.  The XfdesktopIconPositionConfigs
+    // save filter will handle evicting things from the configuration that no
+    // longer belongs.  When a file is removed from the model, it may just be
+    // because the file has been deleted as a part of something being renamed
+    // over top of it, and we don't want to clear out the position in that
+    // case.
 }
 
 static void
@@ -4096,6 +4107,30 @@ xfdesktop_file_icon_manager_activate_selected(MonitorData *mdata) {
     }
 
     g_list_free(selected_icons);
+}
+
+static gboolean
+position_configs_save_filter(const gchar *icon_id, gint64 last_seen) {
+    if (!g_path_is_absolute(icon_id)) {
+        // volume UUID etc.; keep.
+        return TRUE;
+    } else {
+        struct stat st;
+        if (lstat(icon_id, &st) == 0) {
+            // File exists or is at least a dangling symlink.
+            return TRUE;
+        } else {
+            gboolean file_doesnt_exist = errno == ENOENT;
+
+            if (last_seen > 0 && g_get_real_time() <= last_seen + ICON_LAST_SEEN_MAX_AGE_USEC) {
+                // This is probably a volume icon that has its mount point path listed; keep it.
+                return TRUE;
+            } else {
+                // Drop for not-exists, keep otherwise.
+                return !file_doesnt_exist;
+            }
+        }
+    }
 }
 
 

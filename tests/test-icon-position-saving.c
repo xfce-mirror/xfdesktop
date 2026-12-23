@@ -17,7 +17,7 @@ main(int argc, char **argv) {
     XfwScreen *screen = xfw_screen_get_default();
 
     GFile *file = g_file_new_for_path(argv[1]);
-    XfdesktopIconPositionConfigs *configs = xfdesktop_icon_position_configs_new(file);
+    XfdesktopIconPositionConfigs *configs = xfdesktop_icon_position_configs_new(file, NULL);
     g_object_unref(file);
 
     for (GList *l = xfw_screen_get_monitors(screen); l != NULL; l = l->next) {

@@ -18,7 +18,7 @@ main(int argc, char **argv) {
 
     GFile *file = g_file_new_for_path(argv[1]);
     GError *error = NULL;
-    XfdesktopIconPositionConfigs *configs = xfdesktop_icon_position_configs_new(file);
+    XfdesktopIconPositionConfigs *configs = xfdesktop_icon_position_configs_new(file, NULL);
     g_object_unref(file);
 
     if (!xfdesktop_icon_position_configs_load(configs, &error)) {

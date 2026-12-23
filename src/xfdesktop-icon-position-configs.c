@@ -80,6 +80,7 @@ G_STMT_END
 
 struct _XfdesktopIconPositionConfigs {
     GFile *file;
+    XfdesktopIconPositionConfigsSaveFilter save_filter;
     GList *configs;  // XfdesktopIconPositionConfig (owner)
     GHashTable *config_to_monitor;  // XfdesktopIconPositionConfig -> XfwMonitor
 
@@ -409,20 +410,24 @@ G_STMT_END
                                 const gchar *id;
                                 XfdesktopIconPosition *position;
                                 while (g_hash_table_iter_next(&iter, (gpointer)&id, (gpointer)&position)) {
-                                    EMIT_QSTR_EVENT(emitter, event, id);
-                                    EMIT_MAP_START_EVENT(emitter, event);
-                                    {
-                                        EMIT_UQSTR_EVENT(emitter, event, "row");
-                                        EMIT_UINT_EVENT(emitter, event, position->row);
-                                        EMIT_UQSTR_EVENT(emitter, event, "col");
-                                        EMIT_UINT_EVENT(emitter, event, position->col);
-                                        if (position->last_seen != 0) {
-                                            EMIT_UQSTR_EVENT(emitter, event, "last_seen");
-                                            EMIT_INT64_EVENT(emitter, event, position->last_seen);
-                                        }
+                                    if (configs->save_filter == NULL || configs->save_filter(id, position->last_seen)) {
+                                        EMIT_QSTR_EVENT(emitter, event, id);
+                                        EMIT_MAP_START_EVENT(emitter, event);
+                                        {
+                                            EMIT_UQSTR_EVENT(emitter, event, "row");
+                                            EMIT_UINT_EVENT(emitter, event, position->row);
+                                            EMIT_UQSTR_EVENT(emitter, event, "col");
+                                            EMIT_UINT_EVENT(emitter, event, position->col);
+                                            if (position->last_seen != 0) {
+                                                EMIT_UQSTR_EVENT(emitter, event, "last_seen");
+                                                EMIT_INT64_EVENT(emitter, event, position->last_seen);
+                                            }
 
-                                        yaml_mapping_end_event_initialize(&event);
-                                        EMIT(emitter, event);
+                                            yaml_mapping_end_event_initialize(&event);
+                                            EMIT(emitter, event);
+                                        }
+                                    } else {
+                                        g_hash_table_iter_remove(&iter);
                                     }
                                 }
 
@@ -659,11 +664,12 @@ validate_position(XfdesktopIconPosition *position) {
 }
 
 XfdesktopIconPositionConfigs *
-xfdesktop_icon_position_configs_new(GFile *file) {
+xfdesktop_icon_position_configs_new(GFile *file, XfdesktopIconPositionConfigsSaveFilter save_filter) {
     g_return_val_if_fail(G_IS_FILE(file), NULL);
 
     XfdesktopIconPositionConfigs *configs = g_new0(XfdesktopIconPositionConfigs, 1);
     configs->file = g_object_ref(file);
+    configs->save_filter = save_filter;
     configs->config_to_monitor = g_hash_table_new(g_direct_hash, g_direct_equal);
 
     return configs;
@@ -1425,12 +1431,12 @@ xfdesktop_icon_position_configs_free(XfdesktopIconPositionConfigs *configs) {
     if (configs != NULL) {
         if (configs->scheduled_save_id != 0) {
             g_source_remove(configs->scheduled_save_id);
+        }
 
-            GError *error = NULL;
-            if (!save_icons(configs, &error)) {
-                g_message("Failed to save desktop icon positions: %s", error->message);
-                g_error_free(error);
-            }
+        GError *error = NULL;
+        if (!save_icons(configs, &error)) {
+            g_message("Failed to save desktop icon positions: %s", error->message);
+            g_error_free(error);
         }
 
         g_hash_table_destroy(configs->config_to_monitor);
