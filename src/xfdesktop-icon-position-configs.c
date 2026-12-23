@@ -100,7 +100,7 @@ typedef struct _XfdesktopIconPositionMonitor {
 typedef struct _XfdesktopIconPosition {
     guint row;
     guint col;
-    guint64 last_seen;
+    gint64 last_seen;
 } XfdesktopIconPosition;
 
 typedef enum {
@@ -318,14 +318,14 @@ G_STMT_END
         g_free(val_str); \
     } \
 G_STMT_END
-#define EMIT_UINT64_EVENT(emitter, event, val) \
+#define EMIT_INT64_EVENT(emitter, event, val) \
     G_STMT_START { \
-        gchar *val_str = g_strdup_printf("%" G_GUINT64_FORMAT, val); \
+        gchar *val_str = g_strdup_printf("%" G_GINT64_FORMAT, val); \
         yaml_scalar_event_initialize(&event, NULL, YC("tag:yaml.org,2002:int"), YC(val_str), strlen(val_str), TRUE, TRUE, YAML_PLAIN_SCALAR_STYLE); \
         EMIT(emitter, event); \
         g_free(val_str); \
     } \
-G_STMT_END
+    G_STMT_END
 #define EMIT_MAP_START_EVENT(emitter, event) \
     G_STMT_START { \
         yaml_mapping_start_event_initialize(&event, NULL, YC("tag:yaml.org,2002:map"), TRUE, YAML_BLOCK_MAPPING_STYLE); \
@@ -418,7 +418,7 @@ G_STMT_END
                                         EMIT_UINT_EVENT(emitter, event, position->col);
                                         if (position->last_seen != 0) {
                                             EMIT_UQSTR_EVENT(emitter, event, "last_seen");
-                                            EMIT_UINT64_EVENT(emitter, event, position->last_seen);
+                                            EMIT_INT64_EVENT(emitter, event, position->last_seen);
                                         }
 
                                         yaml_mapping_end_event_initialize(&event);
@@ -457,7 +457,7 @@ G_STMT_END
 #undef EMIT_UQSTR_EVENT
 #undef EMIT_INT_EVENT
 #undef EMIT_UINT_EVENT
-#undef EMIT_UINT64_EVENT
+#undef EMIT_INT64_EVENT
 #undef EMIT
 #undef YC
 
@@ -593,7 +593,7 @@ scalar_to_uint(yaml_event_t *event, const gchar *key, guint *value) {
 }
 
 static gchar *  // NULL means success
-scalar_to_uint64(yaml_event_t *event, const gchar *key, guint64 *value) {
+scalar_to_int64(yaml_event_t *event, const gchar *key, gint64 *value) {
     g_assert(event->type == YAML_SCALAR_EVENT);
 
     switch (event->data.scalar.style) {
@@ -602,7 +602,7 @@ scalar_to_uint64(yaml_event_t *event, const gchar *key, guint64 *value) {
             errno = 0;
             char *endptr = NULL;
             gchar *str = scalar_to_str(event);
-            *value = strtoull(str, &endptr, 10);
+            *value = strtoll(str, &endptr, 10);
 
             if (errno != 0 || endptr == NULL || *endptr != '\0') {
                 gchar *err = g_strdup_printf("Invalid value for %s: '%s'", key, str);
@@ -940,7 +940,7 @@ xfdesktop_icon_position_configs_load(XfdesktopIconPositionConfigs *configs, GErr
 
                     case PARSER_CONFIG_ICON_MAP_LAST_SEEN: {
                         g_assert(cur_config != NULL);
-                        gchar *err_msg = scalar_to_uint64(&event, "icon->last_seen", &cur_position->last_seen);
+                        gchar *err_msg = scalar_to_int64(&event, "icon->last_seen", &cur_position->last_seen);
                         if (err_msg != NULL) {
                             PARSE_ERROR(level, state, configs, event, "%s", err_msg);
                             g_free(err_msg);
@@ -1218,8 +1218,7 @@ xfdesktop_icon_position_configs_set_icon_position(XfdesktopIconPositionConfigs *
                                                   const gchar *identifier,
                                                   guint row,
                                                   guint col,
-                                                  guint64 last_seen_timestamp)
-{
+                                                  gint64 last_seen_timestamp) {
     g_return_if_fail(configs != NULL);
     g_return_if_fail(config != NULL);
     g_return_if_fail(identifier != NULL);

@@ -2476,7 +2476,7 @@ update_icon_position(MonitorData *mdata, XfdesktopFileIcon *icon, gint row, gint
 
     if (changed) {
         const gchar *identifier = xfdesktop_icon_peek_identifier(XFDESKTOP_ICON(icon));
-        guint64 last_seen = XFDESKTOP_IS_VOLUME_ICON(icon) ? g_get_real_time() : 0;
+        gint64 last_seen = XFDESKTOP_IS_VOLUME_ICON(icon) ? g_get_real_time() : 0;
         xfdesktop_icon_position_configs_set_icon_position(mdata->fmanager->position_configs,
                                                           mdata->position_config,
                                                           identifier,

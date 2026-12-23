@@ -56,7 +56,7 @@ void xfdesktop_icon_position_configs_set_icon_position(XfdesktopIconPositionConf
                                                        const gchar *identifier,
                                                        guint row,
                                                        guint col,
-                                                       guint64 last_seen_timestamp);
+                                                       gint64 last_seen_timestamp);
 
 XfdesktopIconPositionConfig *xfdesktop_icon_position_configs_add_monitor(XfdesktopIconPositionConfigs *configs,
                                                                          XfwMonitor *monitor,
